@@ -14,5 +14,25 @@
    ["Dix bases à essayer", "Subventions, planning d’équipe, bâtiments, achats et budget, prêt de matériel, conventions, ateliers, véhicules, lien avec les communes, aides en santé. Tout y est inventé : on ne peut rien casser."],
    ["Pour essayer, trois gestes", "Télécharger une base. L’ouvrir dans Grist : bouton Ajouter, puis Importer un document. Cliquer partout. Pas de Grist au bureau ? Un compte gratuit suffit pour essayer."],
    ["Pour faire la sienne, cinq étapes", "Dire son besoin. Essayer sur des données inventées. Installer, avec une notice et une fiche pour l’informatique. Remplir sur son poste. Faire vivre : un manque se corrige sur une copie sans données."],
-   ["Une méthode libre", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Ce n’est ni un logiciel de comptabilité, ni un logiciel de paie. À tester, à critiquer, à améliorer."]]}
+   ["Une méthode libre", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Ce n’est ni un logiciel de comptabilité, ni un logiciel de paie. À tester, à critiquer, à améliorer."]]},
+ {"id": "budget", "outil": "cycle-budgetaire", "titre": "Cycle budgétaire", "affiche": "L’école, un matin froid de novembre. La chaudière lâche : reste-t-il de quoi la réparer ?",
+  "texte": [
+   ["Novembre", "La chaudière de l’école lâche. Reste-t-il de quoi la réparer ?"],
+   ["La réponse est là, quelque part", "Dans un tableau de deux cents lignes."],
+   ["On écrit le nom de sa commune", "Ses comptes officiels sont déjà là, de 2018 à 2025. L’outil connaît 34 875 communes, 1 266 intercommunalités et 8 561 syndicats. L’exemple montre les comptes de Tigy, dans le Loiret."],
+   ["Huit ans d’un seul regard", "Un graphique : en haut, ce qui entre ; en bas, ce qui sort. Entre les deux, l’épargne, de quoi rembourser la dette et investir."],
+   ["Puis on ouvre son vrai budget", "L’export du logiciel financier, tel qu’il est. L’outil refait les additions et compare les totaux. Un écart ? Il le dit, avant d’importer."],
+   ["Où en est-on ?", "Une phrase répond : « Oui, le budget tient. » Chaque vase est un chapitre du budget, l’eau est ce qui reste, le trait est la part de l’année qui reste. L’eau sous le trait ? Ce chapitre se vide trop vite. À partir d’ici, la commune montrée est inventée."],
+   ["Peut-on dépenser ?", "On écrit : « réparer la chaudière de l’école, 4 500 € ». L’outil répond : « Oui, grâce au chapitre. » La ligne ne suffit pas, il n’y reste que 3 900 €, mais le chapitre a de la réserve. Et il prévient pour la fin d’année."],
+   ["Quatre réponses possibles", "Oui : il reste assez sur la ligne. Oui, au chapitre : en général, le conseil vote par chapitre. Oui, en virant depuis un autre chapitre, si le conseil l’a permis. Pas encore : il faut une décision modificative, votée par le conseil."],
+   ["D’où vient l’argent ? Où va-t-il ?", "Le budget devient un fleuve. Chaque courant est large comme son montant. À gauche, l’argent arrive. À droite, il fait vivre les services. En doré, ce qui reste pour investir : 83 500 €."],
+   ["Et si… ?", "Et si le personnel coûtait 3 % de plus ? On bouge un curseur. Le fleuve répond, la phrase aussi : il resterait 74 200 € pour investir, 9 300 € de moins. Rien n’est enregistré."],
+   ["Préparer la suite", "Ajuster l’année avec les décisions modificatives. Proposer le budget suivant, ligne par ligne. Voir ce qui monte et ce qui baisse, en graphiques."],
+   ["En janvier, avant le vote", "Le conseil peut autoriser un quart des investissements de l’année d’avant. Le calcul est fait, chapitre par chapitre. La délibération aussi, en Word."],
+   ["Que faire si… ?", "14 situations courantes. Pour chacune, quoi faire, dans l’ordre, et le texte officiel au bon passage. L’exemple : des travaux commandés ne sont pas payés au 31 décembre."],
+   ["Le soir du conseil, on projette", "Une phrase par image, en plein écran : ce qui vient des impôts, ce qui reste pour investir, où en est le budget."],
+   ["Le dossier du conseil, presque écrit", "Le rapport, les taux d’imposition, l’affectation du résultat, dans un seul fichier Word par séance. Les chiffres sont dedans. En jaune, ce qui reste à écrire. Tout se relit avant de se signer."],
+   ["Où vont les données ?", "Dans le navigateur, un brouillon. Dans un fichier Excel, l’original, avec le bouton « Enregistrer ». Nulle part ailleurs : rien n’est envoyé."],
+   ["Pour commencer, trois gestes", "Écrire sa commune. Essayer sans risque, avec une commune inventée. Ouvrir son fichier, et comparer les totaux à ceux du logiciel. Pour les communes, les intercommunalités et les syndicats, en nomenclature M57."],
+   ["Une première version", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Elle ne remplace ni le logiciel financier, ni le comptable public. À tester, à critiquer, à améliorer."]]}
 ]

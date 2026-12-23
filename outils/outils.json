@@ -30,7 +30,7 @@
   "image": "cycle-budgetaire.webp", "alt": "Une commune inventée : « Oui, le budget tient », et quatre vases plus ou moins remplis d’eau, un par chapitre.",
   "ouvrir": "/cycle-budgetaire/", "fichier": "/cycle-budgetaire/index.html", "enregistrer": "Cycle-budgetaire.html", "poids": "2,4 Mo",
   "note": "100 % local : rien de ce qui est saisi ne quitte l’ordinateur. Le fichier téléchargé marche sans internet. Pour y mettre aussi les comptes officiels : choisir la commune en ligne, puis « Plus » et « Garder une copie hors ligne ».",
-  "code": "cycle-budgetaire"},
+  "film": "/films/budget.html", "duree": "4 min 23", "code": "cycle-budgetaire"},
  {"id": "plf-2027", "court": "Du PLF au BP", "heure": "16 h", "ciel": "orage", "objet": "parapluie",
   "moment": "Le budget de l’État arrive. Et ici, ça change quoi ?",
   "ressenti": "On voit venir l’orage. Et on a le temps d’ouvrir le parapluie.",
