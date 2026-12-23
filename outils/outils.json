@@ -44,7 +44,7 @@
   "nom": "L’analyse des besoins sociaux", "sert": "Le diagnostic social de la commune, déjà prêt. Il reste à dire ce que les chiffres ne montrent pas.",
   "image": "besoins-sociaux.webp", "alt": "« Le diagnostic social de votre commune est déjà prêt » : un panneau d’entrée de ville sert de case de recherche, à côté d’une carte de France.",
   "ouvrir": "/Analyse-besoins-sociaux-autonome/", "departements": true,
-  "code": "Analyse-besoins-sociaux-autonome"},
+  "film": "/films/besoins.html", "duree": "2 min 45", "code": "Analyse-besoins-sociaux-autonome"},
  {"id": "vivre", "court": "Vivre dans un territoire", "heure": "22 h", "ciel": "nuit", "objet": "valise",
   "moment": "Quelque part, une famille hésite encore à venir.",
   "ressenti": "Elle se voit déjà poser ses valises ici.",

@@ -34,5 +34,20 @@
    ["Le dossier du conseil, presque écrit", "Le rapport, les taux d’imposition, l’affectation du résultat, dans un seul fichier Word par séance. Les chiffres sont dedans. En jaune, ce qui reste à écrire. Tout se relit avant de se signer."],
    ["Où vont les données ?", "Dans le navigateur, un brouillon. Dans un fichier Excel, l’original, avec le bouton « Enregistrer ». Nulle part ailleurs : rien n’est envoyé."],
    ["Pour commencer, trois gestes", "Écrire sa commune. Essayer sans risque, avec une commune inventée. Ouvrir son fichier, et comparer les totaux à ceux du logiciel. Pour les communes, les intercommunalités et les syndicats, en nomenclature M57."],
-   ["Une première version", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Elle ne remplace ni le logiciel financier, ni le comptable public. À tester, à critiquer, à améliorer."]]}
+   ["Une première version", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Elle ne remplace ni le logiciel financier, ni le comptable public. À tester, à critiquer, à améliorer."]]},
+ {"id": "besoins", "outil": "besoins-sociaux", "titre": "L’analyse des besoins sociaux", "affiche": "La place de la mairie, le soir. 18 h, réunion du centre d’action sociale : par où commencer ?",
+  "texte": [
+   ["18 h, réunion du centre d’action sociale", "Quels sont les besoins, ici ? Par où commencer ?"],
+   ["Une analyse à présenter avant fin 2027", "Chaque centre d’action sociale est concerné, communal ou intercommunal. L’analyse se présente à son conseil d’administration, l’année qui suit les élections municipales : article R. 123-1 du Code de l’action sociale et des familles."],
+   ["Les chiffres existent, un peu partout", "Insee, Cnaf, Dares, Drees, ARS, Ademe, DGFiP, CNSA, Cerema, Éducation nationale. Ici, ils sont déjà réunis, pour 34 857 communes et 1 249 intercommunalités. Que des données publiques."],
+   ["On tape le nom de sa commune", "La fiche s’ouvre, déjà remplie. Une intercommunalité marche aussi. L’exemple : Lussac-les-Châteaux, 2 263 habitants, dans la Vienne."],
+   ["Dix thèmes, d’un coup d’œil", "La commune en rouge, le département dessous. Un rond : proche du département. Un triangle : écart à examiner. Un losange : point à surveiller."],
+   ["Gros plan sur les aînés", "Des phrases simples. Ici, 58,2 % des 80 ans ou plus vivent seuls. Dans la Vienne : 48,1 %. Une carte montre les communes voisines."],
+   ["Un écart n’est pas une conclusion", "C’est un sujet à examiner, avec celles et ceux qui connaissent le terrain."],
+   ["On ajoute ce que l’on sait", "Les demandes d’aide, les visites, les repas portés… À l’écran, ou dans un tableur. Uniquement des totaux : un fichier avec des noms est refusé."],
+   ["Et on garde la main", "Garder un sujet, ou l’écarter. Le réécrire avec ses mots. Des propositions à débattre, jamais une réponse toute faite."],
+   ["Tout est prêt à être modifié", "La synthèse pour les élus, le rapport complet, le cahier de concertation, la présentation. Des fichiers Word et PowerPoint, plus le tableau des données."],
+   ["La suite se fait ensemble", "La loi demande d’y associer les partenaires, publics et privés. Le cahier de concertation est fait pour cela : à remplir en réunion."],
+   ["Pour commencer, trois gestes", "Trouver sa commune : le diagnostic s’ouvre, déjà rempli. Lire et compléter, à son rythme : le travail s’enregistre dans un fichier. Télécharger le rapport, la synthèse, le cahier, la présentation. On peut aussi garder le fichier de son département, et s’en servir sans internet."],
+   ["Une première version", "Construite avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Elle ne remplace pas la discussion avec les partenaires. À tester, à critiquer, à améliorer. L’outil est gratuit, il n’envoie rien et ne contient aucune IA."]]}
 ]
