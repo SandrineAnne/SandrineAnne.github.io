@@ -112,6 +112,7 @@ page = f'''<!DOCTYPE html>
 (RACINE / 'index.html').write_text(page, 'utf-8'); print('index.html', len(page) // 1024, 'Ko')
 
 # Une page par film : le film, ses boutons, et le même contenu en texte. Pour en ajouter un : films/<id>.mp4, films/<id>.webp et quelques lignes dans films.json.
+milliers = lambda x: re.sub(r'(?<=\d) (?=\d{3})', NBSP, x)
 css_film = (ICI / 'film.css').read_text('utf-8')
 for f in json.loads((ICI / 'films.json').read_text('utf-8')):
     o = next(x for x in O if x['id'] == f['outil']); mo = round((RACINE / f'films/{f["id"]}.mp4').stat().st_size / 1e6)
@@ -139,7 +140,7 @@ for f in json.loads((ICI / 'films.json').read_text('utf-8')):
 <video controls preload="metadata" playsinline poster="{f["id"]}.webp" width="1280" height="720" aria-label="Le film : {E(f["titre"])}, {E(o["duree"])}"><source src="{f["id"]}.mp4" type="video/mp4"><a href="{f["id"]}.mp4">Télécharger le film</a></video>
 <div class="gestes">{boutons}<a class="bouton" href="{f["id"]}.mp4" download>Télécharger le film&nbsp;<small>({mo} Mo)</small></a></div>
 <details><summary>Lire le film en texte</summary><ol>
-{"".join(f"<li><b>{E(a)}.</b> {E(b)}</li>" for a, b in f["texte"])}
+{"".join(f"<li><b>{E(a)}{'' if a[-1] in '?!…' else '.'}</b> {milliers(E(b))}</li>" for a, b in f["texte"])}
 </ol></details>
 </main>
 </body>
