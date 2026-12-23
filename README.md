@@ -14,7 +14,7 @@
 | **14 h.** On en est où du budget ? | Cycle budgétaire | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Voir le film](https://sandrineanne.github.io/films/budget.html) |
 | **16 h.** Le budget de l'État arrive | Du PLF 2027 au BP 2027 | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/) |
 | **18 h.** Réunion du centre d'action sociale | L'analyse des besoins sociaux | [Ouvrir](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/) · [Voir le film](https://sandrineanne.github.io/films/besoins.html) |
-| **22 h.** Une famille hésite à venir | Vivre dans un territoire | [Ouvrir](https://sandrineanne.github.io/vivre-dans-les-loges/) (les Loges, démonstration non officielle) |
+| **22 h.** Une famille hésite à venir | Vivre dans un territoire | [Ouvrir](https://sandrineanne.github.io/vivre-dans-les-loges/) (la communauté de communes des Loges, démonstration non officielle) |
 
 ## Des premières versions
 

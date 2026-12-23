@@ -49,9 +49,9 @@
   "moment": "Quelque part, une famille hésite encore à venir.",
   "ressenti": "Elle se voit déjà poser ses valises ici.",
   "nom": "Vivre dans un territoire", "sert": "Un site d’accueil pour les nouveaux habitants : loyer, école, travail du conjoint, et même les étoiles.",
-  "image": "vivre-loges.webp", "alt": "Le site « Vivre dans les Loges » : « Un nouveau poste ici ? Trouvons où poser vos valises. »",
-  "liens": [["Vivre dans les Loges", "/vivre-dans-les-loges/"]],
-  "note": "Une démonstration non officielle : elle n’engage pas la Communauté de communes des Loges.",
+  "image": "vivre-loges.webp", "alt": "Le site d’accueil de la communauté de communes des Loges : « Un nouveau poste ici ? Trouvons où poser vos valises. »",
+  "liens": [["Vivre dans la communauté de communes des Loges", "/vivre-dans-les-loges/"]],
+  "note": "Le site fonctionne, ses données sont relues chaque jour. C’est une démonstration non officielle : elle n’engage pas la communauté de communes des Loges.",
   "fichier": "https://github.com/SandrineAnne/vivre-dans-un-territoire/archive/refs/heads/main.zip", "libelleFichier": "Télécharger le kit pour un autre territoire", "poids": "ZIP",
   "code": "vivre-dans-un-territoire"}
 ]
