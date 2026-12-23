@@ -35,9 +35,12 @@ def gestes(o):
 def moment(i, o):
     suite = CIEL[O[i + 1]['ciel']] if i + 1 < len(O) else None
     detail = ''.join(f'<p class="detail">{E(o[k])}</p>' for k in ('sansFichier', 'note') if o.get(k))
-    horizon = f'<svg class="horizon" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="--suite:{suite}"><path d="{VAGUES[i % 3]}"/></svg>' if suite else ''
+    # La colline du moment suivant : elle reste en vue, collée au bas de l'écran, puis prend sa place.
+    horizon = ''
     if suite:
-        p = O[i + 1]; horizon += f'<a class="apres" href="#{p["id"]}"><b>{p["heure"].replace(" ", NBSP)}</b> {E(p["court"])}{BAS}</a>'
+        p = O[i + 1]; dit = re.match(r'.*?[.?!](?: »)?', p['moment']).group(0)
+        horizon = (f'<a class="suite {CLASSE.get(p["ciel"], p["ciel"])}" href="#{p["id"]}"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="{VAGUES[i % 3]}"/></svg>'
+                   f'<span class="suite-mots"><span class="ensuite">Ensuite, <b>{p["heure"].replace(" ", NBSP)}</b></span><strong>{E(p["court"])}</strong><span class="dit">{E(dit)}</span>{BAS}</span></a>')
     h, m = re.match(r'(\d+) h ?(\d*)', o['heure']).groups()
     return (f'<section class="moment {CLASSE.get(o["ciel"], o["ciel"])}" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div>'
             f'<p class="quand"><time datetime="{int(h):02d}:{m or "00"}">{o["heure"].replace(" ", chr(160))}</time> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>'
