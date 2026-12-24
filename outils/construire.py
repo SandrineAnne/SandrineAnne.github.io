@@ -33,6 +33,12 @@ def gestes(o):
     return s
 
 
+def etat(o):
+    """Où en est l'outil, et ce qui reste à savoir : les mêmes mots que dans son dépôt et sur le profil GitHub."""
+    n, titre, reste = o['etat']
+    return f'<p class="etat {n}"><b>{E(titre)}</b> {E(reste)}</p>'
+
+
 def moment(i, o):
     suite = CIEL[O[i + 1]['ciel']] if i + 1 < len(O) else None
     detail = ''.join(f'<p class="detail">{E(o[k])}</p>' for k in ('sansFichier', 'note') if o.get(k))
@@ -45,7 +51,7 @@ def moment(i, o):
     h, m = re.match(r'(\d+) h ?(\d*)', o['heure']).groups()
     return (f'<section class="moment {CLASSE.get(o["ciel"], o["ciel"])}" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div>'
             f'<p class="quand"><time datetime="{int(h):02d}:{m or "00"}">{o["heure"].replace(" ", chr(160))}</time> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>'
-            f'<div class="outil"><b>{E(o["nom"])}</b><p>{E(o["sert"])}</p></div><div class="gestes">{gestes(o)}</div>{detail}</div>'
+            f'<div class="outil"><b>{E(o["nom"])}</b><p>{E(o["sert"])}</p>{etat(o)}</div><div class="gestes">{gestes(o)}</div>{detail}</div>'
             f'<div class="scene"><div class="ecran"><img src="images/{o["image"]}" width="1200" height="750" alt="{E(o["alt"])}"{"" if i == 0 else " loading=" + chr(34) + "lazy" + chr(34)}></div>{objet(o["objet"])}</div></div>{horizon}</section>')
 
 
@@ -99,11 +105,12 @@ page = f'''<!DOCTYPE html>
 <nav class="direct" aria-labelledby="t-direct"><div class="dedans"><h2 id="t-direct">Ouvrir directement</h2><ul>{direct()}</ul></div></nav>
 <main>
 {chr(10).join(moment(i, o) for i, o in enumerate(O))}
-<section class="fin-journee" aria-labelledby="t-vrai"><div class="dedans vrai"><div><h2 id="t-vrai">Des premières versions, à tester, à critiquer, à améliorer.</h2>
-<p>Ces outils sont construits avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p>
-<p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a> aide tout le monde.</p></div>
+<section class="fin-journee" aria-labelledby="t-vrai"><div class="dedans vrai"><div><h2 id="t-vrai">Un retour du terrain, et l’outil s’ajuste.</h2>
+<p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a>. Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
+<p id="ou-en-sont-les-outils">Chaque outil dit où il en est. « Utilisable dès maintenant » veut dire qu’il fonctionne et que ses limites sont écrites, pas qu’un juriste, un comptable public ou l’État l’a validé.</p>
+<p>Ces outils sont construits avec l’IA et l’expérience d’une fonctionnaire, plus de 24 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
-<li><a href="{DEPOT}skills-collectivites">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir.</span></li>
+<li><a href="{DEPOT}skills-collectivites">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>
 <li><a href="/fraicheur-des-outils/">Vérifier que les outils sont à jour</a><span>Un robot relit les dates chaque mardi.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
 <footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}">Les outils en images et leur code</a>. Cette page ne dépose aucun cookie et ne compte pas les visites.</p>
