@@ -9,6 +9,8 @@
     astre: ['#ffb84a', '#ffd04c', '#ffdb5e', '#ffe271', '#ffd95a', '#ffd257', '#ff8149', '#ffc08a', '#fff3cc'],
     nuage: ['#fff1e6', '#ffffff', '#ffffff', '#ffffff', '#69739a', '#ffffff', '#ffcdb4', '#7a4f86', '#262b63'],
     teinte: ['#fff6ea', '#ffffff', '#ffffff', '#ffffff', '#a4adca', '#fffaf0', '#ffe2cb', '#d8bcd6', '#ffffff'] };
+  // Le ciel d'un instant : celui du moment en cours, qui glisse vers celui du suivant.
+  const ciels = x => { const a = Math.min(D - 1, Math.max(0, Math.floor(x))); return x <= 0 ? x : J[a][5] + (J[a + 1][5] - J[a][5]) * (x - a); };
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); for (const k in K) K[k] = K[k].map(rgb);
   const borne = (x, a, b) => Math.min(b, Math.max(a, x)), doux = k => k * k * (3 - 2 * k), bosse = (i, m, l) => doux(borne(1 - Math.abs(i - m) / l, 0, 1));
   const teinte = (k, i) => { const x = borne(i, 0, 6); let a = 0; while (a < REP.length - 2 && REP[a + 1] <= x) a++; const f = (x - REP[a]) / (REP[a + 1] - REP[a]), u = K[k][a], v = K[k][a + 1]; return 'rgb(' + u.map((n, j) => Math.round(n + (v[j] - n) * f)).join(' ') + ')'; };
@@ -35,8 +37,8 @@
   }
 
   function ciel(t) {
-    c.clearRect(0, 0, W, H); const z = i * 6 / D, [sx, sy] = place(i), clair = O.style.getPropertyValue('--mot'), n6 = doux(borne((z - 5.15) / .75, 0, 1)), pluie = bosse(z, 4, .62), oiseaux = bosse(z, .9, 1.7);
-    // le chemin du soleil, en pointillé, et ses sept arrêts
+    c.clearRect(0, 0, W, H); const z = ciels(i), [sx, sy] = place(i), clair = O.style.getPropertyValue('--mot'), n6 = doux(borne((z - 5.15) / .75, 0, 1)), pluie = bosse(z, 4, .62), oiseaux = bosse(z, .9, 1.7);
+    // le chemin du soleil, en pointillé, et ses arrêts
     c.fillStyle = clair; for (let k = 0; k <= 10 * D; k++) { const x = k / 10, [a, b] = place(x), arret = k % 10 === 0; if (g.petit && k % 2 || Math.hypot(a - sx, b - sy) < g.r * 1.62 || b > g.sol) continue; c.globalAlpha = arret ? .8 : .34; c.beginPath(); c.arc(a, b, arret ? 5.5 : 2.4, 0, 7); c.fill(); }
     if (n6 > 0) { c.fillStyle = '#fff'; for (const [a, b, d, e] of bruit) { const x = a * W, y = b * g.sol * .96; if (Math.hypot(x - sx, y - sy) < g.r * 1.7) continue; c.globalAlpha = n6 * (.35 + .65 * d) * (calme ? 1 : .72 + .28 * Math.sin(t * (.7 + d) + e * 9)); c.beginPath(); c.arc(x, y, .8 + e * 1.7, 0, 7); c.fill(); }
       const f = (t % 7) / .9; if (f < 1 && !calme) { const x = W * (.2 + .5 * f), y = 40 + 130 * f, l = c.createLinearGradient(x, y, x - 130, y - 40); l.addColorStop(0, '#fff'); l.addColorStop(1, 'rgb(255 255 255 / 0)'); c.globalAlpha = n6 * Math.sin(Math.PI * f); c.strokeStyle = l; c.lineWidth = 2.5; c.beginPath(); c.moveTo(x, y); c.lineTo(x - 130, y - 40); c.stroke(); } }
@@ -51,7 +53,7 @@
     ciel(t);
   }
   function decor() {
-    const z = i * 6 / D, S = O.style, sombre = (z > 3.5 && z < 4.27) || z > 5.24, [x, y] = place(i), n6 = doux(borne((z - 5.2) / .7, 0, 1)), orage = bosse(z, 4, .7), p = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+    const z = ciels(i), S = O.style, sombre = (z > 3.5 && z < 4.27) || z > 5.24, [x, y] = place(i), n6 = doux(borne((z - 5.2) / .7, 0, 1)), orage = bosse(z, 4, .7), p = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
     for (const k in K) S.setProperty('--' + k, teinte(k, z)); S.setProperty('--mot', sombre ? '#ffffff' : '#1b1e55'); O.classList.toggle('sombre', sombre);
     soleil.style.transform = heure.style.transform = p; heure.style.opacity = borne((i + .3) / .3, 0, 1); heure.style.setProperty('--heure', orage > .5 || (z > 5.25 && z < 5.72) ? '#ffffff' : z > 4.5 && z < 5.6 ? '#4a1230' : '#1b1e55');
     const bx = borne(x, g.bulle + 12, W - g.bulle - 12) - x; astuce.style.setProperty('--dx', bx.toFixed(1) + 'px'); astuce.classList.toggle('dessous', y < g.sol * .5);

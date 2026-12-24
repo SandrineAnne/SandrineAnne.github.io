@@ -63,6 +63,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 .plein-jour { --fond:#2d3aa6; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#1b1e55 }
 .orage { --fond:#4b5478; --texte:#fff; --marque:#a9d3f7; --plein:#fff; --surplein:#2c3350 }
 .soir { --fond:#f8b69f; --texte:#4a1230; --marque:#c4412f; --plein:#4a1230; --surplein:#fff }
+.crepuscule { --fond:#4d377f; --texte:#fff; --marque:#ffb98a; --plein:#ffb98a; --surplein:#2b1a50 }
 .nuit { --fond:#12143c; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#12143c }
 
 /* La fin de la journée */
@@ -84,6 +85,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 
 /* Les objets */
 .soleil { fill:#ff9d3c } .rayons { stroke:#ff9d3c; stroke-width:7; stroke-linecap:round } .bulle > path:first-child { fill:#1d7a63 } .coche { fill:none; stroke:#fff; stroke-width:9; stroke-linecap:round; stroke-linejoin:round }
+.b-carte { fill:#fff4dc } .b-pli { fill:#ecdcba } .b-courbe { fill:none; stroke:#ee7a4b; stroke-width:4; stroke-linecap:round } .b-route { fill:none; stroke:#5fb58a; stroke-width:4; stroke-linecap:round } .b-boitier { fill:#ffcf3f } .b-anneau { fill:none; stroke:#ffcf3f; stroke-width:9 } .b-cadran { fill:#fffaf0 } .b-graduation { stroke:#1b1e55; stroke-width:4; stroke-linecap:round } .b-nord { fill:#e8604c } .b-nord2 { fill:#c4412f } .b-sud { fill:#4f8fd8 } .b-sud2 { fill:#2d3aa6 } .b-axe { fill:#1b1e55 } .b-reflet { fill:none; stroke:#fff; stroke-width:6; stroke-linecap:round; opacity:.8 }
 .d1 { fill:#ffd95a } .d2 { fill:#f6bccb } .d3 { fill:#a9d3f7 } .tranche { stroke:#1b1e55; stroke-width:4; stroke-linecap:round; opacity:.55 } .tasse { fill:#c4412f } .anse { fill:none; stroke:#c4412f; stroke-width:9 } .cafe { fill:#5a3524 } .vapeur { fill:none; stroke:#8f95b8; stroke-width:5; stroke-linecap:round } .ombre-objet { fill:#1b1e55; opacity:.3 }
 .f-papier { fill:#fff } .f-tete { fill:#1f7a4d } .f-grille { fill:none; stroke:#c3cfe0; stroke-width:3 } .f-jaune { fill:#ffe270 } .f-rouge { fill:#f2865c } .f-vert { fill:#9fd6c2 } .f-mauve { fill:#b9b2de } .f-mot { font:800 15px Figtree, sans-serif; fill:#fff } .f-note { fill:#ffd95a } .f-quoi { font:800 46px Figtree, sans-serif; fill:#1b1e55 }
 .nuage { fill:#2c3350 } .goutte { stroke:#a9d3f7; stroke-width:6; stroke-linecap:round } .hampe2 { fill:none; stroke:#f3e3c7; stroke-width:9; stroke-linecap:round } .a { fill:#ffd95a } .b { fill:#ff9d3c } .pointe { stroke:#f3e3c7; stroke-width:8; stroke-linecap:round }
