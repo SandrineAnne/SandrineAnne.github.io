@@ -92,7 +92,7 @@ page = f'''<!DOCTYPE html>
 <canvas class="ciel-vivant" aria-hidden="true"></canvas><div class="teinte"></div>
 <input class="cache heure-jour" type="range" min="0" max="{len(O) - 1}" step="1" value="0" aria-label="L’heure de la journée" hidden>
 <div class="heure" aria-hidden="true"><b>{O[0]["heure"].replace(" ", NBSP)}</b><span class="astuce" hidden>Faites glisser le soleil</span></div>
-<div class="titre-jour dedans"><h1>Une journée à la mairie, en plus tranquille.</h1><p class="chapo">Des outils gratuits pour les communes et les intercommunalités.</p></div>
+<div class="titre-jour dedans"><h1>Une journée à la mairie, en plus tranquille.</h1><p class="chapo">Des outils gratuits pour les communes et les intercommunalités.</p><p class="vitrine"><a href="{DEPOT[:-1]}">Tous les outils en images</a></p></div>
 <div class="recit"><div class="dedans"><p class="phrase">{E(O[0]["moment"])}</p><p class="gestes-jour"><a class="suivre" href="#{O[0]["id"]}">Suivre la journée{BAS}</a> <a class="ouvrir" href="{O[0]["ouvrir"]}">Ouvrir {E("« " + O[0]["court"] + " »")}</a></p></div></div>
 <button class="lecture" type="button" hidden>Pause</button>
 </header>
