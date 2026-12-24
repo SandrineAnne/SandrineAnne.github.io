@@ -23,15 +23,15 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 
 | Outil | État | À savoir |
 |---|---|---|
-| Achat juste | 🟢 Utilisable dès maintenant | Chaque règle montre le texte officiel qui la fonde. Aucun juriste n’a encore relu l’outil : faire relire les documents avant une vraie consultation. |
-| L’assistant des secrétaires de mairie | 🟢 Utilisable dès maintenant | Il fait un premier jet et se trompe parfois : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent. |
-| Une base Grist, avec l’IA | 🟢 Utilisable dès maintenant | Les onze bases ont été essayées sur un vrai Grist. Avant d’inviter une équipe, poser les droits d’accès. |
-| Cycle budgétaire | 🟢 Utilisable dès maintenant | Comparer les totaux affichés à ceux du logiciel financier. Aucun comptable public n’a encore relu l’ensemble. |
-| Du PLF 2027 au BP 2027 | 🟢 Utilisable dès maintenant, en estimation | Les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
-| L’analyse des besoins sociaux | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : le premier retour sera précieux. |
-| La Boussole de territoire | 🔵 Démonstration | Une innovation pour montrer le champ des possibles. Aucune équipe ne l’a encore éprouvée sur un vrai projet. |
-| Vivre dans un territoire | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Les textes et l’identité reviennent au territoire. |
-| Fabriquer et maintenir ses outils | 🟢 Utilisée chaque jour dans un département | Cette méthode est née d'un usage réel. La version publique est encore une ébauche. |
+| Achat juste | 🟢 Utilisable dès maintenant | Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». Aucun juriste n’a encore relu l’outil : faire relire les documents avant une vraie consultation. |
+| L’assistant des secrétaires de mairie | 🟢 Utilisable dès maintenant | Il fait un premier jet et se trompe parfois, mais moins que nous… enfin, personne n’a compté : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent. |
+| Une base Grist, avec l’IA | 🟢 Utilisable dès maintenant | Les onze bases ont été essayées sur un vrai Grist. Les serrures d’abord, les invités ensuite : poser les droits d’accès avant d’ouvrir à une équipe. |
+| Cycle budgétaire | 🟢 Utilisable dès maintenant | Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble. |
+| Du PLF 2027 au BP 2027 | 🟢 Utilisable dès maintenant, en estimation | Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
+| L’analyse des besoins sociaux | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : on cherche le premier volontaire, café non fourni. |
+| La Boussole de territoire | 🔵 Démonstration | Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l’a éprouvée sur un vrai projet. |
+| Vivre dans un territoire | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Raconter le pays, le robot ne sait pas faire : les textes et l’identité reviennent au territoire. |
+| Fabriquer et maintenir ses outils | 🟢 Utilisable dès maintenant | La méthode sert chaque jour dans un département, qui va bien, merci. La version publique y ajoute les repères de l’ANSSI, sans label ni certification. Ce qui n’a pas encore été essayé est écrit. |
 
 « Utilisable dès maintenant » veut dire que l'outil fonctionne et que ses limites sont écrites, **pas qu'un juriste, un comptable public ou l'État l'a validé**. Ces outils sont construits avec l'IA et l'expérience d'une fonctionnaire, plus de 24 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste.
 
