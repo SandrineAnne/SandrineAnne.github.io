@@ -20,7 +20,7 @@
   "nom": "Une base Grist, avec l’IA", "sert": "Remplacer un tableau Excel partagé par une base simple, avec son guichet unique. Un assistant IA aide à la construire.",
   "image": "grist-ia.webp", "alt": "Deux bases Grist de démonstration. Derrière, le planning d’une équipe : une ligne par agent, une couleur par situation. Devant, le guichet unique : une case de recherche, trois chiffres du jour et un bouton par action, comme « Ajouter un site » ou « Signaler une anomalie ».",
   "liens": [["Découvrir la méthode", "https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM"]],
-  "fichier": "https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM/blob/main/docs/demonstrations.md", "libelleFichier": "Essayer une base", "poids": "dix au choix",
+  "fichier": "/Construire-base-Grist-avec-un-LLM/", "libelleFichier": "Essayer une base", "poids": "onze au choix",
   "note": "La méthode se lit sur GitHub. L’assistant travaille sur des données inventées : les vraies ne lui sont jamais montrées.",
   "film": "/films/grist.html", "duree": "2 min 57", "code": "Construire-base-Grist-avec-un-LLM"},
  {"id": "cycle-budgetaire", "court": "Cycle budgétaire", "heure": "14 h", "ciel": "plein", "objet": "cafe",
