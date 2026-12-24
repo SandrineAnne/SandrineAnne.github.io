@@ -106,7 +106,7 @@ page = f'''<!DOCTYPE html>
 <li><a href="{DEPOT}skills-collectivites">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir.</span></li>
 <li><a href="/fraicheur-des-outils/">Vérifier que les outils sont à jour</a><span>Un robot relit les dates chaque mardi.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
-<footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}?tab=repositories">Le code de chaque outil</a>. Cette page ne dépose aucun cookie et ne compte pas les visites.</p>
+<footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}">Les outils en images et leur code</a>. Cette page ne dépose aucun cookie et ne compte pas les visites.</p>
 <p>Les mairies dessinées existent vraiment, dans le Loiret : elles sont redessinées d’après des photos (<a href="{DEPOT}SandrineAnne.github.io/blob/main/images/MAIRIES.md">lesquelles, auteurs et licences</a>) et n’ont pas de lien avec les outils.</p>
 <p>Photos visibles dans les écrans : mairies, <a href="{DEPOT}Assistant-des-secretaires-de-mairies/blob/main/images/mairies/CREDITS.md">auteurs et licences</a> ; bateaux de Loire à Jargeau, Roulex_45, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>.</p></div></footer>
 <script>{SCRIPT}</script>

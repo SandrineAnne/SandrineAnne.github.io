@@ -6,6 +6,8 @@
 
 **Une seule adresse pour tous les outils.** Un clic les ouvre dans le navigateur.
 
+Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://github.com/SandrineAnne)**.
+
 | Dans la journée | L'outil | Ouvrir |
 |---|---|---|
 | **8 h 30.** Le toit de l'école fuit | Achat juste | [Ouvrir](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [Voir le film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) |
