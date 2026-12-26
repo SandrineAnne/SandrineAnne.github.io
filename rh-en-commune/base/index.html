@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Installer la base RH en commune dans Grist</title>
+<meta name="description" content="Quatre gestes pour installer l’atelier du centre de gestion dans Grist. Prototype non officiel, questions inventées.">
+<style>
+:root { --encre: #1a2145; --second: #505a80; --bleu: #283583; --pale: #e6eafb; --fond: #f3f5fc; --trait: #d5daee; --jaune-p: #ffefc9; --ocre: #6b4700; }
+* { box-sizing: border-box; margin: 0; }
+body { font: 1.08rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--encre); background: var(--fond); }
+a { color: var(--bleu); text-underline-offset: .18em; } a:focus-visible { outline: 3px solid #ffb800; outline-offset: 3px; border-radius: 6px; }
+header { background: var(--bleu); color: #fff; } header > div, main, footer { max-width: 58rem; margin: 0 auto; padding: 0 1.4rem; }
+header > div { padding-top: 2.4rem; padding-bottom: 2.6rem; } h1 { font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; } header p { margin-top: .7rem; font-size: 1.16rem; max-width: 40rem; color: #dfe4fb; }
+ol { list-style: none; padding: 0; margin-top: 1.6rem; display: grid; gap: 1rem; counter-reset: n; } ol > li { counter-increment: n; background: #fff; border: 1px solid var(--trait); border-radius: 16px; padding: 1.3rem 1.4rem 1.4rem 4.6rem; position: relative; }
+ol > li::before { content: counter(n); position: absolute; left: 1.3rem; top: 1.25rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--pale); color: var(--bleu); font-weight: 750; display: grid; place-items: center; }
+h2 { font-size: 1.28rem; letter-spacing: -.01em; line-height: 1.3; } li p { margin-top: .3rem; } .sec { color: var(--second); }
+.b { display: inline-block; margin-top: .85rem; background: var(--bleu); color: #fff; font-weight: 650; text-decoration: none; padding: .7rem 1.25rem; border-radius: 12px; min-height: 48px; } .b:hover { background: #1c2668; }
+img { display: block; max-width: 100%; height: auto; margin-top: 1rem; border: 1px solid var(--trait); border-radius: 12px; }
+section { margin-top: 2.4rem; } section ul { margin-top: .6rem; padding-left: 1.2rem; display: grid; gap: .5rem; } section > p { margin-top: .5rem; max-width: 44rem; } .avis { background: var(--jaune-p); color: var(--ocre); border-radius: 16px; padding: 1.2rem 1.4rem; }
+footer { padding-top: 2.4rem; padding-bottom: 3rem; color: var(--second); font-size: .98rem; }
+@media (max-width: 560px) { ol > li { padding: 4rem 1.1rem 1.2rem; } ol > li::before { left: 1.1rem; top: 1.1rem; } }
+</style>
+</head>
+<body>
+<header><div><h1>Installer la base « RH en commune » dans Grist</h1><p>Quatre gestes, sans informaticien. La base arrive complète : 18 pages, prêtes à essayer, avec des questions inventées.</p></div></header>
+<main>
+<ol>
+<li><h2>Télécharger le fichier</h2><p>Il se range dans « Téléchargements ». Ne pas l’ouvrir : l’ordinateur ne connaît pas ce format, c’est normal.</p><a class="b" href="RH-en-commune-atelier.grist" download>Télécharger la base (0,9 Mo)</a></li>
+<li><h2>Ouvrir le Grist de l’État et se connecter</h2><p>La connexion se fait avec ProConnect et l’adresse professionnelle.</p><a class="b" href="https://grist.numerique.gouv.fr" target="_blank" rel="noopener">Ouvrir grist.numerique.gouv.fr</a></li>
+<li><h2>« Ajouter », puis « Importer un document »</h2><p>Le bouton « Ajouter » est en haut à gauche. Choisir ensuite le fichier <strong>RH-en-commune-atelier.grist</strong>.</p><img src="menu.png" width="345" height="241" alt="Dans Grist, le bouton « Ajouter » ouvre un menu. La deuxième ligne est « Importer un document »."></li>
+<li><h2>La base s’ouvre sur l’atelier</h2><p>Une visite guidée de neuf bulles se lance. Pour vérifier que tout marche : écrire « arrêt maladie » dans la recherche, puis ouvrir la page « Offres d’emploi ». Une fiche et une carte s’affichent.</p><img src="atelier.png" width="1400" height="780" alt="L’atelier du centre de gestion : le menu à gauche, la recherche « Une commune appelle » au centre, les questions à traiter dessous."></li>
+</ol>
+<section class="avis"><h2>Une page reste blanche ?</h2><p>Le Grist utilisé est sans doute plus ancien. Il faut la version 1.7.23, ou une plus récente. Le numéro se demande à la personne qui tient le serveur.</p></section>
+<section><h2>Avant de s’en servir pour de vrai</h2><ul>
+<li><strong>Montrer la base au service informatique</strong> et à la personne chargée de la protection des données.</li>
+<li><strong>Choisir qui y entre</strong> : bouton « Partager », puis « Gérer les utilisateurs ». La base arrive privée, elle doit le rester.</li>
+<li><strong>Effacer les exemples</strong> : les questions et les communes marquées « inventée ». La page « Entretenir la base » dit quand il n’en reste plus.</li>
+<li><strong>Ne jamais écrire</strong> le nom d’un agent, ni une information médicale.</li>
+</ul></section>
+<section><h2>Pour un autre département</h2><p>L’essai marche partout. Mais les communes, les services, les tarifs et les offres d’emploi sont ceux du Loiret : ils sont à remplacer avant de s’en servir.</p></section>
+<section><h2>Ce qui sort de la base</h2><p>Rien. Les pages lisent trois listes publiques sur internet : les fiches, les messages pour l’IA et les offres d’emploi. Les questions des communes restent dans Grist.</p></section>
+<section><h2>Un Grist installé en interne ?</h2><p>Le même fichier et les mêmes gestes, à l’adresse de ce Grist.</p></section>
+</main>
+<footer><p>Prototype non officiel, données publiques et questions inventées. Fichier du 26 décembre 2026, sans historique ni adresse de courriel. Installé et essayé ce jour-là sur un Grist 1.7.23, la version du Grist de l’État à la même date.</p><p><a href="../">L’outil des communes</a>, <a href="../centre/">la page du centre de gestion</a></p></footer>
+</body>
+</html>
