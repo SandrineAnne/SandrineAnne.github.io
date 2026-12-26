@@ -71,6 +71,10 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
 
+« Communes et conventions » s'ouvre sur une carte : une commune, une lumière. Choisir un service allume les communes qui y adhèrent.
+
+![La carte des services, au-dessus du tableau des communes](images/services.webp)
+
 La base se lit sans compte, et personne ne peut la modifier par ce lien. Pour y écrire : se connecter à Grist (compte gratuit), cliquer sur l'icône de partage en haut à droite, puis « Travailler sur une copie ». Les questions et les réponses sont inventées.
 
 ## Ce que ces outils ne font pas
