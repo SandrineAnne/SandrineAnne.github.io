@@ -22,7 +22,7 @@ Les centres de gestion ont déjà des logiciels pour les carrières, les instanc
 
 Le chemin d'une question :
 
-1. Une commune appelle. Le centre note sa question dans l'atelier. La règle s'ouvre pour cette commune, et la réponse est prête.
+1. Une commune appelle. Le centre écrit deux mots dans l'atelier : la fiche s'affiche pendant la frappe. La réponse est prête.
 2. La même question revient trois fois. L'atelier propose d'écrire une précision.
 3. Une personne l'écrit, une autre la relit.
 4. Toutes les mairies lisent la précision dans leur outil.
@@ -77,6 +77,14 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 ### 4. Dans l'atelier
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
+
+**Une commune appelle.** Écrire deux mots, « arrêt maladie ». La fiche s'affiche pendant la frappe, avec les étapes, les modèles à remplir, les fiches officielles et les décisions de justice.
+
+![« arret maladie » : la fiche s'affiche pendant la frappe](images/fiche.webp)
+
+**La question est complexe ?** Une page écrit un prompt d'expert, déjà rempli avec la fiche, ses textes et ses décisions, sans aucun nom. Il se colle dans une IA reliée à Légifrance et à JusticeLibre. Une personne du centre relit et décide.
+
+![Une question complexe : le prompt est prêt à copier](images/complexe.webp)
 
 **Où en est chaque demande ?** La page « Suivi des demandes » montre un fil par question : en cours, en attente de la commune, en retard, répondue. Un clic ouvre la fiche, où l'on répond, relance ou confie.
 
