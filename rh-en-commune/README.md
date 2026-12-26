@@ -6,20 +6,23 @@
 
 ### [➜ L'histoire en une minute, dans la Drôme](https://sandrineanne.github.io/rh-en-commune/drome/) · [et dans le Loiret](https://sandrineanne.github.io/rh-en-commune/decouvrir/)
 
-### [➜ Ouvrir l'outil](https://sandrineanne.github.io/rh-en-commune/) · [➜ Ouvrir la base partagée, dans Grist](https://docs.getgrist.com/eouNTRYtaUj6/RH-en-commune-latelier-du-centre-de-gestion-prototype-exemples-inventes)
+### [➜ L'outil des mairies](https://sandrineanne.github.io/rh-en-commune/) · [➜ La page du centre](https://sandrineanne.github.io/rh-en-commune/centre/) · [➜ L'atelier, dans Grist](https://docs.getgrist.com/eouNTRYtaUj6/RH-en-commune-latelier-du-centre-de-gestion-prototype-exemples-inventes)
 
 > **Prototype d'essai, avec les données publiques du Loiret.** Ce n'est pas un outil du Centre de gestion du Loiret et il n'engage personne. Aucun juriste n'a encore relu ses règles : tout se vérifie avant de s'en servir.
 
-## Deux outils qui se parlent
+## Trois outils, chacun pour un manque
 
-| | Pour qui | Ce que c'est |
+| | Pour qui | Le manque |
 |---|---|---|
-| **RH en commune** | La mairie, et le centre de gestion quand une commune appelle | Une page web. Pas de compte, rien à installer |
-| **L'atelier** | L'équipe du centre de gestion | Une base Grist, où l'on travaille à plusieurs |
+| **L'outil des mairies** | La secrétaire de mairie | Être seule devant une question de personnel, sans savoir quelle règle s'applique ni qui appeler |
+| **La page du centre** | Le centre de gestion | Répondre vite à une commune, avec la règle pour elle et le texte de loi |
+| **L'atelier** | L'équipe du centre | Ne plus redire trente fois la même réponse |
+
+Les centres de gestion ont déjà des logiciels pour les carrières, les instances, la médecine, les concours, et souvent pour suivre les demandes. **Rien de cela n'est refait ici.** Un centre qui a déjà son logiciel de suivi le garde.
 
 Le chemin d'une question :
 
-1. Une commune appelle. Le centre note sa question dans l'atelier, et répond.
+1. Une commune appelle. Le centre note sa question dans l'atelier. La règle s'ouvre pour cette commune, et la réponse est prête.
 2. La même question revient trois fois. L'atelier propose d'écrire une précision.
 3. Une personne l'écrit, une autre la relit.
 4. Toutes les mairies lisent la précision dans leur outil.
@@ -46,13 +49,17 @@ Ouvrir la situation. Chaque étape a sa date, son courrier et le passage exact d
 
 ### 2. Comme un centre de gestion
 
-Cliquer sur « Au centre de gestion », en haut. Écrire la commune et sa question ensemble : « jouy retraite ».
+Ouvrir [la page du centre](https://sandrineanne.github.io/rh-en-commune/centre/). Écrire la commune et sa question ensemble : « jouy retraite ».
 
-![Le côté centre de gestion : la carte des communes et la recherche](images/centre.webp)
+![La page du centre : ce qui presse, la recherche, la carte](images/centre.webp)
 
 La page « Mises à jour » donne des consignes prêtes à copier dans une IA. L'IA cherche et prépare, une personne relit et signe.
 
 ![Une consigne prête à copier](images/consignes.webp)
+
+Avant de publier, la page contrôle tout : les réponses, les textes de loi, le calendrier, les conventions. Une seule réponse cassée, et rien ne part.
+
+![Huit contrôles avant de publier](images/controle.webp)
 
 ### 3. Composer un poste à plusieurs
 
@@ -60,7 +67,7 @@ Dans le Loiret, 28 communes ont cherché en 2026 un ou une secrétaire de mairie
 
 ![Trois communes réunies : la carte à gauche, la semaine et le contrat à droite](images/postes.webp)
 
-1. Ouvrir « [Les postes à partager](https://sandrineanne.github.io/rh-en-commune/#/centre/recrutements) », ou la [carte de la Drôme](https://sandrineanne.github.io/rh-en-commune/drome/postes/).
+1. Ouvrir « [Les postes à partager](https://sandrineanne.github.io/rh-en-commune/centre/#/centre/recrutements) », ou la [carte de la Drôme](https://sandrineanne.github.io/rh-en-commune/drome/postes/).
 2. Choisir un métier, puis une commune. Les voisines des départements limitrophes sont là aussi.
 3. Régler les heures : la semaine se remplit, et la page dit ce que ce total change pour l'agent.
 4. Comparer quatre formes de contrat, avec le texte de loi, puis télécharger le projet d'accord.
@@ -71,11 +78,25 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
 
+Ouvrir une question, puis « Préparer la réponse » : la règle s'affiche pour cette commune. Un clic met l'essentiel et les textes dans la réponse.
+
+![La règle pour une commune, ouverte depuis sa question](images/regle.webp)
+
+Une question qui attend la commune remonte toute seule, avec le message de relance. Une ancienne réponse prévient quand une règle a changé depuis.
+
 « Communes et conventions » s'ouvre sur une carte : une commune, une lumière. Choisir un service allume les communes qui y adhèrent.
 
 ![La carte des services, au-dessus du tableau des communes](images/services.webp)
 
 La base se lit sans compte, et personne ne peut la modifier par ce lien. Pour y écrire : se connecter à Grist (compte gratuit), cliquer sur l'icône de partage en haut à droite, puis « Travailler sur une copie ». Les questions et les réponses sont inventées.
+
+## Toujours à jour
+
+- **Une seule adresse.** Le centre publie au même endroit, les mairies la gardent en favori.
+- **Un fichier ancien le dit**, et vérifie d'un clic s'il existe plus récent.
+- **Un code de version**, en bas de page, se lit au téléphone : même code, même outil.
+- **Chaque page prévient** quand ses tarifs, son calendrier ou ses règles ont vieilli.
+- **Rien n'entre sans signature**, et une règle neuve dit laquelle elle remplace.
 
 ## Ce que ces outils ne font pas
 

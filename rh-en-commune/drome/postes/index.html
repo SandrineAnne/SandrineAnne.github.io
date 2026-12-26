@@ -452,7 +452,7 @@ const PO = (() => {
   return { monter, EXEMPLES };
 })();
 
-const [, commune, famille] = location.hash.split('/'), mention = 'Projet à relire avec le centre de gestion. Préparé avec « RH en commune », prototype non officiel, version 0.7.0.';
+const [, commune, famille] = location.hash.split('/'), mention = 'Projet à relire avec le centre de gestion. Préparé avec « RH en commune », prototype non officiel, version 0.8.0.';
 const nomme = r => (/^L\. /.test(r) ? 'Code général de la fonction publique, ' + r : r.replace(/^CGCT /, 'Code général des collectivités territoriales, '));
 window.POSTES = PO.monter(document.querySelector('#postes'), window.DONNEES, { commune, famille, jour: new Date().toISOString().slice(0, 10), lien: r => '<a href="' + LIENS[r] + '" target="_blank" rel="noopener noreferrer">' + nomme(r) + '</a>',
   adresse: (c, f) => history.replaceState(null, '', c ? '#/' + c + '/' + f : f === 'secretariat' ? location.pathname : '#//' + f),
