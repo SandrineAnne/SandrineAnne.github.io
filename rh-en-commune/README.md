@@ -104,6 +104,8 @@ Une question qui attend la commune remonte toute seule, avec le message de relan
 
 ![La carte des services, au-dessus du tableau des communes](images/services.webp)
 
+**L'installer dans son propre Grist** (celui de l'État, ou un Grist interne) : [quatre gestes et un fichier](https://sandrineanne.github.io/rh-en-commune/base/).
+
 La base se lit sans compte, et personne ne peut la modifier par ce lien. Pour y écrire : se connecter à Grist (compte gratuit), cliquer sur l'icône de partage en haut à droite, puis « Travailler sur une copie ». Les questions et les réponses sont inventées.
 
 ## Toujours à jour
