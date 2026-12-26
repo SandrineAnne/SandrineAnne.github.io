@@ -1,0 +1,1082 @@
+{
+ "lu": "2026-12-25",
+ "bases": [
+  "JusticeLibre",
+  "Légifrance"
+ ],
+ "decisions": [
+  {
+   "id": "CETATEXT000053438899",
+   "n": "495187",
+   "j": "Conseil d’État",
+   "d": "2026-02-03",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "maladie",
+    "inapte"
+   ],
+   "titre": "Un avis médical contesté ne prive pas la commune de sa décision",
+   "dit": "Après douze mois d’arrêt, si l’avis médical est contesté, la commune prend une décision provisoire, sans dépasser un an de congé de maladie ordinaire. Attention aux mots de l’arrêté : une commune qui avait écrit « jusqu’à sa réintégration » n’a pas pu licencier l’agent après un seul refus de poste.",
+   "passage": "il appartient à l'employeur, qui ne peut légalement lui accorder de congé de maladie ordinaire au-delà d'une période d'un an, de prendre une décision provisoire pour le placer dans l'une des positions prévues par son statut, sous réserve de régularisation ultérieure au vu de l'avis du comité médical supérieur.",
+   "regle": {
+    "r": "Décret 87-602, art. 17",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045350625"
+   },
+   "prudence": "Le comité médical s’appelle aujourd’hui conseil médical.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053438899"
+  },
+  {
+   "id": "CETATEXT000037599976",
+   "n": "412684",
+   "j": "Conseil d’État",
+   "d": "2018-11-09",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "maladie",
+    "longue",
+    "inapte"
+   ],
+   "titre": "Le demi-traitement versé en attendant l’avis reste à l’agent",
+   "dit": "Quand les droits à maladie sont épuisés, la commune saisit le conseil médical et continue à verser la moitié du traitement jusqu’à la décision. Elle ne peut pas réclamer ces sommes ensuite, même si la disponibilité est prononcée avec effet rétroactif.",
+   "passage": "de verser à l'agent un demi-traitement dans l'attente de la décision du comité médical",
+   "regle": {
+    "r": "Décret 87-602, art. 17",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045350625"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000037599976"
+  },
+  {
+   "id": "CETATEXT000055316339",
+   "n": "507360",
+   "j": "Conseil d’État",
+   "d": "2026-12-21",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "longue",
+    "reprise",
+    "inapte"
+   ],
+   "titre": "Le maire décide de l’adaptation du poste, après avoir écouté les médecins",
+   "dit": "Si l’agent peut reprendre sur un poste adapté, la commune doit chercher ce poste. Les propositions des médecins comptent, sans l’obliger à la lettre : c’est à elle de dire si le poste convient, et le juge vérifie.",
+   "passage": "L'autorité territoriale apprécie, sous le contrôle du juge, si le poste auquel elle affecte l'agent est adapté à son état physique.",
+   "regle": {
+    "r": "Décret 85-603, art. 24",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043498231"
+   },
+   "prudence": "Décision toute récente, sur une affaire de 2021. Expliquer par écrit tout écart avec la proposition du médecin.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055316339"
+  },
+  {
+   "id": "CETATEXT000044110222",
+   "n": "440983",
+   "j": "Conseil d’État",
+   "d": "2021-09-27",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "accident",
+    "entretien"
+   ],
+   "titre": "Un entretien qui se passe mal n’est pas un accident de service",
+   "dit": "Un entretien annuel ou un reproche du chef de service, dit normalement, n’est pas un accident de service, même si l’agent en sort très atteint. C’est différent si les propos ou le comportement dépassent la limite.",
+   "passage": "Sauf à ce qu'il soit établi qu'il aurait donné lieu à un comportement ou à des propos excédant l'exercice normal du pouvoir hiérarchique, lequel peut conduire le supérieur hiérarchique à adresser aux agents des recommandations, remarques, reproches ou à prendre à leur encontre des mesures disciplinaires, un entretien, notamment d'évaluation, entre un agent et son supérieur hiérarchique, ne saurait être regardé comme un événement soudain et violent susceptible d'être qualifié d'accident de service, quels que soient les effets qu'il a pu produire sur l'agent.",
+   "regle": {
+    "r": "L. 822-18",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424561"
+   },
+   "prudence": "La souffrance de l’agent reste à prendre au sérieux : voir « Un agent va mal ».",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000044110222"
+  },
+  {
+   "id": "CETATEXT000054970239",
+   "n": "498762",
+   "j": "Conseil d’État",
+   "d": "2026-10-09",
+   "poids": "",
+   "s": [
+    "accident"
+   ],
+   "titre": "Un malaise pendant le service est présumé être un accident du service",
+   "dit": "Un agent fait un malaise en patrouille et se blesse en tombant. La commune ne peut pas refuser l’accident parce qu’il ne se sentait pas bien en arrivant ou parce qu’il disait prendre des médicaments. Pour refuser, il faut une faute personnelle ou une circonstance bien établie.",
+   "passage": "lorsqu'un fonctionnaire est victime d'un tel accident, cet accident, avant comme après l'entrée en vigueur des dispositions de l'ordonnance du 19 janvier 2017, est, quelle qu'en soit la cause, présumé imputable au service s'il est survenu dans le temps et le lieu du service, dans l'exercice ou à l'occasion de l'exercice par le fonctionnaire de ses fonctions ou d'une activité qui en constitue le prolongement normal, en l'absence de faute personnelle ou de toute autre circonstance particulière détachant l'accident du service.",
+   "regle": {
+    "r": "L. 822-18",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424561"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054970239"
+  },
+  {
+   "id": "CETATEXT000022364513",
+   "n": "314148",
+   "j": "Conseil d’État",
+   "d": "2010-01-29",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "accident"
+   ],
+   "titre": "Un détour involontaire ne fait pas perdre l’accident de trajet",
+   "dit": "Un agent qui s’endort dans le train et rate sa gare est toujours sur son trajet. Avant de refuser, la commune regarde si l’écart était voulu.",
+   "passage": "cet écart par rapport au trajet habituel de l'intéressé est dû à l'assoupissement de ce dernier et ne traduit aucune intention de sa part de ne pas rejoindre directement son domicile dans un délai habituel",
+   "regle": {
+    "r": "L. 822-19",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424559"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000022364513"
+  },
+  {
+   "id": "CETATEXT000051697994",
+   "n": "472198",
+   "j": "Conseil d’État",
+   "d": "2025-06-05",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "accident",
+    "risques"
+   ],
+   "titre": "Accident ou maladie du service : l’agent peut demander une indemnité en plus, même sans faute de la commune",
+   "dit": "La rente ou l’allocation ne couvre pas tout. L’agent peut demander à la commune de réparer ses autres préjudices. Et si la commune a commis une faute, il peut demander la réparation de tout. À déclarer à l’assurance.",
+   "passage": "Ces dispositions ne font en revanche pas obstacle à ce que le fonctionnaire qui subit, du fait de l'invalidité ou de la maladie, des préjudices patrimoniaux d'une autre nature ou des préjudices personnels, obtienne de la personne publique qui l'emploie, même en l'absence de faute de celle-ci, une indemnité complémentaire réparant ces chefs de préjudice.",
+   "regle": {
+    "r": "L. 822-18",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424561"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000051697994"
+  },
+  {
+   "id": "CETATEXT000007726887",
+   "n": "62553",
+   "j": "Conseil d’État",
+   "d": "1987-03-20",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "naissance",
+    "stage"
+   ],
+   "titre": "On ne met pas fin au stage d’un agent enceinte",
+   "dit": "Mettre fin avant son terme au stage d’un agent enceinte est interdit, sauf nécessité propre au service public. Une petite ville a dû verser une indemnité.",
+   "passage": "Considérant que le principe général, dont s'inspire l'article L.122-25-2 du code du travail, qui interdit de licencier une femme en état de grossesse lorsqu'aucune nécessité propre au service public ne s'y oppose, s'applique aux décisions mettant fin, avant l'expiration de son stage, aux fonctions d'un agent public stagiaire",
+   "regle": null,
+   "prudence": "Arrêt ancien (1987), dont le principe est toujours appliqué.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000007726887"
+  },
+  {
+   "id": "CETATEXT000027651375",
+   "n": "11VE02963",
+   "j": "Cour administrative d’appel de Versailles",
+   "d": "2013-05-30",
+   "poids": "",
+   "s": [
+    "recruter"
+   ],
+   "titre": "Quatre jours entre l’annonce du poste et l’arrêté : trop court",
+   "dit": "La vacance du poste doit être publiée assez tôt pour que des candidats se présentent. Quatre jours n’ont pas suffi, et l’arrêté a été annulé à la demande du préfet.",
+   "passage": "eu égard à la brièveté de ce délai, l'arrêté litigieux du 6 décembre 2010 portant avancement de Mme A...au grade de rédacteur principal a été pris en méconnaissance des dispositions législatives précitées",
+   "regle": {
+    "r": "L. 313-4",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044427020"
+   },
+   "prudence": "Arrêt d’une cour d’appel, sur les textes d’avant 2022. Vérifier avec le centre le délai demandé aujourd’hui.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000027651375"
+  },
+  {
+   "id": "CETATEXT000044806174",
+   "n": "441863",
+   "j": "Conseil d’État",
+   "d": "2021-12-30",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "recruter",
+    "mutation"
+   ],
+   "titre": "Une enquête pénale cachée par le candidat ne permet pas d’annuler son recrutement",
+   "dit": "Aucun texte n’oblige un fonctionnaire qui demande sa mutation à parler d’une enquête en cours. La commune qui l’a recruté ne peut pas retirer sa décision à tout moment pour ce motif.",
+   "passage": "aucune disposition législative ou réglementaire ne faisant obligation à un fonctionnaire d'informer la collectivité publique auprès de laquelle il postule dans le cadre d'une procédure de mutation de l'existence d'une enquête pénale le mettant en cause, il ne peut être regardé comme ayant commis une fraude en n'en faisant pas état.",
+   "regle": {
+    "r": "L. 512-24",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425730"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000044806174"
+  },
+  {
+   "id": "CETATEXT000020868227",
+   "n": "283256",
+   "j": "Conseil d’État",
+   "d": "2008-12-31",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "recruter",
+    "fincdd"
+   ],
+   "titre": "Un contrat mal fait se régularise avant de se rompre",
+   "dit": "Un contrat irrégulier donne quand même des droits à l’agent. La commune lui propose d’abord un contrat en règle, ou un autre emploi de même niveau. Le licenciement ne vient qu’après.",
+   "passage": "lorsque le contrat est entaché d'une irrégularité, notamment parce qu'il méconnaît une disposition législative ou réglementaire applicable à la catégorie d'agents dont relève l'agent contractuel en cause, l'administration est tenue de proposer à celui-ci une régularisation de son contrat afin que son exécution puisse se poursuive régulièrement",
+   "regle": {
+    "r": "L. 332-8",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048778058"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000020868227"
+  },
+  {
+   "id": "CETATEXT000055316330",
+   "n": "504249",
+   "j": "Conseil d’État",
+   "d": "2026-12-21",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "recruter",
+    "fincdd"
+   ],
+   "titre": "Transformer un CDI irrégulier en CDD pour ne pas le renouveler : interdit",
+   "dit": "Un CDI signé à tort en 2014 ne se change pas en CDD qui prend fin. Il faut proposer une régularisation, ou un autre emploi, ou licencier dans les formes. Découvrir l’erreur tard n’y change rien.",
+   "passage": "impliquait nécessairement que la régie municipale procède à la régularisation de son contrat ou de sa situation selon les modalités énoncées au point 3 ou, à défaut, à son licenciement, la circonstance que la régie se soit avisée tardivement de cette irrégularité étant sans incidence sur cette obligation.",
+   "regle": {
+    "r": "L. 332-8",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048778058"
+   },
+   "prudence": "Décision toute récente, qui reprend l’arrêt de principe du 31 décembre 2008 (n° 283256).",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000055316330"
+  },
+  {
+   "id": "CETATEXT000052400120",
+   "n": "23BX01076",
+   "j": "Cour administrative d’appel de Bordeaux",
+   "d": "2025-10-16",
+   "poids": "",
+   "s": [
+    "recruter",
+    "arrivee"
+   ],
+   "titre": "Une promesse d’embauche ferme et précise engage l’employeur",
+   "dit": "Un projet de contrat ou une simulation de paie ne suffisent pas à faire une promesse ; un engagement clair, si. Tant que tout n’est pas vérifié, l’écrire au candidat.",
+   "passage": "La responsabilité de l'administration est susceptible d'être retenue en cas de promesse non tenue de recrutement si le demandeur démontre l'existence d'un engagement ferme et précis qui n'aurait pas été respecté à son égard.",
+   "regle": null,
+   "prudence": "Arrêt d’une cour d’appel. Il concerne un hôpital, qui n’a rien eu à payer faute de promesse ferme.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000052400120"
+  },
+  {
+   "id": "CETATEXT000023958615",
+   "n": "318644",
+   "j": "Conseil d’État",
+   "d": "2011-05-04",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "renfort",
+    "recruter"
+   ],
+   "titre": "Un « vacataire » employé en continu n’est pas un vacataire",
+   "dit": "Si le besoin est permanent et que la commune rappelle toujours la même personne, le juge peut y voir un vrai contrat, avec les droits qui vont avec. Le mot écrit sur le papier ne suffit pas.",
+   "passage": "sans rechercher si, d'une part, les fonctions qu'occupait Mme B...correspondaient à un besoin permanent de la ville de Fourmies et, d'autre part, si celle-ci, en faisant appel de manière constante au même agent, n'avait pas en fait instauré avec Mme B...un lien contractuel qui présente les caractéristiques énoncées à l'article 3 de la loi du 26 janvier 1984",
+   "regle": {
+    "r": "L. 332-8",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048778058"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000023958615"
+  },
+  {
+   "id": "CETATEXT000030445617",
+   "n": "371664",
+   "j": "Conseil d’État",
+   "d": "2015-03-20",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "remplacer",
+    "renfort",
+    "fincdd"
+   ],
+   "titre": "Trop de CDD à la suite : l’agent a droit à une indemnité",
+   "dit": "Vingt-huit contrats et avenants en un peu plus de sept ans, même pour remplacer des absents : le juge y a vu un abus. Il regarde les fonctions, le type d’employeur, le nombre et la durée totale des contrats.",
+   "passage": "un renouvellement abusif de contrats à durée déterminée ouvre à l'agent concerné un droit à l'indemnisation du préjudice qu'il subit lors de l'interruption de la relation d'emploi, évalué en fonction des avantages financiers auxquels il aurait pu prétendre en cas de licenciement s'il avait été employé dans le cadre d'un contrat à durée indéterminée",
+   "regle": {
+    "r": "L. 332-13",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044426686"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000030445617"
+  },
+  {
+   "id": "CETATEXT000041626672",
+   "n": "421291",
+   "j": "Conseil d’État",
+   "d": "2020-02-24",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "stage"
+   ],
+   "titre": "Refuser la titularisation : des faits précis, tirés du travail",
+   "dit": "Le refus se fonde sur des insuffisances constatées dans le travail. Si ces faits sont aussi des fautes, l’agent doit avoir pu donner ses observations.",
+   "passage": "que si les faits qu'elle retient caractérisent des insuffisances dans l'exercice des fonctions et la manière de servir de l'intéressé.",
+   "regle": {
+    "r": "R. 327-13",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051962285"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000041626672"
+  },
+  {
+   "id": "CETATEXT000025284592",
+   "n": "336362",
+   "j": "Conseil d’État",
+   "d": "2012-02-01",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "stage"
+   ],
+   "titre": "Dire en cours de stage que l’agent ne sera pas titularisé : illégal",
+   "dit": "Le maire peut alerter le stagiaire sur ce qui ne va pas. Il ne peut pas annoncer sa décision avant la fin du stage. Une commune a perdu pour l’avoir écrit au bout de sept mois.",
+   "passage": "la collectivité employeur ne peut, avant l'issue de la période probatoire, prendre d'autre décision que celle de licencier son stagiaire pour insuffisance professionnelle",
+   "regle": {
+    "r": "R. 327-66",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051962456"
+   },
+   "prudence": "Le décret de 1992 cité par l’arrêt a été remplacé en octobre 2025 par les articles R. 327-66 et suivants.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000025284592"
+  },
+  {
+   "id": "CETATEXT000031259789",
+   "n": "375356",
+   "j": "Conseil d’État",
+   "d": "2015-10-01",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "stage"
+   ],
+   "titre": "Prévenir le stagiaire peu avant la fin est permis",
+   "dit": "Mettre en garde le stagiaire, puis l’informer dans un délai raisonnable avant la fin du stage que la commune n’a pas l’intention de le titulariser, n’est pas une faute.",
+   "passage": "ces principes ne font pas obstacle à ce que l'autorité administrative mette en garde, le cas échéant, le stagiaire afin qu'il sache, dès avant la fin du stage, que sa titularisation peut être refusée si l'appréciation défavorable de l'administration sur sa manière de servir se confirme à l'issue de cette période, ni à ce qu'elle l'informe, dans un délai raisonnable avant la fin du stage, de son intention de ne pas le titulariser",
+   "regle": {
+    "r": "R. 327-66",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051962456"
+   },
+   "prudence": "Affaire jugée pour un hôpital ; le raisonnement est le même.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000031259789"
+  },
+  {
+   "id": "CETATEXT000043688507",
+   "n": "437768",
+   "j": "Conseil d’État",
+   "d": "2021-06-21",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "heures",
+    "supp"
+   ],
+   "titre": "Des horaires différents d’un agent à l’autre sont possibles",
+   "dit": "Dans un cycle annuel de travail, la commune peut faire des plannings individuels chaque mois. Elle respecte les durées maximales et les repos, mais n’a pas à donner les mêmes horaires à tous.",
+   "passage": "n'est pas tenue de définir, de manière uniforme, à l'intérieur de ces limites, le temps de travail de l'ensemble des agents du service, ni même de ceux qui exercent les mêmes fonctions.",
+   "regle": null,
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043688507"
+  },
+  {
+   "id": "CETATEXT000007852353",
+   "n": "134148",
+   "j": "Conseil d’État",
+   "d": "1995-02-22",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "supprimer",
+    "heures"
+   ],
+   "titre": "Transformer un poste, c’est en supprimer un : l’avis du comité est obligatoire",
+   "dit": "Changer la nature d’un emploi unique revient à le supprimer. Sans l’avis du comité social avant la délibération, celle-ci est annulée.",
+   "passage": "le comité technique paritaire n'a pas été consulté sur le projet de transformation de l'emploi de conducteur automobile en celui d'aide agent technique territorial, lequel emportait nécessairement la suppression de l'emploi unique de conducteur automobile",
+   "regle": {
+    "r": "L. 542-1",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425364"
+   },
+   "prudence": "Le comité technique paritaire s’appelle aujourd’hui comité social territorial.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000007852353"
+  },
+  {
+   "id": "CETATEXT000029621938",
+   "n": "368262",
+   "j": "Conseil d’État",
+   "d": "2014-10-22",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "supprimer"
+   ],
+   "titre": "Supprimer le poste d’un contractuel en CDI : chercher d’abord un reclassement",
+   "dit": "Avant de licencier un agent en CDI dont le poste disparaît, la commune cherche un autre emploi à lui proposer et garde la trace de ses recherches.",
+   "passage": "qu'il incombe à l'administration, avant de pouvoir prononcer le licenciement d'un agent contractuel recruté en vertu d'un contrat à durée indéterminée, motivé par la suppression, dans le cadre d'une réorganisation du service, de l'emploi permanent qu'il occupait, de chercher à reclasser l'intéressé",
+   "regle": null,
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000029621938"
+  },
+  {
+   "id": "CETATEXT000031240699",
+   "n": "372624",
+   "j": "Conseil d’État",
+   "d": "2015-09-25",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "supprimer",
+    "inapte"
+   ],
+   "titre": "Changer un agent de service, à grade et paie égaux, relève du maire",
+   "dit": "Si le changement ne touche ni aux droits, ni à la paie, ni aux responsabilités, l’agent ne peut pas l’attaquer devant le juge. C’est différent si le changement cache une discrimination.",
+   "passage": "les mesures prises à l'égard d'agents publics qui, compte tenu de leurs effets, ne peuvent être regardées comme leur faisant grief, constituent de simples mesures d'ordre intérieur insusceptibles de recours",
+   "regle": null,
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000031240699"
+  },
+  {
+   "id": "CETATEXT000037783306",
+   "n": "401812",
+   "j": "Conseil d’État",
+   "d": "2018-12-07",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "inapte"
+   ],
+   "titre": "Contractuel devenu inapte : reclassement avant licenciement",
+   "dit": "La règle vaut aussi pour les contractuels : quand l’inaptitude est définitive, la commune cherche un autre emploi avant de licencier. L’agent peut refuser ce qui lui est proposé.",
+   "passage": "lorsqu'il a été médicalement constaté qu'un salarié se trouve, de manière définitive, atteint d'une inaptitude physique à occuper son emploi, il incombe à l'employeur public, avant de pouvoir prononcer son licenciement, de chercher à reclasser l'intéressé, sans pouvoir imposer à celui-ci un reclassement.",
+   "regle": {
+    "r": "Décret 88-145, art. 13",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054175609"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000037783306"
+  },
+  {
+   "id": "CETATEXT000053910860",
+   "n": "510737",
+   "j": "Conseil d’État",
+   "d": "2026-04-17",
+   "poids": "",
+   "s": [
+    "inapte",
+    "retraite"
+   ],
+   "titre": "Retraite pour invalidité : pas avant la fin des congés, même non demandés",
+   "dit": "La commune ne peut pas mettre un agent à la retraite d’office pour invalidité tant qu’il lui reste des congés de maladie possibles, même s’il ne les a pas demandés. Lui signaler ce droit par écrit.",
+   "passage": "ne peut légalement être mis à la retraite d'office qu'à l'expiration des congés de maladie auxquels il est éligible, y compris lorsqu'il ne les a pas sollicités et qu'il n'en bénéficie pas effectivement.",
+   "regle": {
+    "r": "Décret 2003-1306, art. 30",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049428950"
+   },
+   "prudence": "Exception : une infirmité définitive et stabilisée.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053910860"
+  },
+  {
+   "id": "CETATEXT000052295741",
+   "n": "488350",
+   "j": "Conseil d’État",
+   "d": "2025-09-26",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "primes"
+   ],
+   "titre": "Une prime votée se verse tant que le conseil ne l’a pas supprimée",
+   "dit": "Le texte de l’État auquel la prime se réfère peut disparaître : la délibération de la commune continue de s’appliquer. Une petite commune a été condamnée pour avoir cessé de payer sans délibérer. Relire les vieilles délibérations.",
+   "passage": "la circonstance que le décret créant cette indemnité pour les fonctionnaires de l'Etat ait été abrogé par le décret du 5 mai 2017 déjà mentionné est, en l'absence d'abrogation du régime indemnitaire instauré pour ses agents, sans incidence sur l'obligation qu'avait la commune de continuer à leur verser cette indemnité.",
+   "regle": {
+    "r": "L. 714-4",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424763"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000052295741"
+  },
+  {
+   "id": "CETATEXT000054978974",
+   "n": "498763",
+   "j": "Conseil d’État",
+   "d": "2026-10-12",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "primes"
+   ],
+   "titre": "Oublier un cadre d’emplois dans la prime annuelle ne permet pas de la refuser",
+   "dit": "La délibération ne prévoyait pas la part de l’année (CIA) pour les rédacteurs. Une fois cet oubli jugé illégal, la collectivité ne peut plus refuser la prime à l’agent au seul motif que la délibération n’en parle pas : elle doit revoir sa situation.",
+   "passage": "faisait obstacle à ce que la métropole refuse à nouveau l'attribution d'un CIA à l'intéressée en se fondant sur la seule circonstance que la délibération fixant le régime indemnitaire en vigueur à la date de cette nouvelle décision ne prévoyait pas le versement d'une telle prime aux agents de son cadre d'emplois.",
+   "regle": {
+    "r": "L. 714-4",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424763"
+   },
+   "prudence": "La décision ne fixe pas de montant et n’oblige pas à voter une nouvelle délibération pour les années passées.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978974"
+  },
+  {
+   "id": "CETATEXT000043754064",
+   "n": "434665",
+   "j": "Conseil d’État",
+   "d": "2021-07-01",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "primes",
+    "maladie"
+   ],
+   "titre": "Trop versé à un agent : deux ans pour le réclamer",
+   "dit": "La commune peut réclamer une somme payée par erreur pendant deux ans, à partir du premier jour du mois qui suit le paiement, même si l’arrêté ne peut plus être retiré.",
+   "passage": "une somme indûment versée par une personne publique à l'un de ses agents au titre de sa rémunération peut, en principe, être répétée dans un délai de deux ans à compter du premier jour du mois suivant celui de sa date de mise en paiement sans que puisse y faire obstacle la circonstance que la décision créatrice de droits qui en constitue le fondement ne peut plus être retirée.",
+   "regle": {
+    "r": "L. 711-6",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046195858"
+   },
+   "prudence": "Le délai de deux ans ne vaut pas si l’agent n’a pas signalé un changement de sa situation.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000043754064"
+  },
+  {
+   "id": "CETATEXT000038713927",
+   "n": "413995",
+   "j": "Conseil d’État",
+   "d": "2019-07-01",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "primes",
+    "supp"
+   ],
+   "titre": "Somme due à un agent : elle se réclame pendant quatre ans",
+   "dit": "Un agent mal payé a quatre ans pour réclamer, à partir du 1er janvier qui suit l’année concernée. À vérifier avant de payer un ancien rappel.",
+   "passage": "le délai de prescription de la créance relative à ces services court, sous réserve des cas prévus à l'article 3 précité de la loi du 31 décembre 1968, à compter du 1er janvier de l'année suivant celle au titre de laquelle ils auraient dû être rémunérés",
+   "regle": {
+    "r": "Loi 68-1250, art. 1",
+    "u": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000878035"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000038713927"
+  },
+  {
+   "id": "CETATEXT000054151493",
+   "n": "503696",
+   "j": "Conseil d’État",
+   "d": "2026-05-26",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "avancement",
+    "entretien"
+   ],
+   "titre": "Tableau d’avancement : examiner chaque dossier, un par un",
+   "dit": "Avant d’établir le tableau, la commune compare le travail de tous les agents qui remplissent les conditions. L’absence de quelques entretiens annuels n’annule pas tout si l’examen a été sérieux.",
+   "passage": "pour établir le tableau d'avancement, l'autorité compétente doit avoir procédé à un examen approfondi de la valeur professionnelle et des acquis de l'expérience professionnelle de chacun des agents remplissant les conditions pour être promus.",
+   "regle": {
+    "r": "L. 522-24",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425506"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054151493"
+  },
+  {
+   "id": "CETATEXT000050690192",
+   "n": "497463",
+   "j": "Conseil d’État",
+   "d": "2024-11-29",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "retraite"
+   ],
+   "titre": "Métier à départ anticipé : l’agent apte peut rester",
+   "dit": "Pour un emploi de catégorie active, l’agent qui demande à continuer jusqu’à la limite d’âge ordinaire y a droit s’il est physiquement apte. La commune ne peut pas refuser au nom de l’intérêt du service.",
+   "passage": "est subordonné à la seule condition de son aptitude physique, sans qu'un refus puisse être opposé à sa demande pour un motif tiré de l'intérêt du service.",
+   "regle": {
+    "r": "L. 556-7",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047452899"
+   },
+   "prudence": "Ne concerne que les cadres d’emplois dont la limite d’âge est plus basse.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000050690192"
+  },
+  {
+   "id": "CETATEXT000038713949",
+   "n": "421573",
+   "j": "Conseil d’État",
+   "d": "2019-07-01",
+   "poids": "",
+   "s": [
+    "disponibilite"
+   ],
+   "titre": "L’agent en disponibilité qui veut revenir : un délai raisonnable, et le centre à prévenir",
+   "dit": "L’agent revient quand un poste de son grade se libère, dans un délai raisonnable. Sans poste, la commune saisit le centre de gestion. C’est à elle de prouver qu’elle n’avait rien à proposer.",
+   "passage": "Dans le cas où la collectivité dont relève l'agent qui a demandé sa réintégration ne peut lui proposer un emploi correspondant à son grade, elle doit saisir le centre national de la fonction publique territoriale ou le centre de gestion local afin qu'il lui propose tout emploi vacant correspondant à son grade.",
+   "regle": {
+    "r": "L. 514-6",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425626"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000038713949"
+  },
+  {
+   "id": "CETATEXT000008075005",
+   "n": "188818",
+   "j": "Conseil d’État",
+   "d": "1999-11-17",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "disponibilite"
+   ],
+   "titre": "Plus de trois ans de disponibilité : le droit au retour existe toujours",
+   "dit": "Après trois ans, l’agent n’a plus la priorité sur les trois premiers postes, et il ne peut pas demander à être gardé en surnombre. Mais il garde le droit de revenir, dans un délai raisonnable.",
+   "passage": "ces prescriptions n'ont ni pour objet ni pour effet de priver de tout droit à réintégration les fonctionnaires placés en disponibilité, notamment pour convenances personnelles, pendant une durée supérieure à trois ans",
+   "regle": {
+    "r": "L. 514-6",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425626"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008075005"
+  },
+  {
+   "id": "CETATEXT000023946449",
+   "n": "335370",
+   "j": "Conseil d’État",
+   "d": "2011-04-27",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "demission"
+   ],
+   "titre": "Démission : passé le délai, la commune ne peut plus l’accepter",
+   "dit": "Le délai pour répondre à une démission est impératif. Une acceptation tardive est illégale : l’agent doit écrire à nouveau. Dans une commune, ce délai est d’un mois.",
+   "passage": "elle se trouve dessaisie de l'offre de démission à l'expiration de ce délai, dont le respect constitue une garantie pour le fonctionnaire",
+   "regle": {
+    "r": "L. 551-2",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425192"
+   },
+   "prudence": "Affaire jugée pour l’État, dont le délai est de quatre mois. Pour une commune, la loi dit un mois.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000023946449"
+  },
+  {
+   "id": "CETATEXT000047773964",
+   "n": "463867",
+   "j": "Conseil d’État",
+   "d": "2023-06-30",
+   "poids": "",
+   "s": [
+    "demission"
+   ],
+   "titre": "Démissionner pour un CDI vite rompu peut ouvrir droit au chômage, payé par la commune",
+   "dit": "Un agent qui quitte la commune pour un CDI, rompu très vite par le nouvel employeur, peut avoir droit au chômage. Ici, le montage était une fraude, et la demande a été rejetée.",
+   "passage": "ayant quitté volontairement leur emploi en vue de reprendre une activité salariée à durée indéterminée, concrétisée par une embauche effective, à laquelle l'employeur met fin avant l'expiration d'un délai de 65 jours travaillés sont assimilés à des salariés involontairement privés d'emplois",
+   "regle": null,
+   "prudence": "Règles du chômage de 2019, modifiées depuis : faire vérifier le calcul par le centre.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000047773964"
+  },
+  {
+   "id": "CETATEXT000030866697",
+   "n": "374157",
+   "j": "Conseil d’État",
+   "d": "2015-07-10",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "fincdd"
+   ],
+   "titre": "Ne pas renouveler un contrat : toujours une raison liée au service",
+   "dit": "L’agent n’a pas droit au renouvellement. Mais la commune doit avoir un motif tiré de l’intérêt du service, et pouvoir le dire. Même règle si elle propose un contrat très différent.",
+   "passage": "un agent public qui a été recruté par un contrat à durée déterminée ne bénéficie ni d'un droit au renouvellement de son contrat ni, à plus forte raison, d'un droit au maintien de ses clauses, si l'administration envisage de procéder à son renouvellement ; que, toutefois, l'administration ne peut légalement décider, au terme de son contrat, de ne pas le renouveler ou de proposer à l'agent, sans son accord, un nouveau contrat substantiellement différent du précédent, que pour un motif tiré de l'intérêt du service",
+   "regle": {
+    "r": "Décret 88-145, art. 38",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041660606"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000030866697"
+  },
+  {
+   "id": "CETATEXT000051141365",
+   "n": "23LY02169",
+   "j": "Cour administrative d’appel de Lyon",
+   "d": "2025-02-05",
+   "poids": "",
+   "s": [
+    "fincdd"
+   ],
+   "titre": "Prévenir trop tard n’annule pas la fin du contrat, mais peut coûter",
+   "dit": "La fin du contrat reste valable si la commune prévient l’agent hors délai. L’agent peut en revanche demander une indemnité pour ce retard.",
+   "passage": "si la méconnaissance du délai de prévenance est susceptible d'engager la responsabilité de l'administration, elle n'entraîne pas l'illégalité de la décision de non-renouvellement du contrat",
+   "regle": {
+    "r": "Décret 88-145, art. 38",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041660606"
+   },
+   "prudence": "Arrêt d’une cour d’appel.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000051141365"
+  },
+  {
+   "id": "CETATEXT000053277503",
+   "n": "493053",
+   "j": "Conseil d’État",
+   "d": "2025-12-30",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "accord"
+   ],
+   "titre": "Rupture conventionnelle : le délai pour changer d’avis part de la convention signée des deux côtés",
+   "dit": "Le délai ne court que lorsque l’agent a en main un exemplaire signé par les deux parties. Remettre cet exemplaire contre signature, avec la date.",
+   "passage": "le délai de rétractation prévu à l'article 6 du décret du 31 décembre 2019 ne peut courir à son égard que s'il est effectivement en possession d'un exemplaire de la convention signé des deux parties.",
+   "regle": {
+    "r": "Décret 2019-1593, art. 6",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000041436928"
+   },
+   "prudence": "C’est la date d’envoi du courrier de l’agent qui compte, pas celle de sa réception.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053277503"
+  },
+  {
+   "id": "CETATEXT000053796791",
+   "n": "504838",
+   "j": "Conseil d’État",
+   "d": "2026-04-10",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "accord"
+   ],
+   "titre": "Une rupture conventionnelle peut être attaquée si l’agent n’était pas libre",
+   "dit": "Le juge vérifie que l’agent était libre de son choix : ni harcèlement, ni état de santé qui l’empêche de mesurer sa décision. Garder le compte rendu des entretiens. Ici, la convention a tenu.",
+   "passage": "la convention de rupture signée par l'administration et un de ses agents en application de l'article 72 de la loi du 6 août 2019 est au nombre des actes dont l'annulation pour excès de pouvoir peut être demandée au juge administratif.",
+   "regle": {
+    "r": "Décret 2019-1593, art. 2",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054636992"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053796791"
+  },
+  {
+   "id": "CETATEXT000024364411",
+   "n": "321225",
+   "j": "Conseil d’État",
+   "d": "2011-07-11",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "violence"
+   ],
+   "titre": "Harcèlement : l’agent apporte des indices, la commune doit s’expliquer",
+   "dit": "L’agent n’a pas à tout prouver. S’il donne des faits qui font penser à un harcèlement, c’est à la commune de montrer que ses décisions ont une autre raison. D’où l’intérêt d’écouter, d’enquêter et d’écrire.",
+   "passage": "il appartient à un agent public qui soutient avoir été victime d'agissements constitutifs de harcèlement moral, de soumettre au juge des éléments de fait susceptibles de faire présumer l'existence d'un tel harcèlement ; qu'il incombe à l'administration de produire, en sens contraire, une argumentation de nature à démontrer que les agissements en cause sont justifiés par des considérations étrangères à tout harcèlement",
+   "regle": {
+    "r": "L. 133-2",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044427628"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000024364411"
+  },
+  {
+   "id": "CETATEXT000037454771",
+   "n": "412897",
+   "j": "Conseil d’État",
+   "d": "2018-10-01",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "violence"
+   ],
+   "titre": "Protection fonctionnelle accordée : elle ne s’arrête que pour l’avenir, et sur des faits nouveaux",
+   "dit": "Passé quatre mois, la commune ne peut plus retirer la protection qu’elle a accordée, sauf fraude. Elle peut y mettre fin pour la suite si des éléments nouveaux montrent que les conditions ne sont pas réunies.",
+   "passage": "l'autorité administrative peut mettre fin à cette protection pour l'avenir si elle constate à la lumière d'éléments nouvellement portés à sa connaissance que les conditions de la protection fonctionnelle n'étaient pas réunies ou ne le sont plus",
+   "regle": {
+    "r": "L. 134-5",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044427614"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000037454771"
+  },
+  {
+   "id": "CETATEXT000028195236",
+   "n": "347704",
+   "j": "Conseil d’État",
+   "d": "2013-11-13",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "faute"
+   ],
+   "titre": "Le juge vérifie que la sanction est à la mesure de la faute",
+   "dit": "La sanction doit reposer sur des faits établis, qui sont bien des fautes, et rester proportionnée. Avant de choisir, regarder la gravité, le passé de l’agent et ses fonctions.",
+   "passage": "de rechercher si les faits reprochés à un agent public ayant fait l'objet d'une sanction disciplinaire constituent des fautes de nature à justifier une sanction et si la sanction retenue est proportionnée à la gravité de ces fautes",
+   "regle": {
+    "r": "L. 533-1",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425388"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000028195236"
+  },
+  {
+   "id": "CETATEXT000050803817",
+   "n": "490157",
+   "j": "Conseil d’État",
+   "d": "2024-12-19",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "faute"
+   ],
+   "titre": "Dire à l’agent qu’il a le droit de se taire",
+   "dit": "Dès qu’une procédure disciplinaire est ouverte, l’agent doit être informé de ce droit avant d’être entendu pour la première fois. L’écrire dans la convocation. L’oubli fait tomber la sanction si elle repose surtout sur ce qu’il a dit.",
+   "passage": "l'agent public faisant l'objet d'une procédure disciplinaire ne puisse être entendu sur les manquements qui lui sont reprochés sans qu'il soit préalablement informé du droit qu'il a de se taire.",
+   "regle": {
+    "r": "L. 532-4",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052323864"
+   },
+   "prudence": "Ce droit ne s’applique pas aux échanges ordinaires avec le chef de service.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000050803817"
+  },
+  {
+   "id": "CETATEXT000007974718",
+   "n": "142167",
+   "j": "Conseil d’État",
+   "d": "1997-06-11",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "faute"
+   ],
+   "titre": "Suspendre un agent : il suffit que les faits soient graves et vraisemblables",
+   "dit": "La suspension éloigne l’agent en attendant. Elle n’est pas une sanction : il n’est pas nécessaire que tout soit déjà prouvé, mais les faits doivent être sérieux.",
+   "passage": "présentaient, contrairement à ce qu'il affirme, un caractère suffisant de vraisemblance et de gravité pour justifier une telle mesure",
+   "regle": {
+    "r": "L. 531-1",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425446"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000007974718"
+  },
+  {
+   "id": "CETATEXT000008004335",
+   "n": "147511",
+   "j": "Conseil d’État",
+   "d": "1998-12-11",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "abandon"
+   ],
+   "titre": "Abandon de poste : une mise en demeure écrite, avec le risque dit clairement",
+   "dit": "Le courrier demande à l’agent de reprendre, fixe un délai et l’avertit qu’il risque d’être radié sans procédure disciplinaire. Sans cette phrase, une commune a vu la radiation de son secrétaire général annulée.",
+   "passage": "une telle mise en demeure doit prendre la forme d'un document écrit, notifié à l'intéressé et l'informant du risque qu'il encourt d'une radiation des cadres sans procédure disciplinaire préalable",
+   "regle": null,
+   "prudence": "Règle redite par le Conseil d’État le 3 novembre 2023 (n° 461537).",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008004335"
+  },
+  {
+   "id": "CETATEXT000031603902",
+   "n": "375736",
+   "j": "Conseil d’État",
+   "d": "2015-12-11",
+   "poids": "Publiée au recueil Lebon, parmi les plus importantes",
+   "s": [
+    "abandon",
+    "maladie"
+   ],
+   "titre": "Refuser la contre-visite pendant un arrêt peut mener à la radiation",
+   "dit": "En principe, on ne met pas en demeure un agent en arrêt maladie. Exception : s’il refuse sans raison la contre-visite. Le courrier doit alors dire que c’est ce refus qui l’expose à la radiation.",
+   "passage": "elle peut lui adresser une lettre de mise en demeure, respectant les exigences définies au point 2 ci-dessus et précisant en outre explicitement que, en raison de son refus de se soumettre, sans justification, à la contre-visite à laquelle il était convoqué, l'agent court le risque d'une radiation alors même qu'à la date de notification de la lettre il bénéficie d'un congé de maladie",
+   "regle": {
+    "r": "Décret 87-602, art. 15",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054641709"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000031603902"
+  },
+  {
+   "id": "CETATEXT000048347871",
+   "n": "461537",
+   "j": "Conseil d’État",
+   "d": "2023-11-03",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "abandon"
+   ],
+   "titre": "Refuser un nouveau contrat n’est pas un abandon de poste",
+   "dit": "Un contractuel qui refuse un nouveau contrat ou un changement important de son poste, et ne rejoint pas ce poste, ne peut pas être radié pour abandon. La commune engage, s’il le faut, une procédure de licenciement.",
+   "passage": "une telle circonstance autorisant le cas échéant l'engagement à son encontre d'une procédure de licenciement, dans les conditions prévues par les articles 39-3 et 39-4 du décret du 15 février 1988 relatif aux agents contractuels de la fonction publique territoriale, mais non l'engagement d'une procédure de radiation des effectifs pour abandon de poste.",
+   "regle": {
+    "r": "Décret 88-145, art. 39",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054175592"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000048347871"
+  },
+  {
+   "id": "CETATEXT000053014502",
+   "n": "24TL00353",
+   "j": "Cour administrative d’appel de Toulouse",
+   "d": "2025-12-09",
+   "poids": "",
+   "s": [
+    "entretien"
+   ],
+   "titre": "L’entretien annuel est mené par le chef direct, et par personne d’autre",
+   "dit": "Un entretien conduit par la directrice des ressources humaines à la place du chef direct a été annulé. Dans une petite commune, le chef direct est souvent le secrétaire général ou le maire : l’écrire sur l’organigramme.",
+   "passage": "l'entretien professionnel est conduit par le supérieur hiérarchique direct de l'agent en fonction à la date de l'entretien. Elles prévoient également que cette même autorité établit et signe le compte rendu de l'entretien.",
+   "regle": {
+    "r": "Décret 2014-1526, art. 2",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000029919263"
+   },
+   "prudence": "Arrêt d’une cour d’appel.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000053014502"
+  },
+  {
+   "id": "CETATEXT000052401697",
+   "n": "495899",
+   "j": "Conseil d’État",
+   "d": "2025-10-17",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "conges"
+   ],
+   "titre": "Prévenir l’agent avant qu’il perde ses congés",
+   "dit": "Des congés ne se perdent que si l’agent a vraiment pu les prendre et si l’employeur l’a prévenu, clairement et à temps, du risque de les perdre.",
+   "passage": "il incombe à l'employeur de l'informer, de manière précise et en temps utile, des conditions dans lesquelles il risque de perdre ses droits à congés.",
+   "regle": {
+    "r": "Décret 85-1250, art. 5-1",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054670012"
+   },
+   "prudence": "Affaire jugée pour l’État. Depuis le 13 août 2026, cette information est écrite dans le décret des communes.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000052401697"
+  },
+  {
+   "id": "CETATEXT000054280061",
+   "n": "506127",
+   "j": "Conseil d’État",
+   "d": "2026-06-16",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "conges"
+   ],
+   "titre": "Congés non pris : pas de report sans raison prévue",
+   "dit": "En dehors de la maladie, de la famille ou des besoins du service, l’agent n’a pas de droit au report. La commune peut l’autoriser, exceptionnellement.",
+   "passage": "aucune disposition législative ni aucun principe ne confère au fonctionnaire un droit au report des congés annuels qu'il n'aurait pas pris au cours d'une année",
+   "regle": {
+    "r": "Décret 85-1250, art. 5",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006369522"
+   },
+   "prudence": "Affaire jugée sur le décret de l’État.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054280061"
+  },
+  {
+   "id": "CETATEXT000048512516",
+   "n": "457244",
+   "j": "Conseil d’État",
+   "d": "2023-12-04",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "conges"
+   ],
+   "titre": "Jours de fractionnement : la même règle pour tous",
+   "dit": "Un ou deux jours en plus selon le nombre de jours pris hors de la période du 1er mai au 31 octobre. Ce nombre ne se réduit pas pour les agents qui ont moins de jours de congé ou des horaires particuliers.",
+   "passage": "s'appliquent indépendamment de la durée du temps de travail ou des congés annuels des fonctionnaires concernés.",
+   "regle": {
+    "r": "Décret 85-1250, art. 1",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054670016"
+   },
+   "prudence": "",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000048512516"
+  },
+  {
+   "id": "CETATEXT000042420274",
+   "n": "19VE03036",
+   "j": "Cour administrative d’appel de Versailles",
+   "d": "2020-10-08",
+   "poids": "",
+   "s": [
+    "supp"
+   ],
+   "titre": "Heures en plus : à la demande du chef, sinon elles ne sont pas dues",
+   "dit": "Un tableau tenu par l’agent seul ne suffit pas. Les heures supplémentaires sont celles que le chef de service a demandées. Mieux vaut un accord écrit avant, et un relevé signé des deux.",
+   "passage": "ces documents n'établissent ni la réalité des heures supplémentaires que M. B... soutient avoir effectuées, ni que celles-ci l'auraient été à la demande expresse de sa hiérarchie ou dans le cadre de circonstances exceptionnelles.",
+   "regle": {
+    "r": "Décret 2002-60, art. 4",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006207437"
+   },
+   "prudence": "Arrêt d’une cour d’appel. Si le chef a laissé faire en connaissance de cause, le juge peut être d’un autre avis.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000042420274"
+  },
+  {
+   "id": "CETATEXT000054936420",
+   "n": "495977",
+   "j": "Conseil d’État",
+   "d": "2026-09-29",
+   "poids": "Signalée au recueil Lebon",
+   "s": [
+    "cumul"
+   ],
+   "titre": "Créer une société sans autorisation est une faute, même sans activité",
+   "dit": "Un agent à temps plein ne peut pas créer une entreprise sans autorisation. Il n’est pas nécessaire de prouver que la société a travaillé : la créer suffit.",
+   "passage": "Ces dispositions interdisent à un fonctionnaire, sous réserve des dérogations et exceptions qu'elles prévoient et qui sont désormais reprises aux articles L. 123-2 à L. 123-8 du code général de la fonction publique, de créer ou de reprendre une entreprise, sauf lorsque son objet est exclusif de toute activité professionnelle, ou d'être membre des organes de direction d'une société, alors même que l'entreprise ou la société en cause n'aurait pas d'activité réelle ou que le fonctionnaire ne participerait pas effectivement à l'activité de l'entreprise ou à la direction de la société.",
+   "regle": {
+    "r": "L. 123-8",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044427801"
+   },
+   "prudence": "Décision du 29 septembre 2026. Il existe des exceptions, dont le temps partiel accordé pour créer une entreprise.",
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054936420"
+  }
+ ],
+ "ecartees": [
+  {
+   "n": "467293",
+   "id": "CETATEXT000050829873",
+   "d": "2024-12-20",
+   "s": "longue",
+   "pourquoi": "Reprise après une longue maladie : depuis mars 2022, le certificat du médecin de l’agent suffit en général. L’avis du conseil médical n’est demandé que dans certains cas.",
+   "regle": {
+    "r": "Décret 87-602, art. 31",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045350665"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000050829873"
+  },
+  {
+   "n": "407795",
+   "id": "CETATEXT000038227954",
+   "d": "2019-03-13",
+   "s": "accident",
+   "pourquoi": "Maladie liée au travail : la loi demande aujourd’hui davantage qu’un lien direct quand la maladie n’est dans aucun tableau.",
+   "regle": {
+    "r": "L. 822-20",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044424557"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000038227954"
+  },
+  {
+   "n": "432959",
+   "id": "CETATEXT000045293452",
+   "d": "2022-03-02",
+   "s": "cumul",
+   "pourquoi": "Second emploi : le silence pouvait valoir accord. Aujourd’hui, il vaut refus.",
+   "regle": {
+    "r": "R. 123-10",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050546377"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000045293452"
+  },
+  {
+   "n": "448779",
+   "id": "CETATEXT000044359290",
+   "d": "2021-11-22",
+   "s": "primes",
+   "pourquoi": "Primes en longue maladie : l’État en garde désormais une partie, depuis le 1er septembre 2024.",
+   "regle": {
+    "r": "Décret 2010-997, art. 1",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049856275"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000044359290"
+  },
+  {
+   "n": "146970",
+   "id": "CETATEXT000008004291",
+   "d": "1998-11-30",
+   "s": "heures",
+   "pourquoi": "Heures d’un poste à temps non complet : depuis, un changement de 10 % ou moins n’est plus une suppression.",
+   "regle": {
+    "r": "L. 542-3",
+    "u": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425360"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000008004291"
+  },
+  {
+   "n": "406009",
+   "id": "CETATEXT000034496465",
+   "d": "2017-04-26",
+   "s": "conges",
+   "pourquoi": "Congés non pris pour maladie : le délai de quinze mois fixé par le juge est maintenant écrit dans le décret.",
+   "regle": {
+    "r": "Décret 85-1250, art. 5-1",
+    "u": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054670012"
+   },
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000034496465"
+  },
+  {
+   "n": "500877",
+   "id": "CETATEXT000054978975",
+   "d": "2026-10-12",
+   "s": "fincdd",
+   "pourquoi": "Calcul du chômage : ne vaut que pour les agents radiés entre novembre 2019 et juin 2021.",
+   "regle": null,
+   "u": "https://www.legifrance.gouv.fr/ceta/id/CETATEXT000054978975"
+  }
+ ]
+}

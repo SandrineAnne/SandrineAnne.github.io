@@ -1,0 +1,2103 @@
+[
+ {
+  "tableId": "Equipe",
+  "cols": [
+   {
+    "id": 6,
+    "colId": "Fonction",
+    "type": "Text",
+    "label": "Fonction",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 7,
+    "colId": "Service",
+    "type": "Ref:Services",
+    "label": "Service",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Service",
+    "declenche": false,
+    "description": "Choisir le service dans la liste."
+   },
+   {
+    "id": 8,
+    "colId": "Ligne_directe",
+    "type": "Text",
+    "label": "Ligne directe",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 9,
+    "colId": "Themes",
+    "type": "ChoiceList",
+    "label": "Sujets suivis",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"Droit\",\"Paie\",\"Retraite\",\"Santé\",\"Instances\",\"Emploi\",\"Assurances\",\"Relation communes\"]}",
+    "visible": null
+   },
+   {
+    "id": 0,
+    "colId": "Ne_sert_plus",
+    "type": "Bool",
+    "label": "Ne sert plus",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"widget\": \"CheckBox\"}",
+    "visible": null,
+    "declenche": false,
+    "description": "À cocher au lieu de supprimer la ligne : supprimer une fonction effacerait ses signatures."
+   }
+  ]
+ },
+ {
+  "tableId": "Communes",
+  "cols": [
+   {
+    "id": 14,
+    "colId": "Code_Insee",
+    "type": "Text",
+    "label": "Code Insee",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 15,
+    "colId": "Commune",
+    "type": "Text",
+    "label": "Commune",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 16,
+    "colId": "Intercommunalite",
+    "type": "Choice",
+    "label": "Intercommunalité",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"CC des Portes de Sologne\",\"CC de la Beauce Loirétaine\",\"CC du Pithiverais\",\"CC de la Cléry, du Betz et de l'Ouanne\",\"CC Canaux et Forêts en Gâtinais\",\"CC Berry Loire Puisaye\",\"CC du Val de Sully\",\"CC des Terres du Val de Loire\",\"CC du Pithiverais-Gâtinais\",\"CA Montargoise et Rives du Loing (AME)\",\"CC Giennoises\",\"CC des Quatre Vallées\",\"CC des Loges\",\"Orléans Métropole\",\"CC de la Forêt\",\"CC de la Plaine du Nord Loiret\"]}",
+    "visible": null
+   },
+   {
+    "id": 17,
+    "colId": "Habitants",
+    "type": "Int",
+    "label": "Habitants",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"numMode\":\"decimal\"}",
+    "visible": null
+   },
+   {
+    "id": 18,
+    "colId": "Telephone",
+    "type": "Text",
+    "label": "Téléphone de la mairie",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 19,
+    "colId": "Comite_social",
+    "type": "Bool",
+    "label": "Comité social",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 20,
+    "colId": "Medecine",
+    "type": "Bool",
+    "label": "Médecine",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 21,
+    "colId": "Mutuelle_prevoyance",
+    "type": "Bool",
+    "label": "Mutuelle, prévoyance",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 22,
+    "colId": "Assurance",
+    "type": "Bool",
+    "label": "Assurance",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 23,
+    "colId": "Inspection",
+    "type": "Bool",
+    "label": "Inspection",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 24,
+    "colId": "Retraite",
+    "type": "Bool",
+    "label": "Retraite",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 25,
+    "colId": "Paie",
+    "type": "Bool",
+    "label": "Paie",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 26,
+    "colId": "Suivie_par",
+    "type": "Ref:Equipe",
+    "label": "Suivie par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 27,
+    "colId": "Ligne_directe",
+    "type": "Text",
+    "label": "Ligne directe",
+    "isFormula": 1,
+    "formula": "$Suivie_par.Ligne_directe",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 101,
+    "colId": "Questions_12_mois",
+    "type": "Int",
+    "label": "Questions sur 12 mois",
+    "isFormula": 1,
+    "formula": "depuis = DATEADD(TODAY(), months=-12)\nreturn len([d for d in Demandes.lookupRecords(Commune=$id) if d.Recue_le and d.Recue_le >= depuis])",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 102,
+    "colId": "Derniere_question",
+    "type": "Date",
+    "label": "Dernière question le",
+    "isFormula": 1,
+    "formula": "max([d.Recue_le for d in Demandes.lookupRecords(Commune=$id) if d.Recue_le], default=None)",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Situations",
+  "cols": [
+   {
+    "id": 30,
+    "colId": "Situation",
+    "type": "Text",
+    "label": "Situation",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 31,
+    "colId": "Precision_du_centre",
+    "type": "Text",
+    "label": "Précision du centre",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 32,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"Valable\",\"En révision\"],\"choiceOptions\":{\"En révision\":{\"fillColor\":\"#FDE9C0\",\"textColor\":\"#4A3200\"},\"Valable\":{\"fillColor\":\"#D9F1F4\",\"textColor\":\"#17324D\"}}}",
+    "visible": null
+   },
+   {
+    "id": 33,
+    "colId": "Relu_par",
+    "type": "Ref:Equipe",
+    "label": "Relu par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 34,
+    "colId": "Relu_le",
+    "type": "Date",
+    "label": "Relu le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 35,
+    "colId": "Famille",
+    "type": "Choice",
+    "label": "Famille",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"Il est absent\",\"Il arrive\",\"Quelque chose change\",\"Il part\",\"C'est tendu\",\"Chaque année\"]}",
+    "visible": null
+   },
+   {
+    "id": 36,
+    "colId": "Se_note",
+    "type": "Bool",
+    "label": "Se note dans la base",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 37,
+    "colId": "Mots",
+    "type": "Text",
+    "label": "Mots pour la trouver",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 99,
+    "colId": "Questions_12_mois",
+    "type": "Int",
+    "label": "Questions sur 12 mois",
+    "isFormula": 1,
+    "formula": "depuis = DATEADD(TODAY(), months=-12)\nreturn len([d for d in Demandes.lookupRecords(Situation=$id) if d.Recue_le and d.Recue_le >= depuis])",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 100,
+    "colId": "Circuit",
+    "type": "Choice",
+    "label": "Circuit",
+    "isFormula": 1,
+    "formula": "if $Precision_du_centre:\n  return \"Prête\" if $Relu_par and $Relu_le else \"À relire\"\nseuil = Reglages.lookupOne(Cle=\"seuil\").Valeur or 3\nreturn \"À écrire\" if $Se_note and $Questions_12_mois >= seuil else \"Rien à préciser\"",
+    "widgetOptions": "{\"choices\":[\"À écrire\",\"À relire\",\"Prête\",\"Rien à préciser\"],\"choiceOptions\":{\"Prête\":{\"fillColor\":\"#D9F1F4\",\"textColor\":\"#17324D\"},\"Rien à préciser\":{\"fillColor\":\"#EEF0F4\",\"textColor\":\"#4A5568\"},\"À relire\":{\"fillColor\":\"#FDE9C0\",\"textColor\":\"#4A3200\"},\"À écrire\":{\"fillColor\":\"#F9D3D2\",\"textColor\":\"#5A1213\"}}}",
+    "visible": null
+   },
+   {
+    "id": 103,
+    "colId": "Ecrite_par",
+    "type": "Ref:Equipe",
+    "label": "Écrite par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 0,
+    "colId": "Titre_outil",
+    "type": "Text",
+    "label": "Titre dans l’outil des mairies",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "Sert à reconnaître la fiche. Le titre affiché peut changer, pas celui-ci."
+   },
+   {
+    "id": 0,
+    "colId": "Modifie_le",
+    "type": "DateTime:Europe/Paris",
+    "label": "Modifié le",
+    "isFormula": 0,
+    "formula": "NOW()",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true, \"timeFormat\": \"HH:mm\"}",
+    "visible": null,
+    "declenche": true,
+    "description": "Rempli par la base à chaque changement."
+   }
+  ]
+ },
+ {
+  "tableId": "Ce_qui_change",
+  "cols": [
+   {
+    "id": 40,
+    "colId": "Date_d_effet",
+    "type": "Date",
+    "label": "Date d'effet",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 41,
+    "colId": "Ce_qui_change",
+    "type": "Text",
+    "label": "Ce qui change",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 42,
+    "colId": "En_bref",
+    "type": "Text",
+    "label": "En bref",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 43,
+    "colId": "A_faire",
+    "type": "Text",
+    "label": "Ce que la mairie doit faire",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 44,
+    "colId": "Situation_concernee",
+    "type": "Ref:Situations",
+    "label": "Situation concernée",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Situation"
+   },
+   {
+    "id": 45,
+    "colId": "Lien",
+    "type": "Text",
+    "label": "Lien",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 46,
+    "colId": "Relu_par",
+    "type": "Ref:Equipe",
+    "label": "Relu par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 47,
+    "colId": "Relu_le",
+    "type": "Date",
+    "label": "Relu le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 48,
+    "colId": "Circuit",
+    "type": "Choice",
+    "label": "Circuit",
+    "isFormula": 1,
+    "formula": "if $Etat == \"Retirée\":\n  return \"Retirée\"\nreturn \"Prête\" if $Relu_par and $Relu_le else \"À relire\"",
+    "widgetOptions": "{\"choices\": [\"À relire\", \"Prête\", \"Retirée\"], \"choiceOptions\": {\"À relire\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"Prête\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Retirée\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null
+   },
+   {
+    "id": 0,
+    "colId": "Modifie_le",
+    "type": "DateTime:Europe/Paris",
+    "label": "Modifié le",
+    "isFormula": 0,
+    "formula": "NOW()",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true, \"timeFormat\": \"HH:mm\"}",
+    "visible": null,
+    "declenche": true,
+    "description": "Rempli par la base à chaque changement."
+   },
+   {
+    "id": 0,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 0,
+    "formula": "\"Valable\"",
+    "widgetOptions": "{\"choices\": [\"Valable\", \"Retirée\"], \"choiceOptions\": {\"Valable\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Retirée\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": "Pour retirer une ligne, choisir « Retirée ». Ne pas l’effacer.",
+    "defaut": true
+   },
+   {
+    "id": 0,
+    "colId": "Origine",
+    "type": "Choice",
+    "label": "Origine",
+    "isFormula": 0,
+    "formula": "\"Écrite par le centre\"",
+    "widgetOptions": "{\"choices\": [\"Livrée avec l’outil\", \"Préparée avec une IA\", \"Écrite par le centre\"], \"choiceOptions\": {\"Livrée avec l’outil\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}, \"Préparée avec une IA\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"Écrite par le centre\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": "",
+    "defaut": true
+   },
+   {
+    "id": 0,
+    "colId": "Avant",
+    "type": "Text",
+    "label": "Version d’avant",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "Rempli par la page « Mettre à jour avec une IA », pour pouvoir revenir en arrière avant la signature."
+   },
+   {
+    "id": 0,
+    "colId": "Remplace",
+    "type": "Ref:Ce_qui_change",
+    "label": "Remplace",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Ce_qui_change",
+    "declenche": false,
+    "description": "La règle qui ne vaut plus, à choisir dans la liste. Elle doit passer à « Retirée »."
+   },
+   {
+    "id": 0,
+    "colId": "Les_deux_restent",
+    "type": "Bool",
+    "label": "Les deux restent valables",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"widget\": \"CheckBox\"}",
+    "visible": null,
+    "declenche": false,
+    "description": "À cocher quand une règle ancienne sur le même sujet reste vraie."
+   }
+  ]
+ },
+ {
+  "tableId": "Seances",
+  "cols": [
+   {
+    "id": 52,
+    "colId": "Instance",
+    "type": "Choice",
+    "label": "Instance",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"Comité social territorial\",\"Commissions paritaires\",\"Conseil médical, restreint\",\"Conseil médical, plénier\"]}",
+    "visible": null
+   },
+   {
+    "id": 53,
+    "colId": "Seance",
+    "type": "Date",
+    "label": "Séance",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 54,
+    "colId": "Dossiers_jusqu_au",
+    "type": "Date",
+    "label": "Dossiers reçus jusqu'au",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 55,
+    "colId": "Jours_restants",
+    "type": "Int",
+    "label": "Jours restants pour les dossiers",
+    "isFormula": 1,
+    "formula": "d = $Dossiers_jusqu_au or $Seance\nif not d:\n  return None\nn = (d - TODAY()).days\nreturn n if n >= 0 else None",
+    "widgetOptions": "",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Rendez_vous",
+  "cols": [
+   {
+    "id": 57,
+    "colId": "Date",
+    "type": "Date",
+    "label": "Date",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 58,
+    "colId": "Quoi",
+    "type": "Text",
+    "label": "Quoi",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 59,
+    "colId": "Detail",
+    "type": "Text",
+    "label": "Détail",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 60,
+    "colId": "Situation_concernee",
+    "type": "Ref:Situations",
+    "label": "Situation concernée",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Situation"
+   }
+  ]
+ },
+ {
+  "tableId": "Services",
+  "cols": [
+   {
+    "id": 63,
+    "colId": "Service",
+    "type": "Text",
+    "label": "Service",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 64,
+    "colId": "Telephone",
+    "type": "Text",
+    "label": "Téléphone",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 65,
+    "colId": "Tarif_affiche",
+    "type": "Text",
+    "label": "Tarif affiché",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 66,
+    "colId": "Page",
+    "type": "Text",
+    "label": "Page",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 0,
+    "colId": "Convention",
+    "type": "Choice",
+    "label": "Convention des communes",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\": [\"Comité social\", \"Médecine\", \"Mutuelle et prévoyance\", \"Assurance\", \"Inspection\", \"Retraite\", \"Paie\"]}",
+    "visible": null,
+    "declenche": false,
+    "description": "La case à cocher qui correspond, page « Communes et conventions ». Vide : service ouvert sans convention."
+   },
+   {
+    "id": 0,
+    "colId": "Communes_adherentes",
+    "type": "Int",
+    "label": "Communes adhérentes",
+    "isFormula": 1,
+    "formula": "C = {\"Comité social\": Communes.lookupRecords(Comite_social=True), \"Médecine\": Communes.lookupRecords(Medecine=True), \"Mutuelle et prévoyance\": Communes.lookupRecords(Mutuelle_prevoyance=True), \"Assurance\": Communes.lookupRecords(Assurance=True), \"Inspection\": Communes.lookupRecords(Inspection=True), \"Retraite\": Communes.lookupRecords(Retraite=True), \"Paie\": Communes.lookupRecords(Paie=True)}\nreturn len([c for c in C[$Convention] if not (c.Code_Insee or \"\").startswith(\"EX\")]) if $Convention in C else None",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "Compté tout seul, page « Communes et conventions »."
+   }
+  ]
+ },
+ {
+  "tableId": "Relectures",
+  "cols": [
+   {
+    "id": 68,
+    "colId": "Source",
+    "type": "Text",
+    "label": "Source",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 69,
+    "colId": "Verifiee_le",
+    "type": "Date",
+    "label": "Vérifiée le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 70,
+    "colId": "Relu_par",
+    "type": "Ref:Equipe",
+    "label": "Relu par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 71,
+    "colId": "Tous_les",
+    "type": "Int",
+    "label": "À revoir tous les (jours)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 72,
+    "colId": "A_revoir_avant",
+    "type": "Date",
+    "label": "À revoir avant le",
+    "isFormula": 1,
+    "formula": "DATEADD($Verifiee_le, days=$Tous_les) if $Verifiee_le and $Tous_les else None",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 73,
+    "colId": "Alerte",
+    "type": "Choice",
+    "label": "Alerte",
+    "isFormula": 1,
+    "formula": "if not $A_revoir_avant:\n  return \"À revoir\"\nn = ($A_revoir_avant - TODAY()).days\nreturn \"À revoir\" if n < 0 else \"Bientôt\" if n <= (Reglages.lookupOne(Cle=\"alerte\").Valeur or 10) else \"À jour\"",
+    "widgetOptions": "{\"choices\":[\"À revoir\",\"Bientôt\",\"À jour\"],\"choiceOptions\":{\"Bientôt\":{\"fillColor\":\"#FDE9C0\",\"textColor\":\"#4A3200\"},\"À jour\":{\"fillColor\":\"#D9F1F4\",\"textColor\":\"#17324D\"},\"À revoir\":{\"fillColor\":\"#F9D3D2\",\"textColor\":\"#5A1213\"}}}",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Le_mot_du_centre",
+  "cols": [
+   {
+    "id": 76,
+    "colId": "Message",
+    "type": "Text",
+    "label": "Message",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 77,
+    "colId": "Montrer_jusqu_au",
+    "type": "Date",
+    "label": "Montrer jusqu'au",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Modeles",
+  "cols": [
+   {
+    "id": 79,
+    "colId": "Titre",
+    "type": "Text",
+    "label": "Titre",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 80,
+    "colId": "Adresse",
+    "type": "Text",
+    "label": "Adresse",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 81,
+    "colId": "Mots",
+    "type": "Text",
+    "label": "Mots pour le trouver",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Demandes",
+  "cols": [
+   {
+    "id": 83,
+    "colId": "Recue_le",
+    "type": "Date",
+    "label": "Reçue le",
+    "isFormula": 0,
+    "formula": "TODAY()",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null,
+    "declenche": false,
+    "defaut": true
+   },
+   {
+    "id": 84,
+    "colId": "Commune",
+    "type": "Ref:Communes",
+    "label": "Commune",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Commune"
+   },
+   {
+    "id": 85,
+    "colId": "Situation",
+    "type": "Ref:Situations",
+    "label": "Situation",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Situation"
+   },
+   {
+    "id": 86,
+    "colId": "Question",
+    "type": "Text",
+    "label": "Question",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 87,
+    "colId": "Par",
+    "type": "Choice",
+    "label": "Reçue par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\":[\"Téléphone\",\"Courriel\",\"Visite\",\"Réunion\"]}",
+    "visible": null
+   },
+   {
+    "id": 88,
+    "colId": "Confiee_a",
+    "type": "Ref:Equipe",
+    "label": "Confiée à",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction"
+   },
+   {
+    "id": 89,
+    "colId": "Repondre_avant",
+    "type": "Date",
+    "label": "Répondre avant le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 90,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 0,
+    "formula": "\"À répondre\"",
+    "widgetOptions": "{\"choices\":[\"À répondre\",\"Attend la commune\",\"Répondue\"],\"choiceOptions\":{\"Attend la commune\":{\"fillColor\":\"#FDE9C0\",\"textColor\":\"#4A3200\"},\"Répondue\":{\"fillColor\":\"#D9F1F4\",\"textColor\":\"#17324D\"},\"À répondre\":{\"fillColor\":\"#283583\",\"textColor\":\"#FFFFFF\"}}}",
+    "visible": null,
+    "declenche": false,
+    "defaut": true
+   },
+   {
+    "id": 91,
+    "colId": "Reponse",
+    "type": "Text",
+    "label": "Réponse donnée",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 92,
+    "colId": "Repondue_le",
+    "type": "Date",
+    "label": "Répondue le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\":\"DD/MM/YYYY\",\"isCustomDateFormat\":true}",
+    "visible": null
+   },
+   {
+    "id": 93,
+    "colId": "A_preciser",
+    "type": "Bool",
+    "label": "La fiche mérite une précision",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 94,
+    "colId": "Alerte",
+    "type": "Choice",
+    "label": "Alerte",
+    "isFormula": 1,
+    "formula": "if $Etat == \"Répondue\":\n  return \"Close\"\nif not $Repondre_avant:\n  return \"Dans les temps\"\nn = ($Repondre_avant - TODAY()).days\nif $Etat == \"Attend la commune\":\n  return \"À relancer\" if n <= 0 else \"Dans les temps\"\nreturn \"En retard\" if n < 0 else \"Aujourd'hui\" if n == 0 else \"Dans les temps\"",
+    "widgetOptions": "{\"choices\": [\"En retard\", \"À relancer\", \"Aujourd'hui\", \"Dans les temps\", \"Close\"], \"choiceOptions\": {\"Aujourd'hui\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"Close\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}, \"Dans les temps\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"En retard\": {\"fillColor\": \"#F9D3D2\", \"textColor\": \"#5A1213\"}, \"À relancer\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}}}",
+    "visible": null
+   },
+   {
+    "id": 95,
+    "colId": "Exemple",
+    "type": "Bool",
+    "label": "Exemple inventé",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 0,
+    "colId": "Modifie_le",
+    "type": "DateTime:Europe/Paris",
+    "label": "Modifié le",
+    "isFormula": 0,
+    "formula": "NOW()",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true, \"timeFormat\": \"HH:mm\"}",
+    "visible": null,
+    "declenche": true,
+    "description": "Rempli par la base à chaque changement."
+   }
+  ]
+ },
+ {
+  "tableId": "Reglages",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Reglage",
+    "type": "Text",
+    "label": "Réglage",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Valeur",
+    "type": "Int",
+    "label": "Valeur",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Unite",
+    "type": "Text",
+    "label": "Unité",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "A_quoi_ca_sert",
+    "type": "Text",
+    "label": "À quoi ça sert",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Cle",
+    "type": "Text",
+    "label": "Clé (ne pas changer)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Entretien",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Geste",
+    "type": "Text",
+    "label": "Geste",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Pourquoi",
+    "type": "Text",
+    "label": "Pourquoi",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Comment",
+    "type": "Text",
+    "label": "Comment",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Tous_les",
+    "type": "Int",
+    "label": "Tous les (jours)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "0 : à la demande."
+   },
+   {
+    "id": 0,
+    "colId": "Fonction",
+    "type": "Ref:Equipe",
+    "label": "Fonction",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Suppleant",
+    "type": "Ref:Equipe",
+    "label": "Suppléant",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Fait_le",
+    "type": "Date",
+    "label": "Fait le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Prochaine_fois",
+    "type": "Date",
+    "label": "Prochaine fois",
+    "isFormula": 1,
+    "formula": "DATEADD($Fait_le, days=$Tous_les) if $Fait_le and $Tous_les else None",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 1,
+    "formula": "if not $Tous_les:\n  return \"À la demande\"\nif not $Fait_le:\n  return \"Première fois\"\nn = ($Prochaine_fois - TODAY()).days\nreturn \"En retard\" if n < 0 else \"Bientôt\" if n <= (Reglages.lookupOne(Cle=\"alerte\").Valeur or 10) else \"À jour\"",
+    "widgetOptions": "{\"choices\": [\"En retard\", \"Bientôt\", \"À jour\", \"Première fois\", \"À la demande\"], \"choiceOptions\": {\"En retard\": {\"fillColor\": \"#F9D3D2\", \"textColor\": \"#5A1213\"}, \"Bientôt\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"À jour\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Première fois\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"À la demande\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Envois",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Fabrique_le",
+    "type": "Date",
+    "label": "Fabriqué le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Fabrique_par",
+    "type": "Ref:Equipe",
+    "label": "Fabriqué par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Precisions",
+    "type": "Int",
+    "label": "Précisions relues",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Regles",
+    "type": "Int",
+    "label": "Règles relues",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Empreinte",
+    "type": "Text",
+    "label": "Empreinte",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "Deux classeurs identiques ont la même empreinte."
+   },
+   {
+    "id": 0,
+    "colId": "Envoye_le",
+    "type": "Date",
+    "label": "Envoyé aux mairies le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Note",
+    "type": "Text",
+    "label": "Note",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Controles",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Controle",
+    "type": "Text",
+    "label": "Ce qui doit être vrai",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Defaut",
+    "type": "Text",
+    "label": "Ce qu’on lit sinon",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Gravite",
+    "type": "Choice",
+    "label": "Si ce n’est pas le cas",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\": [\"À corriger\", \"À suivre\"], \"choiceOptions\": {\"À corriger\": {\"fillColor\": \"#F9D3D2\", \"textColor\": \"#5A1213\"}, \"À suivre\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Que_faire",
+    "type": "Text",
+    "label": "Que faire",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Cle",
+    "type": "Text",
+    "label": "Clé (ne pas changer)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Constat",
+    "type": "Any",
+    "label": "Constat",
+    "isFormula": 1,
+    "formula": "k = $Cle\nR = lambda c, d: Reglages.lookupOne(Cle=c).Valeur or d\nage = lambda d: (TODAY() - d).days if d else 99999\ncourt = lambda t, n=70: (t or \"Sans texte\")[:n]\nD = Demandes.all\nvraies = [c for c in Communes.all if not (c.Code_Insee or \"\").startswith(\"EX\")]\nif k == \"communes\":\n  vus, doubles = set(), []\n  for c in vraies:\n    if c.Code_Insee in vus:\n      doubles.append(\"En double : %s\" % c.Commune)\n    vus.add(c.Code_Insee)\n  n = R(\"communes\", 325)\n  return doubles + ([] if len(vus) == n else [\"%d communes au lieu de %d\" % (len(vus), n)])\nif k == \"insee\":\n  return [c.Commune or \"Commune sans nom\" for c in vraies if not (len(c.Code_Insee or \"\") == 5 and (c.Code_Insee or \"\").isdigit())]\nif k == \"titres\":\n  t = [s.Titre_outil for s in Situations.all]\n  return [\"Sans titre d'outil : %s\" % court(s.Situation) for s in Situations.all if not s.Titre_outil] + ([] if len(set(t)) == 35 else [\"%d fiches au lieu de 35\" % len(set(t))])\nif k == \"orphelines\":\n  return [court(d.Question) for d in D if not d.Commune or not d.Situation]\nif k == \"reponses\":\n  return [court(d.Question) for d in D if d.Etat == \"Répondue\" and not (d.Reponse and d.Repondue_le)]\nif k == \"noms\":\n  import re\n  m = re.compile(r\"(^|[\\s,(«])(M\\.|Mr|Mme|Mlle|Monsieur|Madame)\\s+[A-ZÉÈÀ]\")\n  return [court(d.Question) for d in D if m.search((d.Question or \"\") + \" \" + (d.Reponse or \"\"))] + [court(s.Situation) for s in Situations.all if m.search(s.Precision_du_centre or \"\")] + [court(x.Ce_qui_change) for x in Ce_qui_change.all if m.search((x.En_bref or \"\") + \" \" + (x.A_faire or \"\"))] + [\"n° %s\" % x.Numero for x in Jurisprudence.all if m.search((x.Titre or \"\") + \" \" + (x.Ce_que_ca_change or \"\"))]\nif k == \"delicat\":\n  return [\"Ligne %d\" % d.id for d in D if d.Situation and not d.Situation.Se_note]\nif k == \"signature\":\n  return [court(s.Situation) for s in Situations.all if s.Precision_du_centre and s.Relu_par and s.Relu_par == s.Ecrite_par]\nif k == \"liens\":\n  L = [(x.Ce_qui_change, x.Lien) for x in Ce_qui_change.all] + [(x.Service, x.Page) for x in Services.all] + [(x.Titre, x.Adresse) for x in Modeles.all]\n  return [court(t) for t, u in L if u and (not u.startswith(\"https://\") or \" \" in u)]\nif k == \"telephones\":\n  L = [(x.Commune, x.Telephone) for x in Communes.all] + [(x.Service, x.Telephone) for x in Services.all] + [(x.Fonction, x.Ligne_directe) for x in Equipe.all]\n  return [court(t) for t, u in L if u and len([z for z in u if z.isdigit()]) != 10]\nif k == \"dates\":\n  return [\"%s, %s\" % (x.Instance, x.Seance.strftime(\"%d/%m/%Y\")) for x in Seances.all if x.Seance and x.Dossiers_jusqu_au and x.Dossiers_jusqu_au >= x.Seance]\nif k == \"retards\":\n  return [court(d.Question) for d in D if d.Alerte == \"En retard\" and d.Etat == \"À répondre\"]\nif k == \"confiees\":\n  return [court(d.Question) for d in D if d.Etat != \"Répondue\" and not d.Confiee_a]\nif k == \"conservation\":\n  return [court(d.Question) for d in D if d.Etat == \"Répondue\" and d.Repondue_le and DATEADD(d.Repondue_le, months=R(\"garde\", 24)) < TODAY()]\nif k == \"perimees\":\n  return [court(s.Situation) for s in Situations.all if s.Precision_du_centre and s.Relu_le and age(s.Relu_le) > R(\"relecture\", 365)]\nif k == \"sources\":\n  return [x.Source for x in Relectures.all if x.Alerte == \"À revoir\"]\nif k == \"seances\":\n  return [i for i in [\"Comité social territorial\", \"Commissions paritaires\", \"Conseil médical, restreint\", \"Conseil médical, plénier\"] if not [x for x in Seances.all if x.Instance == i and x.Seance and x.Seance >= TODAY()]]\nif k == \"envoi\":\n  L = [x.Envoye_le for x in Envois.all if x.Envoye_le]\n  return [\"Aucun envoi noté\"] if not L else [] if age(max(L)) <= R(\"envoi\", 35) else [\"Dernier envoi il y a %d jours\" % age(max(L))]\nif k == \"entretien\":\n  return [x.Geste for x in Entretien.all if x.Etat in (\"En retard\", \"Première fois\")]\nif k == \"decisions\":\n  ok = lambda u: (u or \"\").startswith((\"https://www.legifrance.gouv.fr/\", \"https://www.conseil-etat.fr/\"))\n  return [court(x.Numero or x.Titre) for x in Jurisprudence.all if x.Etat != \"Écartée\" and not (x.Numero and x.Date and x.Situations and x.Titre and len(x.Passage_exact or \"\") >= 30 and ok(x.Lien))]\nif k == \"doubles\":\n  L, vus, r = [(x.Numero, \"n° %s\" % x.Numero) for x in Jurisprudence.all if x.Etat != \"Écartée\"] + [(x.Ce_qui_change, court(x.Ce_qui_change)) for x in Ce_qui_change.all if x.Etat != \"Retirée\"], set(), []\n  for a, t in L:\n    if a in vus:\n      r.append(t)\n    vus.add(a)\n  return r\nif k == \"ia\":\n  return [court(t) for t, o, c, m in [(x.Ce_qui_change, x.Origine, x.Circuit, x.Modifie_le) for x in Ce_qui_change.all] + [(x.Titre, x.Origine, x.Circuit, x.Modifie_le) for x in Jurisprudence.all] if o == \"Préparée avec une IA\" and c == \"À relire\" and m and (TODAY() - m.date()).days > 15]\nif k == \"voisines\":\n  L = [x for x in Ce_qui_change.all if x.Etat != \"Retirée\" and x.Situation_concernee]\n  return [court(x.Ce_qui_change) for x in L if x.Origine != \"Livrée avec l’outil\" and not x.Remplace and not x.Les_deux_restent and [y for y in L if y.id != x.id and y.Situation_concernee == x.Situation_concernee]]\nif k == \"anciennes\":\n  return [court(x.Ce_qui_change) for x in Ce_qui_change.all if x.Etat != \"Retirée\" and x.Date_d_effet and age(x.Date_d_effet) > R(\"nouveaute\", 548)]\nif k == \"revision\":\n  return [court(s.Situation) for s in Situations.all if s.Etat == \"En révision\" and s.Modifie_le and age(s.Modifie_le.date()) > 60]\nif k == \"exemples\":\n  n, c = len([d for d in D if d.Exemple]), len(Communes.all) - len(vraies)\n  return ([\"%d questions inventées\" % n] if n else []) + ([\"%d communes inventées\" % c] if c else [])\nif k == \"cles\":\n  r = []\n  for nom, L in [(\"Commune\", [x.Commune for x in Communes.all]), (\"Fiche\", [x.Situation for x in Situations.all]), (\"Fiche\", [x.Titre_outil for x in Situations.all]), (\"Fonction\", [x.Fonction for x in Equipe.all]), (\"Service\", [x.Service for x in Services.all]), (\"Source\", [x.Source for x in Relectures.all]), (\"Modèle\", [x.Titre for x in Modeles.all]), (\"Réglage\", [x.Cle for x in Reglages.all]), (\"Message\", [x.Cle for x in Consignes_IA.all]), (\"Prompt\", [x.Cle for x in Prompts_experts.all]), (\"Contrôle\", [x.Cle for x in Controles.all])]:\n    vus = set()\n    for t in L:\n      n = \" \".join((t or \"\").lower().split())\n      if not n:\n        r.append(\"%s sans nom\" % nom)\n      elif n in vus:\n        r.append(\"%s en double : %s\" % (nom, court(t)))\n      vus.add(n)\n  return r\nif k == \"signatures\":\n  return [court(t) for t, a, d in [(x.Situation, x.Relu_par, x.Relu_le) for x in Situations.all] + [(x.Ce_qui_change, x.Relu_par, x.Relu_le) for x in Ce_qui_change.all] + [(\"n° %s\" % x.Numero, x.Relu_par, x.Relu_le) for x in Jurisprudence.all] + [(\"Envoi du %s\" % x.Envoye_le, x.Fabrique_par, x.Envoye_le) for x in Envois.all] if d and not a] + [court(s.Situation) for s in Situations.all if s.Precision_du_centre and not s.Ecrite_par]\nif k == \"equipe\":\n  hors = lambda e: not e or e.Ne_sert_plus\n  return [\"Question : %s\" % court(d.Question) for d in D if d.Etat != \"Répondue\" and d.Confiee_a and d.Confiee_a.Ne_sert_plus] + [\"Geste : %s\" % court(x.Geste) for x in Entretien.all if hors(x.Fonction) or hors(x.Suppleant) or x.Fonction == x.Suppleant] + [\"Commune : %s\" % x.Commune for x in Communes.all if x.Suivie_par and x.Suivie_par.Ne_sert_plus] + [\"Message : %s\" % court(x.Consigne) for x in Consignes_IA.all if x.Fonction and x.Fonction.Ne_sert_plus] + [\"Fonction sans service : %s\" % x.Fonction for x in Equipe.all if not x.Service and not x.Ne_sert_plus]\nif k == \"etats\":\n  return [court(d.Question) for d in D if d.Etat not in (\"À répondre\", \"Attend la commune\", \"Répondue\")] + [court(x.Ce_qui_change) for x in Ce_qui_change.all if x.Etat not in (\"Valable\", \"Retirée\")] + [\"n° %s\" % x.Numero for x in Jurisprudence.all if x.Etat not in (\"Valable\", \"Écartée\")] + [court(s.Situation) for s in Situations.all if (s.Etat or \"Valable\") not in (\"Valable\", \"En révision\")]\nif k == \"conventions\":\n  L = [x.Convention for x in Services.all if x.Convention]\n  return [\"%s : %d services\" % (c, L.count(c)) for c in [\"Comité social\", \"Médecine\", \"Mutuelle et prévoyance\", \"Assurance\", \"Inspection\", \"Retraite\", \"Paie\"] if L.count(c) != 1]\nif k == \"remplacees\":\n  return [court(x.Remplace.Ce_qui_change) for x in Ce_qui_change.all if x.Remplace and x.Etat != \"Retirée\" and (x.Remplace == x or (x.Circuit == \"Prête\" and x.Remplace.Etat != \"Retirée\"))] + [\"n° %s\" % x.Remplace.Numero for x in Jurisprudence.all if x.Remplace and x.Etat != \"Écartée\" and (x.Remplace == x or (x.Circuit == \"Prête\" and x.Remplace.Etat != \"Écartée\"))]\nreturn [\"Contrôle inconnu : %s\" % k]",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Nombre",
+    "type": "Int",
+    "label": "Nombre",
+    "isFormula": 1,
+    "formula": "len($Constat or [])",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Detail",
+    "type": "Text",
+    "label": "Où regarder",
+    "isFormula": 1,
+    "formula": "L = list($Constat or [])\nreturn \"\\n\".join(L[:6]) + (\"\\n… et %d autres\" % (len(L) - 6) if len(L) > 6 else \"\")",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 1,
+    "formula": "$Gravite if $Nombre else \"Tout va bien\"",
+    "widgetOptions": "{\"choices\": [\"Tout va bien\", \"À suivre\", \"À corriger\"], \"choiceOptions\": {\"Tout va bien\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"À suivre\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"À corriger\": {\"fillColor\": \"#F9D3D2\", \"textColor\": \"#5A1213\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "GristDocTour",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Title",
+    "type": "Text",
+    "label": "Title",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Body",
+    "type": "Text",
+    "label": "Body",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Placement",
+    "type": "Text",
+    "label": "Placement",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Location",
+    "type": "Text",
+    "label": "Location",
+    "isFormula": 1,
+    "formula": "\"\"",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Jurisprudence",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Numero",
+    "type": "Text",
+    "label": "Numéro",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Juridiction",
+    "type": "Text",
+    "label": "Juridiction",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Date",
+    "type": "Date",
+    "label": "Date",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Situations",
+    "type": "RefList:Situations",
+    "label": "Situations",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": "Situation",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Titre",
+    "type": "Text",
+    "label": "La leçon, en une phrase",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Ce_que_ca_change",
+    "type": "Text",
+    "label": "Ce que ça change",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Passage_exact",
+    "type": "Text",
+    "label": "Passage exact du juge",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Regle_d_aujourd_hui",
+    "type": "Text",
+    "label": "Règle d’aujourd’hui",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Prudence",
+    "type": "Text",
+    "label": "Prudence",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Lien",
+    "type": "Text",
+    "label": "Lien",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 0,
+    "formula": "\"Valable\"",
+    "widgetOptions": "{\"choices\": [\"Valable\", \"Écartée\"], \"choiceOptions\": {\"Valable\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Écartée\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": "Pour retirer une décision, choisir « Écartée » et dire pourquoi dans « Prudence ».",
+    "defaut": true
+   },
+   {
+    "id": 0,
+    "colId": "Origine",
+    "type": "Choice",
+    "label": "Origine",
+    "isFormula": 0,
+    "formula": "\"Écrite par le centre\"",
+    "widgetOptions": "{\"choices\": [\"Livrée avec l’outil\", \"Préparée avec une IA\", \"Écrite par le centre\"], \"choiceOptions\": {\"Livrée avec l’outil\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}, \"Préparée avec une IA\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"Écrite par le centre\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": "",
+    "defaut": true
+   },
+   {
+    "id": 0,
+    "colId": "Relu_par",
+    "type": "Ref:Equipe",
+    "label": "Relu par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Relu_le",
+    "type": "Date",
+    "label": "Relu le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Avant",
+    "type": "Text",
+    "label": "Version d’avant",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "Rempli par la page « Mettre à jour avec une IA », pour pouvoir revenir en arrière avant la signature."
+   },
+   {
+    "id": 0,
+    "colId": "Remplace",
+    "type": "Ref:Jurisprudence",
+    "label": "Remplace",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Numero",
+    "declenche": false,
+    "description": "La décision qui ne vaut plus, à choisir dans la liste. Elle doit passer à « Écartée »."
+   },
+   {
+    "id": 0,
+    "colId": "Circuit",
+    "type": "Choice",
+    "label": "Circuit",
+    "isFormula": 1,
+    "formula": "if $Etat == \"Écartée\":\n  return \"Écartée\"\nreturn \"Prête\" if $Relu_par and $Relu_le else \"À relire\"",
+    "widgetOptions": "{\"choices\": [\"À relire\", \"Prête\", \"Écartée\"], \"choiceOptions\": {\"À relire\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"Prête\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Écartée\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Modifie_le",
+    "type": "DateTime:Europe/Paris",
+    "label": "Modifié le",
+    "isFormula": 0,
+    "formula": "NOW()",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true, \"timeFormat\": \"HH:mm\"}",
+    "visible": null,
+    "declenche": true,
+    "description": "Rempli par la base à chaque changement."
+   },
+   {
+    "id": 0,
+    "colId": "Les_deux_restent",
+    "type": "Bool",
+    "label": "Les deux restent valables",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"widget\": \"CheckBox\"}",
+    "visible": null,
+    "declenche": false,
+    "description": "À cocher quand une décision ancienne sur le même sujet reste vraie."
+   }
+  ]
+ },
+ {
+  "tableId": "Consignes_IA",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Consigne",
+    "type": "Text",
+    "label": "Consigne",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Tous_les",
+    "type": "Int",
+    "label": "Tous les (jours)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": "0 : à la demande."
+   },
+   {
+    "id": 0,
+    "colId": "Fonction",
+    "type": "Ref:Equipe",
+    "label": "Fonction",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Complement_du_centre",
+    "type": "Text",
+    "label": "Complément du centre",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": "Ajouté à la fin de la consigne copiée. Exemple : « Regarder aussi la page du CNFPT. »"
+   },
+   {
+    "id": 0,
+    "colId": "Cle",
+    "type": "Text",
+    "label": "Clé (ne pas changer)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Texte",
+    "type": "Text",
+    "label": "Texte (ne pas changer)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": "Pour les consignes qui ne dépendent pas de la base : quand, avec quelle IA, puis le texte à copier."
+   },
+   {
+    "id": 0,
+    "colId": "Derniere_fois",
+    "type": "Date",
+    "label": "Dernière fois",
+    "isFormula": 1,
+    "formula": "max([v.Faite_le for v in Veilles.lookupRecords(Consigne=$id) if v.Faite_le], default=None)",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Prochaine_fois",
+    "type": "Date",
+    "label": "Prochaine fois",
+    "isFormula": 1,
+    "formula": "DATEADD($Derniere_fois, days=$Tous_les) if $Derniere_fois and $Tous_les else None",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Etat",
+    "type": "Choice",
+    "label": "État",
+    "isFormula": 1,
+    "formula": "if not $Tous_les:\n  return \"À la demande\"\nif not $Derniere_fois:\n  return \"Première fois\"\nn = ($Prochaine_fois - TODAY()).days\nreturn \"En retard\" if n < 0 else \"Bientôt\" if n <= (Reglages.lookupOne(Cle=\"alerte\").Valeur or 10) else \"À jour\"",
+    "widgetOptions": "{\"choices\": [\"En retard\", \"Bientôt\", \"À jour\", \"Première fois\", \"À la demande\"], \"choiceOptions\": {\"En retard\": {\"fillColor\": \"#F9D3D2\", \"textColor\": \"#5A1213\"}, \"Bientôt\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"À jour\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}, \"Première fois\": {\"fillColor\": \"#FDE9C0\", \"textColor\": \"#4A3200\"}, \"À la demande\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Veilles",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Faite_le",
+    "type": "Date",
+    "label": "Faite le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Consigne",
+    "type": "Ref:Consignes_IA",
+    "label": "Consigne",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Consigne",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Par",
+    "type": "Ref:Equipe",
+    "label": "Par",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": "Fonction",
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Lignes_ajoutees",
+    "type": "Int",
+    "label": "Lignes ajoutées",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Lignes_refusees",
+    "type": "Int",
+    "label": "Lignes refusées",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Contre_verifiee",
+    "type": "Bool",
+    "label": "Contre-vérifiée",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Remarque",
+    "type": "Text",
+    "label": "Remarque",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   }
+  ]
+ },
+ {
+  "tableId": "Prompts_experts",
+  "cols": [
+   {
+    "id": 202,
+    "colId": "Ordre",
+    "type": "Int",
+    "label": "Ordre",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   },
+   {
+    "id": 203,
+    "colId": "Prompt",
+    "type": "Text",
+    "label": "Prompt",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true,\"fontBold\":true}",
+    "visible": null
+   },
+   {
+    "id": 204,
+    "colId": "Quand",
+    "type": "Text",
+    "label": "Quand s’en servir",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 205,
+    "colId": "Texte",
+    "type": "Text",
+    "label": "Texte du prompt",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\":true}",
+    "visible": null
+   },
+   {
+    "id": 206,
+    "colId": "Cle",
+    "type": "Text",
+    "label": "Clé (ne pas changer)",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null
+   }
+  ]
+ },
+ {
+  "tableId": "Offres",
+  "cols": [
+   {
+    "id": 0,
+    "colId": "Commune",
+    "type": "Text",
+    "label": "Commune",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Departement",
+    "type": "Text",
+    "label": "Département",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Metier",
+    "type": "Text",
+    "label": "Type de poste",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Poste",
+    "type": "Text",
+    "label": "Poste",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"wrap\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Temps",
+    "type": "Choice",
+    "label": "Temps",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"choices\": [\"Temps complet\", \"Temps non complet\"], \"choiceOptions\": {\"Temps complet\": {\"fillColor\": \"#EEF0F4\", \"textColor\": \"#4A5568\"}, \"Temps non complet\": {\"fillColor\": \"#D9F1F4\", \"textColor\": \"#17324D\"}}}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Heures",
+    "type": "Numeric",
+    "label": "Heures par semaine",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Contrat",
+    "type": "Text",
+    "label": "Durée du contrat",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Ouvert_a",
+    "type": "Text",
+    "label": "Ouvert à",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Publiee_le",
+    "type": "Date",
+    "label": "Publiée le",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Fin_de_publication",
+    "type": "Date",
+    "label": "Fin de publication",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"dateFormat\": \"DD/MM/YYYY\", \"isCustomDateFormat\": true}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Habitants",
+    "type": "Int",
+    "label": "Habitants",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"numMode\": \"decimal\"}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Lien",
+    "type": "Text",
+    "label": "Adresse de l’offre",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "{\"widget\": \"HyperLink\"}",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Reference",
+    "type": "Text",
+    "label": "Référence",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Code_Insee",
+    "type": "Text",
+    "label": "Code Insee",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Longitude",
+    "type": "Numeric",
+    "label": "Longitude",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Latitude",
+    "type": "Numeric",
+    "label": "Latitude",
+    "isFormula": 0,
+    "formula": "",
+    "widgetOptions": "",
+    "visible": null,
+    "declenche": false,
+    "description": ""
+   },
+   {
+    "id": 0,
+    "colId": "Fiche_commune",
+    "type": "Ref:Communes",
+    "label": "Fiche de la commune",
+    "isFormula": 1,
+    "formula": "Communes.lookupOne(Code_Insee=$Code_Insee) if $Code_Insee else None",
+    "widgetOptions": "",
+    "visible": "Commune",
+    "declenche": false,
+    "description": "Trouvée toute seule par le code Insee. Vide pour une commune d’un autre département."
+   }
+  ]
+ }
+]

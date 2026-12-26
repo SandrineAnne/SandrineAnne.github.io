@@ -78,6 +78,8 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
 
+**Trois verbes dans le menu : répondre, informer, entretenir.** Dix-huit écrans, aucun tableau à déchiffrer. On clique, on ajoute, on corrige, on annule.
+
 **Une commune appelle.** Écrire deux mots, « arrêt maladie ». La fiche s'affiche pendant la frappe, avec les étapes, les modèles à remplir, les fiches officielles et les décisions de justice.
 
 ![« arret maladie » : la fiche s'affiche pendant la frappe](images/fiche.webp)
@@ -100,9 +102,17 @@ Ouvrir une question, puis « Préparer la réponse » : la règle s'affiche pour
 
 Une question qui attend la commune remonte toute seule, avec le message de relance. Une ancienne réponse prévient quand une règle a changé depuis.
 
+**Que lisent les mairies ?** Trente-cinq fiches, le long de la vie d'un agent. Un point par fiche : rouge, une phrase du centre est à écrire. Plus il est gros, plus la question est revenue.
+
+![Les fiches que lisent les mairies](images/base/24-grist-fiches.webp)
+
+**Les séances de l'année** tiennent sur une page. Cliquer sur un jour ajoute une séance.
+
+![Le calendrier des séances et des dates limites](images/base/26-grist-seances.webp)
+
 « Communes et conventions » s'ouvre sur une carte : une commune, une lumière. Choisir un service allume les communes qui y adhèrent.
 
-![La carte des services, au-dessus du tableau des communes](images/services.webp)
+![La carte des services](images/services.webp)
 
 **L'installer dans son propre Grist** (celui de l'État, ou un Grist interne) : [quatre gestes et un fichier](https://sandrineanne.github.io/rh-en-commune/base/).
 
@@ -111,11 +121,21 @@ La base se lit sans compte, et personne ne peut la modifier par ce lien. Pour y 
 ## Toujours à jour
 
 - **Un robot le fait la nuit.** Le centre signe dans Grist le soir, l'outil est à jour au matin : [l'outil tenu à jour tout seul](https://sandrineanne.github.io/rh-en-commune/a-jour/), [son journal](https://sandrineanne.github.io/rh-en-commune/a-jour/journal.html), [comment ça marche](automatique/).
+- **Les écrans de la base se mettent à jour en un clic**, page « Entretenir la base ». Jamais tout seuls, et sans toucher aux données.
 - **Une seule adresse.** Le centre publie au même endroit, les mairies la gardent en favori.
 - **Un fichier ancien le dit**, et vérifie d'un clic s'il existe plus récent.
 - **Un code de version**, en bas de page, se lit au téléphone : même code, même outil.
 - **Chaque page prévient** quand ses tarifs, son calendrier ou ses règles ont vieilli.
 - **Rien n'entre sans signature**, et une règle neuve dit laquelle elle remplace.
+
+## Libre, gratuit, installable chez soi
+
+- **Libre et gratuit** : licence EUPL, écrite par la Commission européenne pour les administrations.
+- **Aucune IA imposée.** Les outils tournent sans IA. Les messages prêts se collent dans celle que le centre a choisie, quelle qu'elle soit.
+- **GitHub ou GitLab.** Le robot de nuit a sa tâche pour les deux. Les écrans de la base se publient aussi depuis un GitLab interne : son adresse s'écrit dans la page « Entretenir la base ». Sur GitLab, rien n'a encore été essayé.
+- **Le code des écrans est ici** : [source/](source/). `python3 grist/assembler.py` les refait à l'identique.
+
+Ces outils ont vocation à devenir un commun. Le premier centre de gestion qui s'en saisit en fixe les règles avec nous.
 
 ## Ce que ces outils ne font pas
 

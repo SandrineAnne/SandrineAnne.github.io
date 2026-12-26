@@ -1,0 +1,149 @@
+[
+ {
+  "table": "*",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-S",
+  "message": "Seule la personne qui tient la base change sa structure."
+ },
+ {
+  "table": "Situations",
+  "colonnes": "Situation,Titre_outil,Se_note",
+  "si": "user.Access != OWNER",
+  "droits": "-U",
+  "message": "Ce titre relie la fiche à l’outil des mairies."
+ },
+ {
+  "table": "Situations",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "Les 35 fiches viennent de l’outil des mairies."
+ },
+ {
+  "table": "Communes",
+  "colonnes": "Code_Insee,Commune",
+  "si": "user.Access != OWNER",
+  "droits": "-U",
+  "message": "Le code Insee relie la commune à l’outil des mairies."
+ },
+ {
+  "table": "Communes",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "La liste des communes est fixe."
+ },
+ {
+  "table": "Services",
+  "colonnes": "Service",
+  "si": "user.Access != OWNER",
+  "droits": "-U",
+  "message": "Ce nom relie le service à l’outil des mairies."
+ },
+ {
+  "table": "Services",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "La liste des services est fixe."
+ },
+ {
+  "table": "Relectures",
+  "colonnes": "Source",
+  "si": "user.Access != OWNER",
+  "droits": "-U",
+  "message": "Ce nom relie la source à l’outil des mairies."
+ },
+ {
+  "table": "Relectures",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "La liste des sources est fixe."
+ },
+ {
+  "table": "Demandes",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Seule la personne qui tient la base efface une question."
+ },
+ {
+  "table": "Envois",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Le journal des envois ne s’efface pas."
+ },
+ {
+  "table": "Ce_qui_change",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Une règle ne s’efface pas : choisir « Retirée »."
+ },
+ {
+  "table": "Jurisprudence",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Une décision ne s’efface pas : choisir « Écartée »."
+ },
+ {
+  "table": "Consignes_IA",
+  "colonnes": "Consigne,Cle,Texte",
+  "si": "user.Access != OWNER",
+  "droits": "-U",
+  "message": "La clé relie la ligne au texte de la consigne."
+ },
+ {
+  "table": "Consignes_IA",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "La liste des consignes est fixe."
+ },
+ {
+  "table": "Veilles",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Le journal ne s’efface pas."
+ },
+ {
+  "table": "Entretien",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CD",
+  "message": "La liste des gestes est tenue par la personne qui tient la base."
+ },
+ {
+  "table": "Reglages",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CUD",
+  "message": "Les réglages sont tenus par la personne qui tient la base."
+ },
+ {
+  "table": "Controles",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CUD",
+  "message": "Les contrôles se calculent tout seuls."
+ },
+ {
+  "table": "GristDocTour",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-CUD",
+  "message": "La visite guidée est tenue par la personne qui tient la base."
+ },
+ {
+  "table": "Equipe",
+  "colonnes": "*",
+  "si": "user.Access != OWNER",
+  "droits": "-D",
+  "message": "Seule la personne qui tient la base supprime une fonction. Cocher « Ne sert plus »."
+ }
+]

@@ -1,0 +1,382 @@
+{
+ "version": "0.10.0",
+ "date": "2026-12-26",
+ "dit": [
+  "Chaque table a son écran : plus aucun tableau brut dans le menu.",
+  "Une image par table : la vie d’un agent, la ligne du temps, le calendrier de l’année.",
+  "Ajouter, corriger, retirer, annuler : tout se fait depuis l’écran.",
+  "Les écrans se mettent à jour en un clic, page « Entretenir la base »."
+ ],
+ "historique": [
+  {
+   "version": "0.10.0",
+   "date": "2026-12-26",
+   "dit": [
+    "Chaque table a son écran : plus aucun tableau brut dans le menu.",
+    "Une image par table : la vie d’un agent, la ligne du temps, le calendrier de l’année.",
+    "Ajouter, corriger, retirer, annuler : tout se fait depuis l’écran.",
+    "Les écrans se mettent à jour en un clic, page « Entretenir la base »."
+   ]
+  },
+  {
+   "version": "0.9.0",
+   "date": "2026-12-26",
+   "dit": [
+    "Première version installable de la base."
+   ]
+  }
+ ],
+ "ecrans": [
+  {
+   "titre": "Répondre aux mairies",
+   "autres": [
+    "L’atelier",
+    "L’atelier du centre de gestion"
+   ],
+   "fichier": "atelier.html",
+   "sha256": "381235f341c723763c36c248fc69b7e694adde91805086597d0797156cea78b7",
+   "octets": 65379,
+   "anciens": []
+  },
+  {
+   "titre": "Suivi des demandes",
+   "fichier": "suivi.html",
+   "sha256": "06b37412816edb2d6e1376d2c314ca6ff24cbf80695de43ef5c416b8fada61a6",
+   "octets": 37061,
+   "anciens": []
+  },
+  {
+   "titre": "Questions des communes",
+   "fichier": "questions.html",
+   "sha256": "a43b4cd4e92c89a3bc2ce7229f1df1dc93ebafba792c4c23bcf98e4515709379",
+   "octets": 45997,
+   "anciens": []
+  },
+  {
+   "titre": "Questions complexes",
+   "fichier": "complexe.html",
+   "sha256": "03c411692372ebc8d9c2a375952379ceea7f58b51d24a0661f6e4621549dcebe",
+   "octets": 45815,
+   "anciens": []
+  },
+  {
+   "titre": "Communes et conventions",
+   "fichier": "communes.html",
+   "sha256": "4fc09678e419536fc9e486e8d03dacb3d29a38845dde2af1d1821490799f5658",
+   "octets": 38870,
+   "anciens": []
+  },
+  {
+   "titre": "Offres d’emploi des communes",
+   "fichier": "offres.html",
+   "sha256": "cf44b096a11eeb6f9dd5f87438b2cc017af951274d9de98315ac4daeb2bb4147",
+   "octets": 36813,
+   "anciens": []
+  },
+  {
+   "titre": "Informer les mairies",
+   "autres": [
+    "Lu par les mairies",
+    "Ce que lisent les mairies"
+   ],
+   "fichier": "fiches.html",
+   "sha256": "ab166cc15016cb225f4390611831a8832d6da50907933db91238d21b564ccd9e",
+   "octets": 44291,
+   "anciens": []
+  },
+  {
+   "titre": "Ce qui change",
+   "fichier": "change.html",
+   "sha256": "bea68375faa1e8cfa47270d41ecb35060801b007806ba2c4c18fe7c334fd887c",
+   "octets": 44586,
+   "anciens": []
+  },
+  {
+   "titre": "Décisions de justice",
+   "fichier": "decisions.html",
+   "sha256": "3288ae8737f198c07ccf77f5598e443edba1cf2e9084179c69a3ff563d063949",
+   "octets": 45112,
+   "anciens": []
+  },
+  {
+   "titre": "Séances et rendez-vous",
+   "fichier": "dates.html",
+   "sha256": "b05cf285cc8f017480f3f905ffd6216b5d5251fc2413364213b3c038269b7666",
+   "octets": 45525,
+   "anciens": []
+  },
+  {
+   "titre": "Services et modèles",
+   "fichier": "services.html",
+   "sha256": "ca00cfa2f08fdc4b0b483e6040dd331e9a661cd0b7b8a3833897cf411a7b4de6",
+   "octets": 42891,
+   "anciens": []
+  },
+  {
+   "titre": "Le mot du centre",
+   "fichier": "mot.html",
+   "sha256": "561400e6eeffd80ed61a0dc7ec488eff0f1dadf83ef81a770b8a32f8ad69b497",
+   "octets": 42467,
+   "anciens": []
+  },
+  {
+   "titre": "Mettre à jour les règles RH",
+   "fichier": "veille.html",
+   "sha256": "d3794639537573123508a4577e284e1868d892faeaa767437b4f72b050c3ec67",
+   "octets": 59729,
+   "anciens": []
+  },
+  {
+   "titre": "Envoyer aux mairies",
+   "fichier": "envoyer.html",
+   "sha256": "c254f906b3224a23da865e2cb576fa0f165ba23c60045ce07ceab44864e5f1ee",
+   "octets": 31447,
+   "anciens": []
+  },
+  {
+   "titre": "Entretenir la base",
+   "fichier": "entretenir.html",
+   "sha256": "1aa9f1c12e5c25f211f908598e9048830a98671f3170e046352567f47ea9d9bd",
+   "octets": 28643,
+   "anciens": []
+  },
+  {
+   "titre": "Dates de vérification",
+   "fichier": "verifications.html",
+   "sha256": "2b5dd1a999f894c607b649864f0ba52f2ee5654b48b2e961d1fee908ddd32819",
+   "octets": 41264,
+   "anciens": []
+  },
+  {
+   "titre": "Messages pour l’IA",
+   "fichier": "messages.html",
+   "sha256": "77c15495ae89e715c92ec46871fa377b153060c3956b230084739cf6813146b9",
+   "octets": 43706,
+   "anciens": []
+  },
+  {
+   "titre": "Réglages et équipe",
+   "fichier": "reglages.html",
+   "sha256": "2eb4a37ecbca9c6cb29978ffca6446885b3703d50479f78578a240ded6071c51",
+   "octets": 45585,
+   "anciens": []
+  }
+ ],
+ "colonnes": {
+  "Equipe": [
+   "Fonction",
+   "Service",
+   "Ligne_directe",
+   "Themes",
+   "Ne_sert_plus"
+  ],
+  "Communes": [
+   "Code_Insee",
+   "Commune",
+   "Intercommunalite",
+   "Habitants",
+   "Telephone",
+   "Comite_social",
+   "Medecine",
+   "Mutuelle_prevoyance",
+   "Assurance",
+   "Inspection",
+   "Retraite",
+   "Paie",
+   "Suivie_par",
+   "Ligne_directe",
+   "Questions_12_mois",
+   "Derniere_question"
+  ],
+  "Situations": [
+   "Situation",
+   "Precision_du_centre",
+   "Etat",
+   "Relu_par",
+   "Relu_le",
+   "Famille",
+   "Se_note",
+   "Mots",
+   "Questions_12_mois",
+   "Circuit",
+   "Ecrite_par",
+   "Titre_outil",
+   "Modifie_le"
+  ],
+  "Ce_qui_change": [
+   "Date_d_effet",
+   "Ce_qui_change",
+   "En_bref",
+   "A_faire",
+   "Situation_concernee",
+   "Lien",
+   "Relu_par",
+   "Relu_le",
+   "Circuit",
+   "Modifie_le",
+   "Etat",
+   "Origine",
+   "Avant",
+   "Remplace",
+   "Les_deux_restent"
+  ],
+  "Seances": [
+   "Instance",
+   "Seance",
+   "Dossiers_jusqu_au",
+   "Jours_restants"
+  ],
+  "Rendez_vous": [
+   "Date",
+   "Quoi",
+   "Detail",
+   "Situation_concernee"
+  ],
+  "Services": [
+   "Service",
+   "Telephone",
+   "Tarif_affiche",
+   "Page",
+   "Convention",
+   "Communes_adherentes"
+  ],
+  "Relectures": [
+   "Source",
+   "Verifiee_le",
+   "Relu_par",
+   "Tous_les",
+   "A_revoir_avant",
+   "Alerte"
+  ],
+  "Le_mot_du_centre": [
+   "Message",
+   "Montrer_jusqu_au"
+  ],
+  "Modeles": [
+   "Titre",
+   "Adresse",
+   "Mots"
+  ],
+  "Demandes": [
+   "Recue_le",
+   "Commune",
+   "Situation",
+   "Question",
+   "Par",
+   "Confiee_a",
+   "Repondre_avant",
+   "Etat",
+   "Reponse",
+   "Repondue_le",
+   "A_preciser",
+   "Alerte",
+   "Exemple",
+   "Modifie_le"
+  ],
+  "Reglages": [
+   "Reglage",
+   "Valeur",
+   "Unite",
+   "A_quoi_ca_sert",
+   "Cle"
+  ],
+  "Entretien": [
+   "Geste",
+   "Pourquoi",
+   "Comment",
+   "Tous_les",
+   "Fonction",
+   "Suppleant",
+   "Fait_le",
+   "Prochaine_fois",
+   "Etat"
+  ],
+  "Envois": [
+   "Fabrique_le",
+   "Fabrique_par",
+   "Precisions",
+   "Regles",
+   "Empreinte",
+   "Envoye_le",
+   "Note"
+  ],
+  "Controles": [
+   "Controle",
+   "Defaut",
+   "Gravite",
+   "Que_faire",
+   "Cle",
+   "Constat",
+   "Nombre",
+   "Detail",
+   "Etat"
+  ],
+  "Jurisprudence": [
+   "Numero",
+   "Juridiction",
+   "Date",
+   "Situations",
+   "Titre",
+   "Ce_que_ca_change",
+   "Passage_exact",
+   "Regle_d_aujourd_hui",
+   "Prudence",
+   "Lien",
+   "Etat",
+   "Origine",
+   "Relu_par",
+   "Relu_le",
+   "Avant",
+   "Remplace",
+   "Circuit",
+   "Modifie_le",
+   "Les_deux_restent"
+  ],
+  "Consignes_IA": [
+   "Consigne",
+   "Tous_les",
+   "Fonction",
+   "Complement_du_centre",
+   "Cle",
+   "Texte",
+   "Derniere_fois",
+   "Prochaine_fois",
+   "Etat"
+  ],
+  "Veilles": [
+   "Faite_le",
+   "Consigne",
+   "Par",
+   "Lignes_ajoutees",
+   "Lignes_refusees",
+   "Contre_verifiee",
+   "Remarque"
+  ],
+  "Prompts_experts": [
+   "Ordre",
+   "Prompt",
+   "Quand",
+   "Texte",
+   "Cle"
+  ],
+  "Offres": [
+   "Commune",
+   "Departement",
+   "Metier",
+   "Poste",
+   "Temps",
+   "Heures",
+   "Contrat",
+   "Ouvert_a",
+   "Publiee_le",
+   "Fin_de_publication",
+   "Habitants",
+   "Lien",
+   "Reference",
+   "Code_Insee",
+   "Longitude",
+   "Latitude",
+   "Fiche_commune"
+  ]
+ }
+}

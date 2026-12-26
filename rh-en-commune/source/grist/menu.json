@@ -1,0 +1,23 @@
+{
+ "dit": "Le menu de la base : trois familles, un verbe chacune. Répondre, informer, entretenir. Leurs titres sont en capitales, avec une icône bien visible ; leurs pages ont un petit losange discret, d'une couleur par famille. Grist ne connaît pas le gras. Tout est ouvert à l'arrivée : dans Grist, seule une petite flèche déplie, et un débutant ne la voit pas. Une page, un écran, aucun tableau : les tableaux sont dans « Données source ».",
+ "pages": [
+  {"nom": "🏠 RÉPONDRE AUX MAIRIES", "ecran": "atelier", "table": "Demandes"},
+  {"nom": "🔹 Suivi des demandes", "ecran": "suivi", "table": "Demandes", "dans": 1},
+  {"nom": "🔹 Questions des communes", "ecran": "ecran-questions", "table": "Demandes", "dans": 1},
+  {"nom": "🔹 Questions complexes", "ecran": "complexe", "table": "Demandes", "dans": 1},
+  {"nom": "🔹 Communes et conventions", "ecran": "communes", "table": "Communes", "dans": 1},
+  {"nom": "🔹 Offres d'emploi", "ecran": "offres", "table": "Communes", "dans": 1},
+  {"nom": "📣 INFORMER LES MAIRIES", "ecran": "ecran-fiches", "table": "Situations"},
+  {"nom": "🔸 Ce qui change", "ecran": "ecran-change", "table": "Ce_qui_change", "dans": 1},
+  {"nom": "🔸 Décisions de justice", "ecran": "ecran-decisions", "table": "Jurisprudence", "dans": 1},
+  {"nom": "🔸 Séances et rendez-vous", "ecran": "ecran-dates", "table": "Seances", "dans": 1},
+  {"nom": "🔸 Services et modèles", "ecran": "ecran-services", "table": "Services", "dans": 1},
+  {"nom": "🔸 Le mot du centre", "ecran": "ecran-mot", "table": "Le_mot_du_centre", "dans": 1},
+  {"nom": "🔸 Mettre à jour les règles RH", "ecran": "veille", "table": "Consignes_IA", "dans": 1},
+  {"nom": "🔸 Envoyer aux mairies", "ecran": "envoyer", "table": "Envois", "dans": 1},
+  {"nom": "🔧 ENTRETENIR LA BASE", "ecran": "entretenir", "table": "Controles"},
+  {"nom": "▪️ Dates de vérification", "ecran": "ecran-verifications", "table": "Relectures", "dans": 1},
+  {"nom": "▪️ Messages pour l'IA", "ecran": "ecran-messages", "table": "Consignes_IA", "dans": 1},
+  {"nom": "▪️ Réglages et équipe", "ecran": "ecran-reglages", "table": "Equipe", "dans": 1}
+ ]
+}

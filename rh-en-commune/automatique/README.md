@@ -37,6 +37,8 @@ La clé donne accès à la base : la prendre sur un compte qui peut seulement li
 
 Même robot, autre bouton : copier `gitlab/gitlab-ci.yml` à la racine du projet, sous le nom `.gitlab-ci.yml`, puis suivre les lignes du haut du fichier. **Pas encore essayé sur un GitLab** : le service informatique le valide d'abord.
 
+Les écrans de la base se publient de la même façon : `python3 build/ecrans.py <dossier du site>`, depuis [le code](../source/). Écrire ensuite l'adresse du dossier `ecrans/` dans la page « Entretenir la base ».
+
 ## Ce qu'il ne fait pas
 
 - **Il ne signe pas.** Une personne lit le texte officiel et signe, toujours.

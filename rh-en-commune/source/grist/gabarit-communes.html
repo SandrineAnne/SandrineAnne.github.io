@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Communes et conventions</title>
+<script src="grist-plugin-api.js"></script>
+<style>/*CSS*/</style></head><body>
+<header><div class="tete"><strong>Communes et conventions</strong><span class="pour">🔒 Réservé au centre</span></div>
+<h1 tabindex="-1">Les communes se chargent…</h1><p id="sous">Ici se cochent les services souscrits par chaque commune, et la personne qui la suit. La page « Répondre aux mairies » s’en sert.</p>
+<label class="inv" for="mots">Chercher une commune</label><input type="search" id="mots" autocomplete="off" placeholder="Le nom d’une commune, puis Entrée"></header>
+<main hidden><div class="deux"><div class="ciel"><canvas aria-hidden="true"></canvas><p id="dit" role="status"></p><p id="legende"><span class="i">adhère</span><span class="o">n’adhère pas</span><span class="nu">Cliquer sur un point ouvre la commune</span></p></div>
+<aside><h2>Choisir un service</h2><div id="q" role="group" aria-label="Service du centre"></div></aside></div>
+<div class="rang"><h2 id="compte"></h2><button class="lien" id="tout" hidden>Tout afficher</button><label><span class="inv">Adhésion</span><select id="adhere"><option value="">Adhèrent ou non</option><option value="oui"></option><option value="non"></option></select></label><label><span class="inv">Intercommunalité</span><select id="epci"></select></label><label>Suivie par <select id="qui"></select></label></div>
+<div class="pave"><table><thead><tr id="tetes"></tr></thead><tbody id="lignes"></tbody></table><button class="b l" id="suite" hidden></button></div>
+<p class="sec bas">Pour modifier : cliquer sur le nom de la commune. Adhésions d’après l’annuaire public du centre, décembre 2026. Un point plein dit une adhésion, il ne juge pas.</p></main>
+<dialog id="fiche" aria-labelledby="fiche-t"><button class="b l" id="fermer">Fermer</button><div id="fiche-corps"></div></dialog><div id="mot" role="status"></div>
+<script>/*GEO*/</script><script>/*COMMUNES*/</script></body></html>

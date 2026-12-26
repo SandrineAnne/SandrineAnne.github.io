@@ -1,0 +1,4 @@
+[
+ {"version": "0.10.0", "date": "2026-12-26", "dit": ["Chaque table a son écran : plus aucun tableau brut dans le menu.", "Une image par table : la vie d’un agent, la ligne du temps, le calendrier de l’année.", "Ajouter, corriger, retirer, annuler : tout se fait depuis l’écran.", "Les écrans se mettent à jour en un clic, page « Entretenir la base »."]},
+ {"version": "0.9.0", "date": "2026-12-26", "dit": ["Première version installable de la base."]}
+]

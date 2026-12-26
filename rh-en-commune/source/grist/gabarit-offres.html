@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Offres d’emploi des communes</title>
+<script src="grist-plugin-api.js"></script>
+<style>/*CSS*/</style></head><body>
+<header><div class="tete"><strong>Offres d’emploi des communes</strong><span class="pour">🌐 Données publiques</span></div>
+<p class="role">Repérer les communes voisines qui cherchent le même poste, pour le partager.</p>
+<h1 tabindex="-1">Les offres se chargent…</h1><p id="sous"></p>
+<label class="inv" for="mots">Chercher un métier ou une commune</label><input type="search" id="mots" autocomplete="off" placeholder="Un métier, une commune"></header>
+<main hidden><div class="vues" role="group" aria-label="Que montrer"><button data-vue="reunir" aria-pressed="true">🤝 Même besoin chez les voisines</button><button data-vue="tout" aria-pressed="false">💼 Toutes les offres</button></div>
+<div class="barre"><label>Où <select id="ou"></select></label><label>Autour de <input id="autour" list="communes" autocomplete="off" placeholder="Une commune"></label><datalist id="communes"></datalist><label id="dist" hidden>à moins de <select id="rayon"><option value="10">10 km</option><option value="15" selected>15 km</option><option value="20">20 km</option><option value="30">30 km</option></select></label><label class="case" id="case-tnc" hidden><input type="checkbox" id="tnc"><span>Temps non complet</span></label><label class="case"><input type="checkbox" id="vives"><span>Encore ouvertes</span></label></div>
+<div class="deux"><div class="ciel"><svg id="plan" role="img" preserveAspectRatio="xMidYMid meet"></svg><div id="bulle" hidden></div><button id="recul" hidden>Revoir toute la carte</button><p id="legende"></p></div>
+<aside><div id="com" aria-live="polite" hidden></div><h2 id="t-metiers">Type de poste</h2><p class="sec" id="s-metiers"></p><div id="familles" role="group" aria-labelledby="t-metiers"></div></aside></div>
+<div class="rang"><h2>Les offres, une par ligne</h2><label>Trier par <select id="tri"><option value="recent">date</option><option value="commune">commune</option><option value="voisines">nombre de voisines</option><option value="distance" disabled>distance</option></select></label><button class="b l" id="csv">Télécharger (Excel)</button></div>
+<div class="pave"><table><thead><tr><th scope="col">Commune</th><th scope="col">Poste</th><th scope="col">Temps</th><th scope="col">Publiée le</th><th scope="col" id="c-voisines">Même besoin</th></tr></thead><tbody id="lignes"></tbody></table><button class="b l" id="suite" hidden></button></div>
+<div class="actes"><button class="b" id="voir-carte">Un poste à plusieurs : quel contrat choisir</button></div>
+<p class="prudence"><span id="periode"></span> Certains postes sont pourvus depuis : appeler la mairie avant de compter dessus. « Temps non complet » : moins de 35 heures par semaine, prévu dès la création du poste.</p><div id="garder"></div></main>
+<dialog id="carte" aria-labelledby="carte-t"><header><h2 id="carte-t">Un poste à plusieurs, et son contrat</h2><button class="b" id="fermer">Fermer</button></header><p class="sec">La carte s’ouvre… Rien ne vient ? Vérifier l’accès à internet.</p><iframe title="Un poste à plusieurs, et son contrat" allow="clipboard-write"></iframe></dialog>
+<div id="mot" role="status"></div><p id="version" class="sec"></p>
+<script>/*OFFRES*/</script></body></html>

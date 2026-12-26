@@ -1,0 +1,71 @@
+/* RH en commune — données internes, chargées par la commune ou par le centre : reconnues à leurs colonnes, lues sur le poste, jamais gardées.
+   Tableau des agents, contacts, portefeuille de communes, fiches Word. Cœur pur : le jour est toujours reçu. */
+(function (racine) {
+  'use strict';
+  const noeud = typeof require === 'function' && typeof module !== 'undefined', N = racine.RJ || {};
+  const D = noeud ? require('./dates.js') : N.dates, Q = noeud ? require('./recherche.js') : N.recherche, L = noeud ? require('./lire.js') : N.lire, B = noeud ? require('./situations.js') : N.situations;
+  const { simple } = Q, { p } = B;
+  // Colonne -> intitulés acceptés, sans accent ni majuscule. L'ordre compte : le premier qui convient gagne.
+  const COL = {
+    nom: ['nom', 'nom de l agent', 'agent', 'nom prenom', 'nom et prenom', 'nom d usage', 'repere', 'initiales', 'matricule', 'identifiant', 'interlocuteur', 'contact'], prenom: ['prenom'],
+    poste: ['poste', 'metier', 'fonction', 'fonctions', 'emploi', 'mission', 'intitule du poste', 'grade', 'cadre d emplois'], service: ['service', 'direction', 'libelle structure', 'structure', 'site', 'pole'], statut: ['statut', 'type de contrat', 'nature du contrat', 'position', 'situation', 'contrat'],
+    heures: ['heures', 'heures par semaine', 'temps de travail', 'duree hebdomadaire', 'dhs', 'temps hebdomadaire', 'nombre d heures', 'quotite', 'tps de travail'],
+    naissance: ['date de naissance', 'naissance', 'ne e le', 'ne le', 'date naissance'], arrivee: ['arrivee', 'date d arrivee', 'date d entree', 'entree', 'debut de contrat', 'debut du contrat', 'date de debut', 'debut', 'date d embauche', 'embauche', 'date de recrutement', 'nomination', 'debut du stage'],
+    fin: ['fin de contrat', 'fin du contrat', 'date de fin', 'fin', 'echeance', 'terme', 'fin prevue', 'date de fin de contrat'], visite: ['derniere visite medicale', 'visite medicale', 'derniere visite', 'date de visite', 'visite'], entretien: ['dernier entretien', 'entretien', 'entretien annuel', 'date d entretien', 'dernier entretien professionnel'],
+    tel: ['telephone', 'tel', 'telephone pro', 'tel pro', 'ligne directe', 'numero', 'telephone fixe', 'poste telephonique'], mob: ['mob pro', 'mobile', 'portable', 'mobile pro', 'telephone portable'], mail: ['mail', 'courriel', 'email', 'e mail', 'adresse mail', 'adresse electronique'], commune: ['commune', 'collectivite', 'mairie', 'ville', 'communes', 'nom de la commune', 'nom de la collectivite'], insee: ['code insee', 'insee', 'code commune'],
+  };
+  const quelle = t => { const s = simple(t).replace(/teephone/g, 'telephone'); for (const [k, v] of Object.entries(COL)) if (v.includes(s)) return k; for (const [k, v] of Object.entries(COL)) if (s && v.some(x => x.length > 5 && s.startsWith(x))) return k; return ''; };
+  /* La ligne de titres : celle des vingt premières qui a le plus de colonnes connues. */
+  function titres(lignes) { let m = { n: 0, i: -1, cols: [] }; lignes.slice(0, 20).forEach((l, i) => { const vus = new Set(); let n = 0; const cols = l.map(t => { const k = quelle(t); if (!k || vus.has(k)) return ''; vus.add(k); n += COL[k].includes(simple(t)) ? 1 : .4; return k; }); if (n > m.n) m = { n, i, cols }; }); return m; }
+  const rangs = (lignes, t) => lignes.slice(t.i + 1).filter(l => l.some(Boolean)).map(l => { const o = { brut: l }; t.cols.forEach((k, i) => { if (k) o[k] = l[i] || ''; }); return o; });
+  /* Reconnaît une feuille : 'agents', 'communes', 'contacts' ou null */
+  function reconnaitre(feuille, communes) {
+    const t = titres(feuille.lignes), a = k => t.cols.includes(k); if (t.n < 1) return null; const R = rangs(feuille.lignes, t); if (!R.length) return null;
+    if ((a('nom') || a('poste')) && (a('fin') || a('naissance') || a('visite') || a('entretien') || (a('arrivee') && a('statut'))) && !a('tel')) return { type: 'agents', rangs: R.map(agent).filter(x => x.poste || x.qui), titres: t };
+    if (a('commune') || a('insee')) { const par = trouveur(communes), l = R.map(r => ({ r, c: par(r.insee, r.commune) })), ok = l.filter(x => x.c); if (ok.length >= Math.max(1, l.length * .5) && t.cols.length > 1) { const T = feuille.lignes[t.i]; return { type: 'communes', manque: l.length - ok.length, rangs: ok.map(({ r, c }) => ({ c: c.c, l: T.map((x, i) => [x, r.brut[i] || '', t.cols[i]]).filter(x => x[0] && x[1] && !['commune', 'insee'].includes(x[2])).map(x => [x[0], beau(x[1])]) })) }; } }
+    if ((a('nom') || a('poste') || a('service')) && (a('tel') || a('mail') || a('mob'))) return { type: 'contacts', rangs: R.map(r => ({ n: [r.prenom, r.nom].filter(Boolean).join(' ') || r.service || r.poste, q: [r.poste, r.service].filter(Boolean).join(', '), tel: numero(r.tel) || numero(r.mob), mail: /^[^\s@<>]+@[^\s@<>]+\.[a-z]+$/i.test(r.mail || '') ? r.mail : '', m: r.commune || '', interne: true })).filter(x => x.n && (x.tel || x.mail)) };
+    return null;
+  }
+  const beau = v => (D.bonne(v) ? v.split('-').reverse().join('/') : v);
+  const numero = v => { let s = String(v || '').replace(/[^\d+]/g, '').replace(/^(\+33|0033)/, '0'); if (/^[1-9]\d{8}$/.test(s)) s = '0' + s; return /^0\d{9}$/.test(s) ? s.replace(/(\d\d)(?=\d)/g, '$1 ') : /^\d{2,5}$/.test(s) ? s : ''; };
+  function trouveur(communes) { const n = t => simple(t).replace(/^(commune|mairie|ville) (de |d |du |des )?/, '').replace(/\bst\b/g, 'saint').replace(/\bste\b/g, 'sainte'), par = new Map(communes.map(c => [c.c, c])), nom = new Map(communes.map(c => [n(c.n), c])); return (code, t) => par.get(String(code || '').trim()) || nom.get(n(t || '')) || null; }
+  const STATUT = t => { const s = simple(t); return /stagiaire/.test(s) ? 'stagiaire' : /cdi\b|indeterminee/.test(s) ? 'cdi' : /cdd|contrat|non titulaire|saison|vacat|remplac|surcroit|accroissement/.test(s) ? 'contrat' : /titulaire|fonctionnaire/.test(s) ? 'titulaire' : ''; };
+  function agent(r) { const h = parseFloat(String(r.heures || '').replace(',', '.').replace(/[^\d.]/g, '')); return { qui: [r.prenom, r.nom].filter(Boolean).join(' '), poste: r.poste || r.service || '', statut: STATUT(r.statut) || (r.fin ? 'contrat' : ''), statutDit: r.statut || '', heures: h > 0 && h <= 1 ? h * 35 : h > 40 && h <= 100 && /%/.test(r.heures) ? h * .35 : h > 0 && h <= 48 ? h : null, saison: /saison/.test(simple(r.statut || '')), naissance: L.date(r.naissance), arrivee: L.date(r.arrivee), fin: L.date(r.fin), visite: L.date(r.visite), entretien: L.date(r.entretien), faux: ['naissance', 'arrivee', 'fin', 'visite', 'entretien'].filter(k => r[k] && !L.date(r[k])) }; }
+  /* Durée d'un contrat, renouvellements compris, dans les tranches de l'article R. 332-27 */
+  const tranche = (debut, fin) => { const apres = D.plus(fin, 1), au = m => D.plusMois(debut, m) <= apres; return !debut ? null : au(72) ? '3' : au(24) ? '2' : au(6) ? '1' : '8j'; };
+  /* Ce qui arrive : [{ d, m, qui, t, x, v (situation), rep, p, retard }], du plus proche au plus lointain. */
+  function echeances(l, jour, long) {
+    const r = [], loin = D.plusMois(jour, 12), an = jour.slice(0, 4);
+    l.forEach(a => {
+      const qui = [a.poste, a.qui].filter(Boolean).join(', '), ev = o => r.push(Object.assign({ qui, retard: o.d < jour }, o));
+      if (a.fin && a.statut !== 'titulaire' && a.fin >= jour && a.fin <= loin) {
+        const t = tranche(a.arrivee, a.fin), d = t === null ? D.plusMois(a.fin, -2) : t === '8j' ? D.plus(a.fin, -8) : D.plusMois(a.fin, -Number(t));
+        ev({ d, m: 'au plus tard le', t: 'Lui écrire : contrat renouvelé ou non', x: 'Le contrat finit le ' + long(a.fin) + '.' + (t === null ? ' Date d’arrivée absente du tableau : délai le plus prudent, deux mois.' : t === '3' ? ' Plus de six ans en tout : la suite se fait en CDI, à vérifier.' : ''), v: 'fincdd', rep: Object.assign({ fin: a.fin, type: a.saison ? 'saison' : 'perm' }, t ? { duree: t } : { duree: '2' }), p: t === null ? null : p('R. 332-27', { '8j': '1° Huit jours avant son terme s\'il est d\'une durée inférieure à six mois', 1: '2° Un mois avant son terme s\'il est d\'une durée supérieure ou égale à six mois et inférieure à deux ans', 2: '3° Deux mois avant son terme s\'il est d\'une durée supérieure ou égale à deux ans', 3: '4° Trois mois avant son terme s\'il est susceptible d\'être renouvelé pour une durée indéterminée' }[t]) });
+      } else if (a.fin && a.fin < jour && a.statut === 'contrat' && D.ecart(a.fin, jour) < 120) ev({ d: a.fin, m: 'fini le', t: 'Contrat terminé : papiers remis ?', x: 'Certificat de travail, attestation pour France Travail, dernier bulletin.', v: 'fincdd', rep: { fin: a.fin } });
+      if (a.statut === 'stagiaire' && a.arrivee) { const f = D.plusMois(a.arrivee, 12); if (f <= loin && D.ecart(f, jour) < 180) ev({ d: f, m: 'le', t: 'Fin de stage : titulariser, prolonger ou non', x: 'Une année de stage, si rien ne l’a prolongée. Faire le point deux mois avant.', v: 'stage', rep: { debut: a.arrivee } }); }
+      if (a.visite) { const f = D.plusMois(a.visite, 60); if (f <= loin) ev({ d: f, m: 'avant le', t: 'Visite médicale à demander', x: 'La dernière date du ' + long(a.visite) + '. Quatre ans au lieu de cinq pour un suivi renforcé.', s: 'med', p: p('Décret 85-603, art. 20-1', 'La visite d\'information et de prévention est organisée au minimum tous les cinq ans') }); }
+      if (a.entretien && a.entretien < an + '-01-01' && a.statut !== 'stagiaire') ev({ d: an + '-12-31', m: 'avant le', t: 'Entretien de ' + an + ' à faire', x: 'Le dernier noté date du ' + long(a.entretien) + '.', v: 'entretien', rep: {} });
+      if (a.naissance) { const f = D.plusMois(a.naissance, 720); if (f <= loin) ev({ d: f > jour ? f : jour, m: f > jour ? 'à partir du' : 'maintenant', sans: f <= jour, t: 'Parler de la retraite, sans attendre', x: (f > jour ? 'Soixante ans ce jour-là. ' : 'Soixante ans ou plus. ') + 'L’âge du départ dépend de l’année de naissance et de la carrière : le centre de gestion fait la simulation.', v: 'retraite', s: 'ret', rep: {} }); }
+    });
+    return r.sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : 0));
+  }
+  /* Quelques repères sur l'équipe, jamais sur une personne. */
+  function portrait(l, jour) { const h = l.filter(a => a.heures), age = l.filter(a => a.naissance), q = f => l.filter(f).length; return { n: l.length, etp: h.length ? Math.round(h.reduce((s, a) => s + a.heures / 35, 0) * 10) / 10 : null, sansHeures: l.length - h.length, contrats: q(a => a.statut === 'contrat' || a.statut === 'cdi'), non: h.filter(a => a.heures < 35).length, plus55: age.length ? age.filter(a => D.plusMois(a.naissance, 660) <= jour).length : null, ages: age.length, faux: q(a => a.faux.length > 0) }; }
+  /* Une fiche Word ou un texte : { titre, l: [{titre, t}], sac } */
+  function fiche(nom, l) { const propre = nom.split('/').pop().replace(/\.[a-z]+$/i, '').replace(/[_]+/g, ' ').replace(/^\d+\s*[-–.]?\s*/, '').trim(), t = l.find(x => x.titre && x.t.length < 160); return { titre: (t && t.t) || propre || nom, nom, l: l.slice(0, 1500), sacT: simple(((t && t.t) || '') + ' ' + propre).split(' '), sac: [...new Set(simple(l.map(x => x.t).join(' ')).split(' '))] }; }
+  function chercherFiches(texte, l, max) {
+    const q = Q.mots(texte), m = q.dits.concat(q.proches); if (!m.length) return [];
+    return l.map((f, i) => { let n = 0, k = 0; for (const a of q.dits) { const T = f.sacT.some(x => x.startsWith(a)), C = f.sac.some(x => x.startsWith(a)); if (T) n += 4; if (C) n += 1; if (T || C) k++; } for (const a of q.proches) if (f.sacT.some(x => x.startsWith(a))) n += 1.5; return { f, n: k === q.dits.length && k ? n + 3 : n, k, i }; }).filter(x => x.n >= Math.max(1, q.dits.length * .6)).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, max || 4).map(x => ({ f: x.f, ici: extraits(x.f, m) }));
+  }
+  // Les passages qui parlent de la question, dans l'ordre du document
+  const extraits = (f, m) => { const l = f.l.filter(x => !x.titre && x.t.length > 20).map((x, i) => ({ t: x.t, i, n: m.filter(a => simple(x.t).split(' ').some(y => y.startsWith(a))).length })); const b = l.filter(x => x.n).sort((a, c) => c.n - a.n || a.i - c.i).slice(0, 2).sort((a, c) => a.i - c.i); return (b.length ? b : l.slice(0, 1)).map(x => (x.t.length > 260 ? x.t.slice(0, 250).replace(/\s\S*$/, '') + '…' : x.t)); };
+  const texteFiche = t => String(t).split(/\r?\n/).map(x => x.trim()).filter(Boolean).map(x => ({ titre: /^#{1,4}\s/.test(x), t: x.replace(/^#{1,4}\s+/, '') }));
+  /* Modèles à remplir */
+  const MODELE_AGENTS = jour => { const a = +jour.slice(0, 4); return [
+    { nom: 'Agents', titres: ['Repère', 'Poste', 'Statut', 'Heures par semaine', 'Date de naissance', 'Arrivée', 'Fin de contrat', 'Dernière visite médicale', 'Dernier entretien'], largeurs: [14, 34, 18, 12, 16, 14, 16, 18, 16], exemple: true, listes: { 2: ['Titulaire', 'Stagiaire', 'Contrat', 'CDI', 'Saisonnier'] }, lignes: [['A', 'Exemple : secrétaire générale de mairie', 'Titulaire', 35, a - 57 + '-04-12', a - 16 + '-09-01', '', a - 5 + '-03-15', a - 1 + '-11-20'], ['B', 'Exemple : ATSEM', 'Contrat', 28, a - 31 + '-06-02', a - 1 + '-09-01', a + 1 + '-08-31', '', a + '-06-10'], ['C', 'Exemple : agent des espaces verts', 'Stagiaire', 35, a - 26 + '-01-20', a + '-03-01', '', a + '-02-10', '']] },
+    { nom: 'Mode d’emploi', libre: true, largeurs: [100], lignes: [['Le tableau des agents'], ['1. Remplacer les trois exemples par les agents de la commune, un par ligne.'], ['2. Dans « Repère », mettre des initiales ou un numéro : le nom n’est pas nécessaire.'], ['3. Laisser vide ce que l’on ne sait pas. Ne rien écrire sur la santé.'], ['4. Dans l’outil, « Charger un fichier ». Les échéances s’affichent.'], ['Le fichier est lu sur le poste. Il n’est ni envoyé, ni gardé : il faut le recharger à la prochaine ouverture.']] }]; };
+  const MODELE_COMMUNES = communes => [{ nom: 'Communes', titres: ['Code Insee', 'Commune', 'Suivie par', 'Dernier contact', 'Conventions signées', 'À savoir'], largeurs: [12, 34, 24, 16, 34, 60], lignes: communes.map(c => [c.c, c.n, '', '', '', '']), remplir: [2, 3, 4, 5] }];
+  const api = { COL, quelle, reconnaitre, agent, tranche, echeances, portrait, fiche, chercherFiches, texteFiche, trouveur, numero, MODELE_AGENTS, MODELE_COMMUNES };
+  racine.RJ = Object.assign(racine.RJ || {}, { internes: api });
+  if (noeud) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);

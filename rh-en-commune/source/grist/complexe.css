@@ -1,0 +1,4 @@
+/* Questions complexes : le reste du style vient de atelier.css et de veille.css (les étapes). */
+.niveaux { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1.2rem; } .niveaux li { border-radius: 12px; padding: .8rem 1rem .9rem; background: var(--voile); } .niveaux strong { display: block; font-size: 1.08rem; } .niveaux .v { background: var(--vert-p); } .niveaux .j { background: var(--jaune-p); } .niveaux .r { background: var(--saumon-p); }
+.esp { margin-top: 1.4rem; } .rappel + .sujet { margin-top: 1rem; } div.rappel { margin: 0 0 1rem; }
+@media (max-width: 760px) { .niveaux { grid-template-columns: minmax(0, 1fr); } }

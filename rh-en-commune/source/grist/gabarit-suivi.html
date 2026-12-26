@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Suivi des demandes</title>
+<script src="grist-plugin-api.js"></script>
+<style>/*CSS*/</style></head><body>
+<header><div class="tete"><strong>Suivi des demandes</strong><span class="pour">🔒 Réservé au centre</span><span class="ex" hidden>Exemples inventés</span><label>Fonction <select id="qui"><option value="0">Toutes</option></select></label></div>
+<p class="role">Voir où en est chaque question posée par une commune, et y répondre.</p>
+<h1 id="phrase">La base se charge…</h1><p id="cle" hidden></p><div id="fil"></div><p id="rythme" hidden></p></header>
+<p id="manque" role="alert" hidden></p>
+<main hidden><div class="barre"><label for="cherche">Chercher</label><input type="search" id="cherche" autocomplete="off" placeholder="Une commune, un sujet, un mot de la question"><button id="sujet" hidden></button><button class="b l" id="point">Copier le point d’équipe</button></div>
+<div id="tableau"></div><section id="sujets"></section></main>
+<dialog id="fiche" aria-labelledby="fiche-t"><div id="corps"></div></dialog>
+<dialog id="regle" aria-labelledby="regle-t"><header><h2 id="regle-t"></h2><button class="b">Fermer</button></header><p class="sec">La règle s’ouvre… Rien ne vient ? Vérifier l’accès à internet.</p><iframe title="La règle pour cette commune" allow="clipboard-write"></iframe></dialog>
+<div id="bulle" aria-hidden="true" hidden></div><div id="mot" role="status"></div><p id="version" class="sec"></p>
+<script>/*SUIVI*/</script></body></html>
