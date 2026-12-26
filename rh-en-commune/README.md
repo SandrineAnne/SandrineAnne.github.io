@@ -78,6 +78,10 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
 
+**Où en est chaque demande ?** La page « Suivi des demandes » montre un fil par question : en cours, en attente de la commune, en retard, répondue. Un clic ouvre la fiche, où l'on répond, relance ou confie.
+
+![Le suivi des demandes : un fil par question, puis trois colonnes](images/suivi.webp)
+
 Ouvrir une question, puis « Préparer la réponse » : la règle s'affiche pour cette commune. Un clic met l'essentiel et les textes dans la réponse.
 
 ![La règle pour une commune, ouverte depuis sa question](images/regle.webp)
