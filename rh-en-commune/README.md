@@ -4,6 +4,8 @@
 
 [![L'accueil d'une mairie : le village dessiné, un seul champ, les dates à ne pas manquer](images/accueil.webp)](https://sandrineanne.github.io/rh-en-commune/)
 
+### [➜ L'histoire en une minute, dans la Drôme](https://sandrineanne.github.io/rh-en-commune/drome/) · [et dans le Loiret](https://sandrineanne.github.io/rh-en-commune/decouvrir/)
+
 ### [➜ Ouvrir l'outil](https://sandrineanne.github.io/rh-en-commune/) · [➜ Ouvrir la base partagée, dans Grist](https://docs.getgrist.com/eouNTRYtaUj6/RH-en-commune-latelier-du-centre-de-gestion-prototype-exemples-inventes)
 
 > **Prototype d'essai, avec les données publiques du Loiret.** Ce n'est pas un outil du Centre de gestion du Loiret et il n'engage personne. Aucun juriste n'a encore relu ses règles : tout se vérifie avant de s'en servir.
@@ -21,6 +23,12 @@ Le chemin d'une question :
 2. La même question revient trois fois. L'atelier propose d'écrire une précision.
 3. Une personne l'écrit, une autre la relit.
 4. Toutes les mairies lisent la précision dans leur outil.
+
+## En une minute
+
+[![Une nuit, la réponse du centre gagne toutes les mairies du département](images/ouverture.webp)](https://sandrineanne.github.io/rh-en-commune/drome/)
+
+Une question part d'une mairie, un soir. La réponse arrive dans toutes les autres. Au matin, on voit aussi où il manque quelqu'un. À la fin, écrire le nom d'une commune.
 
 ## Essayer en dix minutes
 
@@ -46,7 +54,20 @@ La page « Mises à jour » donne des consignes prêtes à copier dans une IA. L
 
 ![Une consigne prête à copier](images/consignes.webp)
 
-### 3. Dans l'atelier
+### 3. Composer un poste à plusieurs
+
+Dans le Loiret, 28 communes ont cherché en 2026 un ou une secrétaire de mairie pour quelques heures. **Toutes avaient une voisine à moins de 15 km qui cherchait aussi.**
+
+![Trois communes réunies : la carte à gauche, la semaine et le contrat à droite](images/postes.webp)
+
+1. Ouvrir « [Les postes à partager](https://sandrineanne.github.io/rh-en-commune/#/centre/recrutements) », ou la [carte de la Drôme](https://sandrineanne.github.io/rh-en-commune/drome/postes/).
+2. Choisir un métier, puis une commune. Les voisines des départements limitrophes sont là aussi.
+3. Régler les heures : la semaine se remplit, et la page dit ce que ce total change pour l'agent.
+4. Comparer quatre formes de contrat, avec le texte de loi, puis télécharger le projet d'accord.
+
+Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne dit ses heures : celles qui s'affichent d'abord sont un exemple, à régler avec chaque mairie.
+
+### 4. Dans l'atelier
 
 ![L'atelier, ouvert dans Grist](images/atelier.webp)
 
@@ -69,6 +90,6 @@ Une règle fausse, un mot obscur, un manque : [le signaler ici](https://github.c
 
 ## Sources et licence
 
-Textes et décisions : Légifrance et JusticeLibre. Fiches et annuaire : service-public.gouv.fr. Comptes des communes : OFGL et DGFiP. Offres d'emploi : Choisir le service public. Services, tarifs et calendriers : site public du Centre de gestion du Loiret. Relevés le 25 décembre 2026.
+Textes et décisions : Légifrance et JusticeLibre. Fiches et annuaire : service-public.gouv.fr. Comptes des communes : OFGL et DGFiP. Offres d'emploi : Choisir le service public (DGAFP). Relief et rivières : IGN. Services, tarifs et calendriers : site public du Centre de gestion du Loiret. Relevés les 25 et 26 décembre 2026.
 
 Code et textes : [EUPL 1.2](../LICENSE). Polices Atkinson Hyperlegible Next et Overpass : SIL Open Font License. Les données gardent la licence de leur producteur.
