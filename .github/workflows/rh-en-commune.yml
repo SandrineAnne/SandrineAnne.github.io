@@ -1,0 +1,50 @@
+# RH en commune : la mise à jour de nuit.
+# Chaque nuit, ou à la demande (onglet « Actions », « Run workflow »), le robot relit la base Grist et les offres d'emploi,
+# refait l'outil des communes, le contrôle, et ne le publie que si tout est vert. Rien à faire à la main.
+name: RH en commune, mise à jour de nuit
+on:
+  schedule:
+    - cron: '17 2 * * *'        # vers 3 h 17 l'hiver, 4 h 17 l'été
+  workflow_dispatch:
+permissions:
+  contents: write               # enregistrer la nouvelle version
+  pages: write                  # demander sa mise en ligne
+concurrency: rh-en-commune
+jobs:
+  nuit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: rh-en-commune
+    env:
+      GRIST_BASE: eouNTRYtaUj68grcqd5X83
+      GRIST_LIEN: https://docs.getgrist.com/eouNTRYtaUj6/RH-en-commune-latelier-du-centre-de-gestion-prototype-exemples-inventes
+      # Base privée : supprimer la ligne GRIST_LIEN et ajouter le secret GRIST_CLE (Settings, Secrets and variables, Actions).
+      GRIST_CLE: ${{ secrets.GRIST_CLE }}
+      ADRESSE: https://sandrineanne.github.io/rh-en-commune/a-jour/
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Préparer le navigateur du robot
+        run: pip install playwright==1.63.0 && playwright install --with-deps chromium
+      - name: Les offres d'emploi (data.gouv.fr)
+        id: offres
+        continue-on-error: true # un relevé refusé n'empêche pas de mettre à jour les règles
+        run: python automatique/offres.py offres.json
+      - name: L'outil des communes (base Grist)
+        run: python automatique/robot.py
+      - name: Publier, seulement s'il y a du nouveau
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add a-jour offres.json
+          git diff --cached --quiet && { echo 'Rien de neuf : rien à publier.'; exit 0; }
+          git -c user.name='Robot RH en commune' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "RH en commune : mise à jour de nuit"
+          git pull -q --rebase && git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Dire si le relevé des offres a été refusé
+        if: steps.offres.outcome == 'failure'
+        run: exit 1
