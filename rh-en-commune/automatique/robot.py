@@ -51,7 +51,9 @@ def outil(nav, xlsx, ou):
     """La page du centre : charger, accepter, contrôler, fabriquer. Rend (ce qui change, ce que disent les contrôles, fabriqué ou non)."""
     c = nav.new_context(locale='fr-FR', timezone_id='Europe/Paris', accept_downloads=True); p = c.new_page(); erreurs = []; p.on('pageerror', lambda e: erreurs.append(str(e))); p.goto(PAGE.resolve().as_uri() + '#/centre/a-jour'); p.wait_for_selector('.gestes')
     with p.expect_file_chooser() as f: p.click('text=Charger le classeur corrigé')
-    f.value.set_files(xlsx); p.wait_for_selector('.apercu', timeout=60000); t = '\n'.join(' : '.join(x.strip() for x in l.split('\t') if x.strip()) for l in p.inner_text('.apercu').replace('\u00a0', ' ').split('\n') if l.strip() and not re.match(r'(Accepter ces changements|Ne rien changer|D’après|Feuille\t)', l.strip())); bouton = p.locator('[data-a=accepter-maj]')
+    f.value.set_files(xlsx); p.wait_for_selector('.apercu', timeout=60000); L = p.evaluate("[...document.querySelectorAll('.apercu tbody tr')].map(r => [...r.cells].map(c => c.innerText.trim().split('\\n')[0]))"); L = [x for x in L if len(x) >= 5]; pris = [x for x in L if x[-1].startswith('Sera appliqué')]; reste = [x for x in L if 'attente' in x[-1]]
+    # Le journal est public : il donne les titres de ce qui paraît, jamais le texte d'une ligne qui attend sa signature.
+    t = '\n'.join([f'{x[0]} : {x[1]}' for x in pris] + ([f'Pas encore signé, donc pas publié : {len(reste)}'] if reste else [])) or p.inner_text('.apercu').strip()[:200]; bouton = p.locator('[data-a=accepter-maj]')
     if not bouton.count(): c.close(); return t, '', False
     bouton.first.click(); p.wait_for_selector('.garde', timeout=120000)
     if ADRESSE: p.fill('#adresse-o', ADRESSE); p.dispatch_event('#adresse-o', 'change'); p.wait_for_function("!document.querySelector('.garde').innerText.includes('n’est pas écrite')", timeout=20000)

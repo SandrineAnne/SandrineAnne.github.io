@@ -110,6 +110,7 @@ La base se lit sans compte, et personne ne peut la modifier par ce lien. Pour y 
 
 ## Toujours à jour
 
+- **Un robot le fait la nuit.** Le centre signe dans Grist le soir, l'outil est à jour au matin : [l'outil tenu à jour tout seul](https://sandrineanne.github.io/rh-en-commune/a-jour/), [son journal](https://sandrineanne.github.io/rh-en-commune/a-jour/journal.html), [comment ça marche](automatique/).
 - **Une seule adresse.** Le centre publie au même endroit, les mairies la gardent en favori.
 - **Un fichier ancien le dit**, et vérifie d'un clic s'il existe plus récent.
 - **Un code de version**, en bas de page, se lit au téléphone : même code, même outil.
