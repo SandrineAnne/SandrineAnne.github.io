@@ -86,6 +86,10 @@ Les annonces sont réelles et vont jusqu'au 20 novembre 2026. Presque aucune ne 
 
 ![Une question complexe : le prompt est prêt à copier](images/complexe.webp)
 
+**Deux mairies cherchent le même poste ?** La page « Offres d'emploi » relie sur une carte les communes voisines qui ont cherché le même type de poste à temps non complet, départements limitrophes compris. Un clic sur une commune dit avec qui réunir le besoin, et à quelle distance. Une seconde vue montre toutes les offres publiques de 2026.
+
+![Juranville et quatre communes à moins de 15 km qui cherchent aussi une secrétaire de mairie](images/offres.webp)
+
 **Où en est chaque demande ?** La page « Suivi des demandes » montre un fil par question : en cours, en attente de la commune, en retard, répondue. Un clic ouvre la fiche, où l'on répond, relance ou confie.
 
 ![Le suivi des demandes : un fil par question, puis trois colonnes](images/suivi.webp)
