@@ -1,0 +1,20 @@
+# RH en commune, dans un GitLab interne. À copier à la racine du projet, sous le nom .gitlab-ci.yml.
+# Non essayé sur le GitLab du Département : à faire valider par le service informatique.
+# Réglages à mettre dans « Paramètres, CI/CD, Variables » : GRIST_SERVEUR, GRIST_BASE, GRIST_CLE (masquée et protégée), ADRESSE.
+# Puis « Build, Pipeline schedules » : une fois par nuit, par exemple 17 3 * * *.
+stages: [mise-a-jour]
+pages:                          # GitLab met en ligne le dossier « public »
+  stage: mise-a-jour
+  image: mcr.microsoft.com/playwright/python:v1.63.0-noble   # à recopier dans le registre interne si le serveur n'a pas accès à internet
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule" || $CI_PIPELINE_SOURCE == "web"
+  variables:
+    SORTIE: public/index.html
+    PAGE_DU_CENTRE: centre/index.html
+  cache:                        # garde le journal d'une nuit à l'autre
+    key: rh-en-commune
+    paths: [public]
+  script:
+    - python automatique/robot.py
+  artifacts:
+    paths: [public]

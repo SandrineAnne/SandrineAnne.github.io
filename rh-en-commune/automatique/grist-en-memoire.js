@@ -1,0 +1,9 @@
+/* Un Grist simulé : lit et écrit des tables en mémoire, comme docApi. */
+window.T = __DONNEES__; window.ACTES = []; window.REFUS = false;
+window.grist = (() => { let suivi = []; const copie = x => JSON.parse(JSON.stringify(x));
+  return { ready() {}, onRecords(f) { suivi.push(f); setTimeout(() => f([]), 0); }, docApi: {
+    async fetchTable(t) { if (!T[t]) throw new Error('table inconnue ' + t); return copie(T[t]); },
+    async applyUserActions(L) { if (window.REFUS) throw new Error('Blocked by table update access rules'); const avant = copie(T);
+      try { for (const [q, t, id, f] of L) { const x = T[t]; if (q === 'BulkRemoveRecord') { for (const n of id) { const i = x.id.indexOf(n); if (i < 0) throw new Error('ligne inconnue'); for (const k of Object.keys(x)) x[k].splice(i, 1); } continue; } if (q === 'BulkAddRecord') { for (const k of Object.keys(f)) { if (!(k in x)) throw new Error('colonne inconnue ' + t + '.' + k); if (f[k].length !== id.length) throw new Error('longueurs différentes ' + k); } const n = Math.max(0, ...x.id); id.forEach((_, i) => { for (const k of Object.keys(x)) x[k].push(k === 'id' ? n + i + 1 : k in f ? f[k][i] : null); }); continue; } if (q === 'RemoveRecord') { const i = x.id.indexOf(id); if (i < 0) throw new Error('ligne inconnue'); for (const k of Object.keys(x)) x[k].splice(i, 1); continue; } for (const k of Object.keys(f)) if (!(k in x)) throw new Error('colonne inconnue ' + t + '.' + k);
+        if (q === 'AddRecord') { const n = Math.max(0, ...x.id) + 1; for (const k of Object.keys(x)) x[k].push(k === 'id' ? n : k in f ? f[k] : null); } else if (q === 'UpdateRecord') { const i = x.id.indexOf(id); if (i < 0) throw new Error('ligne inconnue'); for (const k of Object.keys(f)) x[k][i] = f[k]; } else throw new Error('acte inconnu ' + q); } } catch (e) { T = avant; throw e; }
+      ACTES.push(...L); setTimeout(() => suivi.forEach(f => f([])), 5); return { retValues: [] }; } } }; })();
