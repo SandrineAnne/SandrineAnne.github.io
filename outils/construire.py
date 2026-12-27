@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fabrique index.html à partir de outils.json. Pour ajouter un outil : une ligne dans outils.json, une image de 1200 × 750 dans images/, puis « python3 outils/construire.py »."""
+"""Fabrique index.html à partir de outils.json. Pour ajouter un outil : une ligne dans outils.json, une image de 1200 × 750 dans images/, sa fiche dans reprendre.json, puis « python3 outils/construire.py »."""
 import base64, hashlib, html, json, pathlib, re, sys
 ICI = pathlib.Path(__file__).resolve().parent; RACINE = ICI.parent; sys.path.insert(0, str(ICI))
 from dessins import objet, village
@@ -9,7 +9,10 @@ CLASSE = {'plein': 'plein-jour'}
 PLACE = {'matin': 0, 'clair': 1, 'midi': 2, 'bassin': 2.5, 'plein': 3, 'orage': 4, 'doree': 4.6, 'soir': 5, 'crepuscule': 5.5, 'nuit': 6}  # où chaque ciel tombe dans la journée dessinée par journee.js
 VAGUES = ['M0 60C220 10 420 74 700 44S1180 6 1440 48V90H0z', 'M0 40c260 44 480-30 760 4s420 40 680-8V90H0z', 'M0 56C300 84 520 6 820 26s420 56 620 14V90H0z']
 DEPOT = 'https://github.com/SandrineAnne/'
-O = json.loads((ICI / 'outils.json').read_text('utf-8'))
+TOUS = json.loads((ICI / 'outils.json').read_text('utf-8'))
+O = [o for o in TOUS if not o.get('toutLeJour')]  # un moment de la journée chacun
+ASSISTANT = next(o for o in TOUS if o.get('toutLeJour'))  # l'assistant est généraliste : il est là toute la journée
+DEMO = json.loads((ICI / 'assistant.json').read_text('utf-8'))
 BAS = '<svg class="bas-fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 13l7 7 7-7"/></svg>'
 NBSP = chr(160)
 DEPS = json.loads((ICI / 'departements.json').read_text('utf-8'))
@@ -56,12 +59,29 @@ def moment(i, o):
     h, m = re.match(r'(\d+) h ?(\d*)', o['heure']).groups()
     return (f'<section class="moment {CLASSE.get(o["ciel"], o["ciel"])}" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div>'
             f'<p class="quand"><time datetime="{int(h):02d}:{m or "00"}">{o["heure"].replace(" ", chr(160))}</time> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>'
-            f'<div class="outil"><b>{E(o["nom"])}</b>{avec(o)}<p>{E(o["sert"])}</p>{etat(o)}</div><div class="gestes">{gestes(o)}</div>{detail}</div>'
+            f'<div class="outil"><b>{E(o["nom"])}</b>{avec(o)}<p>{E(o["sert"])}</p>{etat(o)}</div><div class="gestes">{gestes(o)}</div>{detail}{reprendre(o)}</div>'
             f'<div class="scene"><div class="ecran"><img src="images/{o["image"]}" width="1200" height="750" alt="{E(o["alt"])}"{"" if i == 0 else " loading=" + chr(34) + "lazy" + chr(34)}></div>{objet(o["objet"])}</div></div>{horizon}</section>')
 
 
+def assistant():
+    """L'assistant de mairie, à part : quelques vraies questions, et ce qu'il en fait. Sans programme : des boutons radio et du CSS."""
+    o = ASSISTANT; choix = reps = ''
+    for i, d in enumerate(DEMO):
+        choix += f'<input type="radio" name="question" id="q{i}"{" checked" if not i else ""}><label for="q{i}">{E(d["question"])}</label>'
+        vue = f'<img src="images/assistant-exemple-{d["image"]}.webp" alt="" loading="lazy">' if d.get('image') else ''
+        nom, u = d.get('document') or d['texte']
+        reps += f'<div class="rep r{i}{"" if vue else " seule"}">{vue}<div><p class="dit">{E(d["reponse"])}</p><p><b>Le piège évité</b> {E(d["piege"])}</p><a href="{u}">{E(nom)}</a></div></div>'
+    return (f'<section class="assistant" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div><p class="quand"><b>Toute la journée</b> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>'
+            f'<div class="outil"><b>{E(o["nom"])}</b>{avec(o)}<p>{E(o["sert"])}</p>{etat(o)}</div><div class="gestes"><a class="bouton plein" href="{o["ouvrir"]}">Trouver sa commune</a><a class="bouton" href="{o["film"]}">Voir le film<span class="cache"> {E(o["nom"])}</span> <small>({E(o["duree"])})</small></a></div>{reprendre(o)}</div>'
+            f'<fieldset class="demo"><legend>Une question, pour voir ?</legend>{choix}{reps}<p class="mention">De vrais exemples, dans une commune inventée. Tout se relit avant d’envoyer.</p></fieldset></div></section>')
+
+
+def reprendre(o):
+    return f'<p class="reprendre"><a href="/reprendre/#{o["id"]}">L’installer ou le reproduire<span class="cache"> : {E(o["nom"])}</span></a></p>'
+
+
 def direct():
-    return ''.join(f'<li><a href="{o.get("ouvrir") or o["liens"][0][1]}">{E(o["court"])}</a></li>' for o in O)
+    return f'<li class="tous"><a href="#{ASSISTANT["id"]}">{E(ASSISTANT["court"])}</a></li>' + ''.join(f'<li><a href="{o.get("ouvrir") or o["liens"][0][1]}">{E(o["court"])}</a></li>' for o in O)
 
 
 def jour():
@@ -109,12 +129,14 @@ page = f'''<!DOCTYPE html>
 </header>
 <nav class="direct" aria-labelledby="t-direct"><div class="dedans"><h2 id="t-direct">Ouvrir directement</h2><ul>{direct()}</ul></div></nav>
 <main>
+{assistant()}
 {chr(10).join(moment(i, o) for i, o in enumerate(O))}
 <section class="fin-journee" aria-labelledby="t-vrai"><div class="dedans vrai"><div><h2 id="t-vrai">Un retour du terrain, et l’outil s’ajuste.</h2>
 <p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a>. Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
 <p id="ou-en-sont-les-outils">Chaque outil dit où il en est. « Utilisable dès maintenant » veut dire qu’il fonctionne et que ses limites sont écrites, pas qu’un juriste, un comptable public ou l’État l’a validé.</p>
 <p>Ces outils sont construits avec l’IA et l’expérience d’une fonctionnaire, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
+<li><a href="/reprendre/">Installer ou reproduire les outils</a><span>Pour une DSI, une OPSN, une intercommunalité : tout sur son propre serveur, avec une commande.</span></li>
 <li><a href="{DEPOT}fabriquer-et-maintenir-ses-outils">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>
 <li><a href="/fraicheur-des-outils/">Vérifier que les outils sont à jour</a><span>Un robot relit les dates chaque jour.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
@@ -131,7 +153,7 @@ page = f'''<!DOCTYPE html>
 milliers = lambda x: re.sub(r'(?<=\d) (?=\d{3})', NBSP, x)
 css_film = (ICI / 'film.css').read_text('utf-8')
 for f in json.loads((ICI / 'films.json').read_text('utf-8')):
-    o = next(x for x in O if x['id'] == f['outil']); mo = round((RACINE / f'films/{f["id"]}.mp4').stat().st_size / 1e6)
+    o = next(x for x in TOUS if x['id'] == f['outil']); mo = round((RACINE / f'films/{f["id"]}.mp4').stat().st_size / 1e6)
     boutons = ''.join(f'<a class="bouton{" plein" if i == 0 else ""}" href="{u}">{E(n)}</a>' for i, (n, u) in enumerate(o.get('liens') or [('Ouvrir l’outil', o['ouvrir'])]))
     if o.get('fichier') and not o.get('enregistrer'): boutons += f'<a class="bouton" href="{o["fichier"]}">{E(o.get("libelleFichier", "Télécharger"))}</a>'
     (RACINE / f'films/{f["id"]}.html').write_text(f'''<!DOCTYPE html>
@@ -162,3 +184,7 @@ for f in json.loads((ICI / 'films.json').read_text('utf-8')):
 </body>
 </html>
 ''', 'utf-8'); print(f'films/{f["id"]}.html')
+
+# La page « Utiliser, installer, reproduire ».
+import reprendre
+reprendre.fabriquer()

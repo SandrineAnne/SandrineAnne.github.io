@@ -1,0 +1,254 @@
+[
+ {
+  "id": "assistant-mairie",
+  "depot": "Assistant-des-secretaires-de-mairies",
+  "nom": "L’assistant de mairie",
+  "quoi": "Un mode d’emploi et une fiche par commune, à donner à une IA. Et la page qui les distribue.",
+  "utiliser": [
+   "Chercher sa commune sur la page, copier, coller dans Mistral Vibe.",
+   "/Assistant-des-secretaires-de-mairies/"
+  ],
+  "installer": "La page est un simple dossier de fichiers. L’IA, elle, reste chez son éditeur : un compte gratuit pour essayer, une licence pour tous les jours.",
+  "reproduire": "À son nom, avec son logo, ses communes et ses services : une page complète, ou un fichier prêt à coller par commune.",
+  "commande": "python3 outils/personnaliser.py --departement 29 --sortie finistere\npython3 outils/creer_page.py --modele          # un fichier de réglages à remplir\npython3 outils/creer_page.py reglages.json --sortie ma-page",
+  "donnees": "Fiches publiques, sans aucun nom. Les questions posées partent chez l’éditeur de l’IA : jamais de donnée personnelle.",
+  "jour": "Un robot refait les 34 869 fiches chaque mois.",
+  "licence": "Licence Ouverte 2.0 ; dessins et vidéo CC BY-SA 4.0",
+  "savoir": "« Qui fait quoi » est la partie la moins sûre : la faire relire par quelqu’un du territoire.",
+  "guide": [
+   "Reprendre l’assistant pour un territoire",
+   "https://github.com/SandrineAnne/Assistant-des-secretaires-de-mairies/blob/main/POUR_UN_TERRITOIRE.md"
+  ]
+ },
+ {
+  "id": "achat-juste",
+  "depot": "achat-juste-et-dans-les-regles",
+  "nom": "Achat juste",
+  "quoi": "Une page HTML de 15 Mo, sans serveur.",
+  "utiliser": [
+   "Dans le navigateur, ou avec une icône sur l’ordinateur.",
+   "/achat-juste-et-dans-les-regles/"
+  ],
+  "installer": "Déposer le fichier sur un partage ou un serveur web. Il marche sans internet.",
+  "reproduire": "Les règles, les modèles et les listes sont dans des fichiers séparés, chacun avec sa source.",
+  "commande": "python3 build/assembler.py && python3 build/publier.py   # le site complet, dans site/",
+  "donnees": "Sur l’ordinateur. Le navigateur a interdiction d’envoyer.",
+  "jour": "Un robot compare les textes de loi chaque semaine et refait les listes chaque mois. Une personne relit avant de publier.",
+  "licence": "EUPL 1.2",
+  "savoir": "Aucun juriste n’a encore relu les modèles.",
+  "guide": [
+   "La mise à jour, pas à pas",
+   "https://github.com/SandrineAnne/achat-juste-et-dans-les-regles/blob/main/docs/mise-a-jour.md"
+  ]
+ },
+ {
+  "id": "rh-en-commune",
+  "depot": "rh-en-commune",
+  "nom": "RH en commune",
+  "quoi": "Une page HTML de 1,1 Mo pour les mairies, une autre pour le centre de gestion, et un atelier dans Grist.",
+  "utiliser": [
+   "Écrire le nom d’une commune du Loiret, puis sa question, comme on parle.",
+   "/rh-en-commune/"
+  ],
+  "installer": "Les pages sont de simples fichiers. L’atelier s’importe dans le Grist du centre de gestion, avec sa page de gestes.",
+  "reproduire": "Pour un autre département : copier le dépôt, installer l’atelier, remplacer les données du Loiret par les siennes.",
+  "commande": "cd source\npython3 build/assembler.py      # l’outil des mairies et la page du centre\npython3 grist/assembler.py      # les écrans de l’atelier",
+  "donnees": "Dans le navigateur, qui a interdiction d’envoyer. Aucun nom d’agent, aucune information médicale. Seule la dictée peut passer par le navigateur, après accord.",
+  "jour": "Un robot de nuit : le centre signe le soir, l’outil est à jour au matin.",
+  "licence": "EUPL 1.2",
+  "savoir": "Prototype non officiel, qui n’engage aucun centre de gestion. Aucun juriste n’a encore relu ses règles.",
+  "guide": [
+   "Le robot de nuit, pas à pas",
+   "https://github.com/SandrineAnne/rh-en-commune/tree/main/automatique"
+  ]
+ },
+ {
+  "id": "grist-ia",
+  "depot": "Construire-base-Grist-avec-un-LLM",
+  "nom": "Onze bases Grist",
+  "quoi": "Des bases prêtes, des écrans soignés, et la méthode pour en construire d’autres.",
+  "utiliser": [
+   "Les essayer en ligne, sans compte.",
+   "/Construire-base-Grist-avec-un-LLM/"
+  ],
+  "installer": "Télécharger une base, puis « Importer un document » dans le Grist de la collectivité. Les pages personnalisées doivent y être autorisées.",
+  "reproduire": "Une base tient dans un fichier JSON : on le modifie, à la main ou avec un assistant IA, et la base se refabrique.",
+  "commande": "python3 construire-base-grist/scripts/fabriquer_base.py \\\n  construire-base-grist/assets/bases-types/subventions.json --serveur https://grist.exemple.fr --espace 2",
+  "donnees": "Dans le Grist choisi. Les droits d’accès se posent avant d’ouvrir à une équipe.",
+  "jour": "L’assistant ne touche jamais la base en service : on corrige une copie, puis on reporte.",
+  "licence": "EUPL 1.2",
+  "savoir": "Vérifié sur Grist 1.7.23 auto-hébergé, avec Chrome.",
+  "guide": [
+   "La fiche pour le service informatique",
+   "https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM/blob/main/construire-base-grist/references/fiche-service-informatique.md"
+  ]
+ },
+ {
+  "id": "planning-1607",
+  "depot": "gerer-des-plannings-annualises",
+  "nom": "Planning 1607",
+  "quoi": "Une page HTML de 0,4 Mo. Existe aussi en base Grist, pour travailler à plusieurs.",
+  "utiliser": [
+   "L’essayer avec une équipe inventée.",
+   "/gerer-des-plannings-annualises/"
+  ],
+  "installer": "Décompresser, double-cliquer. À plusieurs : importer la base Grist.",
+  "reproduire": "Chaque règle porte un numéro, son texte officiel et son essai.",
+  "commande": "python3 assembler.py     # l’outil et son zip\n./essais.sh              # les règles, puis tout le parcours",
+  "donnees": "Dans un fichier, sur l’ordinateur. Des prénoms ou des numéros suffisent.",
+  "jour": "L’outil prévient quand ses textes n’ont pas été relus depuis un an.",
+  "licence": "EUPL 1.2",
+  "savoir": "Prototype : aucune équipe ne s’en est encore servie pour de vrai. Annualiser une équipe demande l’avis du comité social et une délibération.",
+  "guide": [
+   "Les règles, et d’où elles viennent",
+   "https://github.com/SandrineAnne/gerer-des-plannings-annualises/blob/main/REGLES.md"
+  ]
+ },
+ {
+  "id": "cycle-budgetaire",
+  "depot": "cycle-budgetaire",
+  "nom": "Cycle budgétaire",
+  "quoi": "Une page HTML de 2,5 Mo, et les comptes officiels à côté, un fichier par département.",
+  "utiliser": [
+   "Taper le nom de la commune, ou ouvrir l’export du logiciel financier.",
+   "/cycle-budgetaire/"
+  ],
+  "installer": "Un fichier sur un poste, ou le dossier entier sur un serveur pour garder les comptes officiels.",
+  "reproduire": "Un nouveau format d’export ou une nouvelle situation s’ajoute dans les réglages, sans toucher aux calculs.",
+  "commande": "python3 build/assembler.py\nnode --test tests/*.test.js",
+  "donnees": "Dans le navigateur, et dans le classeur Excel enregistré. Rien n’est envoyé.",
+  "jour": "Une fois par an, quand les comptes de l’année paraissent.",
+  "licence": "EUPL 1.2",
+  "savoir": "Nomenclature M57. Le logiciel financier garde le dernier mot.",
+  "guide": [
+   "La mise à jour annuelle",
+   "https://github.com/SandrineAnne/cycle-budgetaire/blob/main/docs/mise-a-jour.md"
+  ]
+ },
+ {
+  "id": "plf-2027",
+  "depot": "Du-PLF-2027-au-BP-2027",
+  "nom": "Du PLF 2027 au BP 2027",
+  "quoi": "Deux pages HTML : départements, communes et intercommunalités.",
+  "utiliser": [
+   "Choisir sa collectivité.",
+   "/Du-PLF-2027-au-BP-2027/"
+  ],
+  "installer": "Déposer les deux fichiers où l’on veut. Ils marchent sans internet.",
+  "reproduire": "Le fichier est le code : il s’ouvre et se modifie directement. Un essai compare les totaux nationaux à une référence.",
+  "commande": "python3 tests/test_simulateurs.py",
+  "donnees": "Sur l’ordinateur. Le navigateur a interdiction d’envoyer.",
+  "jour": "À chaque étape du texte, puis à la promulgation.",
+  "licence": "MIT",
+  "savoir": "Des estimations, pas une notification de l’État.",
+  "guide": [
+   "La présentation complète",
+   "https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027"
+  ]
+ },
+ {
+  "id": "cles-de-la-salle",
+  "depot": "les-cles-de-la-salle",
+  "nom": "Les clés de la salle",
+  "quoi": "Une page HTML de 10 Mo, et le même outil dans Grist pour travailler à plusieurs.",
+  "utiliser": [
+   "L’essayer avec une commune inventée.",
+   "/les-cles-de-la-salle/"
+  ],
+  "installer": "Seul : décompresser, double-cliquer. À plusieurs : importer le modèle Grist, avec ses droits par métier.",
+  "reproduire": "Un département peut faire comme le Loiret : réunir sa liste de salles et ses tarifs, dans des fichiers texte.",
+  "commande": "./essais.sh     # tout refaire et tout essayer (Python 3.12, Node 22, Chrome)",
+  "donnees": "Dans le navigateur, ou dans la base de la commune. Une réservation contient des noms : prévenir le délégué à la protection des données.",
+  "jour": "Un robot refait les données publiques chaque mois.",
+  "licence": "EUPL 1.2",
+  "savoir": "Prototype à essayer. Les prix relevés sont toujours « à vérifier ».",
+  "guide": [
+   "Reprendre l’outil",
+   "https://github.com/SandrineAnne/les-cles-de-la-salle#reprendre-loutil"
+  ]
+ },
+ {
+  "id": "besoins-sociaux",
+  "depot": "Analyse-besoins-sociaux-autonome",
+  "nom": "L’analyse des besoins sociaux",
+  "quoi": "Une page HTML par département, de 2 à 4 Mo.",
+  "utiliser": [
+   "Taper le nom de la commune : le diagnostic est prêt.",
+   "/Analyse-besoins-sociaux-autonome/"
+  ],
+  "installer": "Télécharger le fichier de son département, double-cliquer.",
+  "reproduire": "Un kit relu par commune, au nom de la structure, avec son logo et ses partenaires.",
+  "commande": "cd skill/ingenierie-abs-departement\npip install -r scripts/requirements.txt\npython3 scripts/abs.py menu",
+  "donnees": "Sur l’ordinateur. Les fichiers qui ressemblent à une liste de personnes sont refusés.",
+  "jour": "Une fois par an, pas à pas.",
+  "licence": "EUPL 1.2",
+  "savoir": "Mayotte est absente. Aucun CCAS ne l’a encore éprouvée.",
+  "guide": [
+   "La méthode pour un territoire",
+   "https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/tree/main/skill/ingenierie-abs-departement"
+  ]
+ },
+ {
+  "id": "boussole",
+  "depot": "boussole-de-territoire",
+  "nom": "La Boussole de territoire",
+  "quoi": "Une base Grist et son écran. En ligne, deux territoires inventés.",
+  "utiliser": [
+   "Parcourir un territoire inventé.",
+   "/boussole-de-territoire/"
+  ],
+  "installer": "Importer la base dans Grist. Tout s’y corrige ensuite sans programmer.",
+  "reproduire": "Deux commandes suffisent pour son département ou son intercommunalité, avec les données de l’analyse des besoins sociaux.",
+  "commande": "cd outil     # y déposer le fichier de son département, pris dans « L’analyse des besoins sociaux »\npython3 preparer_territoire.py abs-23-creuse.html --lieu \"la Creuse\" --du \"de la Creuse\"\npython3 fabriquer_base.py la-creuse.json",
+  "donnees": "Des chiffres publics par commune, aucune personne.",
+  "jour": "Refaire la base quand les données annuelles paraissent.",
+  "licence": "EUPL 1.2",
+  "savoir": "Démonstration : relire chaque phrase, le programme ne connaît pas le territoire.",
+  "guide": [
+   "L’installer pour son territoire",
+   "https://github.com/SandrineAnne/boussole-de-territoire#linstaller-pour-son-territoire"
+  ]
+ },
+ {
+  "id": "vivre",
+  "depot": "vivre-dans-un-territoire",
+  "nom": "Vivre dans un territoire",
+  "quoi": "Un site public complet, avec son robot quotidien et ses textes dans Grist.",
+  "utiliser": [
+   "Visiter les Loges, en démonstration.",
+   "/vivre-dans-les-loges/"
+  ],
+  "installer": "Un hébergeur de fichiers suffit. Le robot tourne gratuitement sur GitHub.",
+  "reproduire": "Trois à six jours de travail, surtout pour les textes. Une à trois semaines de calendrier.",
+  "commande": "python3 scripts/prerequis.py\npython3 scripts/commencer.py DEPOT/outils SIREN",
+  "donnees": "Rien sur le visiteur : ni compte, ni cookie de suivi.",
+  "jour": "Un robot, chaque jour. Il prévient quand une source flanche.",
+  "licence": "EUPL 1.2",
+  "savoir": "Demander l’accord de la collectivité pour son nom et son logo.",
+  "guide": [
+   "Reproduire pour un autre territoire",
+   "https://github.com/SandrineAnne/vivre-dans-un-territoire/blob/main/references/reproduire.md"
+  ]
+ },
+ {
+  "id": "fabriquer",
+  "depot": "fabriquer-et-maintenir-ses-outils",
+  "nom": "Fabriquer et maintenir ses outils",
+  "quoi": "Deux guides pour Claude : l’un pour fabriquer, l’autre pour entretenir.",
+  "utiliser": [
+   "Lire la méthode.",
+   "https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils"
+  ],
+  "installer": "Télécharger les deux fichiers de la dernière version, les ajouter à Claude.",
+  "reproduire": "Une fiche décrit l’environnement de la collectivité : serveurs, comptes, règles, personnes à prévenir. La remplir d’abord.",
+  "commande": "python3 skills/fabrique-outils/scripts/autotest_fabrique.py",
+  "donnees": "Aucune donnée réelle pendant la fabrication : le contrôle la refuse.",
+  "jour": "Une journée d’entretien par an pour tous les outils maison.",
+  "licence": "EUPL 1.2",
+  "savoir": "Les repères de l’ANSSI y sont repris, sans label ni certification.",
+  "guide": [
+   "Adapter à sa collectivité",
+   "https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/blob/main/docs/adapter-a-votre-collectivite.md"
+  ]
+ }
+]

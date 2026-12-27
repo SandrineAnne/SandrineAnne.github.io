@@ -1,0 +1,51 @@
+[
+ {
+  "question": "La convocation du conseil, je l’envoie quand ?",
+  "reponse": "« Au plus tard le dimanche 10. En pratique, envoyez-la le vendredi 8. »",
+  "piege": "Pour un conseil le jeudi 14, il faut trois jours entiers entre les deux.",
+  "texte": [
+   "Article L. 2121-11 du CGCT",
+   "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006389867"
+  ]
+ },
+ {
+  "question": "Un arrêté pour le marché de Noël ?",
+  "reponse": "L’arrêté complet, en 11 articles, à relire et à signer.",
+  "piege": "La buvette n’est pas dedans : elle demande une autorisation à part.",
+  "image": 3,
+  "document": [
+   "Ouvrir l’exemple (Word)",
+   "/Assistant-des-secretaires-de-mairies/exemples/03-arrete-marche-de-noel.docx"
+  ]
+ },
+ {
+  "question": "Un habitant veut des panneaux solaires.",
+  "reponse": "La réponse à l’habitant, en une page : démarche, délai, pièces.",
+  "piege": "Aux abords d’un monument historique, le délai augmente d’un mois.",
+  "image": 2,
+  "document": [
+   "Ouvrir l’exemple (Word)",
+   "/Assistant-des-secretaires-de-mairies/exemples/02-urbanisme-reponse-panneaux-solaires.docx"
+  ]
+ },
+ {
+  "question": "On manque de place au cimetière.",
+  "reponse": "Les trois voies légales sur une page, à montrer au conseil.",
+  "piege": "Les vieux modèles disent trois ans. Depuis 2022, c’est un an après le premier constat.",
+  "image": 4,
+  "document": [
+   "Ouvrir l’exemple (PDF)",
+   "/Assistant-des-secretaires-de-mairies/exemples/04-cimetiere-liberer-des-emplacements.pdf"
+  ]
+ },
+ {
+  "question": "Qui tient le bureau de vote ?",
+  "reponse": "La lettre aux conseillers, le tableau des disponibilités et le planning.",
+  "piege": "Un suppléant ne dépouille pas : l’assesseur titulaire revient à la fermeture.",
+  "image": 1,
+  "document": [
+   "Ouvrir l’exemple (Word)",
+   "/Assistant-des-secretaires-de-mairies/exemples/01-presidentielle-lettre-et-planning.docx"
+  ]
+ }
+]

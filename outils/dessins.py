@@ -47,6 +47,9 @@ def village(classe):
 OBJETS = {
  'ecole': lambda: '<circle class="soleil" cx="236" cy="62" r="40"/><g class="rayons"><path d="M236 4v-14M236 120v14M178 62h-14M294 62h14M195 21l-10-10M277 21l10-10M195 103l-10 10M277 103l10 10"/></g>' + ecole(150, 214, 1.12),
  'mairie': lambda: mairie(150, 214, 1.02) + '<g class="bulle"><path d="M206 8h84a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12h-56l-22 20v-20h-6a12 12 0 0 1-12-12V20a12 12 0 0 1 12-12z"/><path class="coche" d="M228 41l14 14 28-32"/></g>',
+ 'agenda': lambda: '<ellipse class="ombre-objet" cx="156" cy="218" rx="140" ry="8"/><g transform="rotate(-5 120 110)"><rect x="36" y="30" width="168" height="170" rx="14" fill="#fff"/><path d="M36 74V44a14 14 0 0 1 14-14h140a14 14 0 0 1 14 14v30z" fill="#c4412f"/><path d="M76 18v26M120 18v26M164 18v26" stroke="#1b1e55" stroke-width="9" stroke-linecap="round"/>'
+    + ''.join(f'<rect x="{54 + 28 * i}" y="{90 + 27 * j}" width="19" height="17" rx="4" fill="{'#ffd95a' if (i, j) == (3, 1) else '#cfe3da'}"/>' for i in range(5) for j in range(4)) + '<circle cx="147" cy="125" r="21" fill="none" stroke="#c4412f" stroke-width="6"/></g>'
+    '<g transform="translate(168 124) rotate(8)"><rect width="126" height="82" rx="9" fill="#ffd95a"/><path d="M4 7l59 44 59-44" fill="none" stroke="#1b1e55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="108" cy="72" r="20" fill="#1d7a63"/><path d="M99 72l7 7 12-14" fill="none" stroke="#fff" stroke-width="5.500" stroke-linecap="round" stroke-linejoin="round"/></g>',
  'fichiers': lambda: ''.join(
     f'<g transform="translate({x} {y}) rotate({a})"><path class="f-papier" d="M0 0h148v104H0z"/><path class="f-tete" d="M0 0h148v24H0z"/><text class="f-mot" x="9" y="17">{nom}</text>'
     + ''.join(f'<path class="{c}" d="M{37 * i} {24 + 20 * j}h37v20h-37z"/>' for i, j, c in cases) + '<path class="f-grille" d="M0 44h148M0 64h148M0 84h148M37 24v80M74 24v80M111 24v80"/></g>'

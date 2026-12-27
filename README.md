@@ -10,8 +10,9 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 
 | Dans la journée | L'outil | Ouvrir |
 |---|---|---|
+| **Toute la journée.** Une question, un courrier, un arrêté | L'assistant des secrétaires de mairie | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Voir le film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) |
 | **8 h 30.** Le toit de l'école fuit | Achat juste | [Ouvrir](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/) · [Voir le film](https://sandrineanne.github.io/achat-juste-et-dans-les-regles/decouvrir.html#film) |
-| **10 h 15.** Une question tombe au guichet | L'assistant des secrétaires de mairie | [Ouvrir](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/) · [Voir le film](https://sandrineanne.github.io/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4) |
+| **9 h 45.** Un arrêt de travail arrive au courrier | RH en commune | [Ouvrir](https://sandrineanne.github.io/rh-en-commune/) · [La page du centre de gestion](https://sandrineanne.github.io/rh-en-commune/centre/) · [Voir le film](https://sandrineanne.github.io/rh-en-commune/decouvrir/) |
 | **11 h 30.** Trois versions du planning | Une base Grist, avec l'IA | [Découvrir la méthode](https://github.com/SandrineAnne/Construire-base-Grist-avec-un-LLM) · [Voir le film](https://sandrineanne.github.io/films/grist.html) · [Essayer une base](https://sandrineanne.github.io/Construire-base-Grist-avec-un-LLM/) |
 | **13 h.** Un maître-nageur est absent | Planning 1607, pour le temps annualisé | [Ouvrir](https://sandrineanne.github.io/gerer-des-plannings-annualises/) |
 | **14 h.** On en est où du budget ? | Cycle budgétaire | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Voir le film](https://sandrineanne.github.io/films/budget.html) |
@@ -21,12 +22,26 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 | **20 h.** Réunion des maires | La Boussole de territoire | [Ouvrir](https://sandrineanne.github.io/boussole-de-territoire/) (deux territoires inventés à parcourir) |
 | **22 h.** Une famille hésite à venir | Vivre dans un territoire | [Ouvrir](https://sandrineanne.github.io/vivre-dans-les-loges/) (la communauté de communes des Loges, démonstration non officielle) |
 
+## Pour une DSI, une OPSN, une intercommunalité
+
+**[Utiliser, installer, reproduire : la fiche de chaque outil](https://sandrineanne.github.io/reprendre/)**
+
+Tous les outils sur son propre serveur, avec une commande. Il faut Git et Python 3.12. Ce ne sont ensuite que des fichiers, servis par n'importe quel serveur web, sans internet.
+
+```bash
+curl -O https://sandrineanne.github.io/reprendre/installer.sh
+bash installer.sh /srv/outils
+```
+
+Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de réglage : [`reprendre/nginx.conf`](reprendre/nginx.conf).
+
 ## Où en sont les outils ?
 
 | Outil | Avec ou sans IA | État | À savoir |
 |---|---|---|---|
 | Achat juste | 💻 100 % local, sans IA<br>💬 IA en renfort | 🟢 Utilisable dès maintenant | Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». Aucun juriste n’a encore relu l’outil : faire relire les documents avant une vraie consultation. |
 | L’assistant des secrétaires de mairie | 💬 Avec une IA, Mistral Vibe | 🟢 Utilisable dès maintenant | Il fait un premier jet et se trompe parfois, mais moins que nous… enfin, personne n’a compté : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent. |
+| RH en commune | 💻 100 % local, sans IA<br>👥 Un atelier dans Grist | 🔵 Prototype d’essai | Avec les données publiques du Loiret. Ce n’est pas un outil du centre de gestion et il n’engage personne. Aucun juriste n’a encore relu ses règles. |
 | Une base Grist, avec l’IA | 👥 IA pour construire, sans IA ensuite | 🟢 Utilisable dès maintenant | Les onze bases ont été essayées sur un vrai Grist. Les serrures d’abord, les invités ensuite : poser les droits d’accès avant d’ouvrir à une équipe. |
 | Planning 1607, pour le temps annualisé | 💻 100 % local, sans IA | 🔵 Prototype à essayer | Il connaît les repos obligatoires, mais il n’a encore jamais vu une vraie piscine : comparer d’abord un mois passé avec le tableur actuel. Aucun juriste n’a relu ses règles. |
 | Cycle budgétaire | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble. |
@@ -46,7 +61,10 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 1. Ajouter ses quelques lignes dans [`outils/outils.json`](outils/outils.json) : l'heure, le moment vécu, ce que l'on ressent, l'adresse, avec ou sans IA (`ia`), et son état (`etat`), avec ce qui reste à savoir.
 2. Déposer une image de son écran, 1200 × 750, dans [`images/`](images).
 3. S'il y a un film : le déposer dans [`films/`](films) avec une image d'affiche, et écrire son texte dans [`outils/films.json`](outils/films.json).
-4. Lancer `python3 outils/construire.py` : la page `index.html` est refaite.
+4. Écrire sa fiche pour les DSI et les OPSN dans [`outils/reprendre.json`](outils/reprendre.json), et l'ajouter à [`reprendre/installer.sh`](reprendre/installer.sh).
+5. Lancer `python3 outils/construire.py` : les pages sont refaites.
+
+L'assistant de mairie a sa place à part (`toutLeJour`) : il est généraliste. Ses exemples sont dans [`outils/assistant.json`](outils/assistant.json).
 
 L'ouverture se joue toute seule : la journée passe au-dessus des mairies. On peut aussi **faire glisser le soleil**, au doigt, à la souris ou avec les flèches du clavier. Le ciel, la pluie, les fenêtres et l'horloge de l'hôtel de ville suivent l'heure ([`outils/journee.js`](outils/journee.js)). Les heures et les phrases viennent de `outils.json` : rien à changer ailleurs. Si les animations sont réduites sur l'ordinateur, rien ne bouge seul.
 

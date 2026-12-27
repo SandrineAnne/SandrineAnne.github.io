@@ -1,0 +1,27 @@
+@font-face { font-family:"Young Serif"; src:url("../polices/young-serif.woff2") format("woff2"); font-display:swap }
+@font-face { font-family:Figtree; src:url("../polices/figtree.woff2") format("woff2"); font-weight:300 900; font-display:swap }
+* { box-sizing:border-box; margin:0 } html { scroll-behavior:smooth; scroll-padding-top:20px } @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+body { font:400 1.125rem/1.55 Figtree, system-ui, sans-serif; color:#1b1e55; background:#fff } a { color:inherit; text-underline-offset:4px } :focus-visible { outline:4px solid #e8503a; outline-offset:4px; border-radius:6px }
+.dedans { width:min(1120px, 100% - 48px); margin-inline:auto } .saut { position:absolute; left:16px; top:-80px; background:#1b1e55; color:#fff; padding:12px 20px; z-index:9 } .saut:focus { top:0 }
+h1, h2 { font-family:"Young Serif", Georgia, serif; font-weight:400; line-height:1.1; letter-spacing:-.012em; text-wrap:balance } h1 { font-size:clamp(2.7rem, 6.4vw, 5.2rem); margin-top:26px } h2 { font-size:clamp(1.9rem, 3.4vw, 2.9rem); max-width:24ch } h3 { font-size:1.25rem; line-height:1.3 }
+
+header { background:#ffd95a; padding:26px 0 54px } header p { font-size:1.3rem; line-height:1.45; max-width:46ch; margin-top:18px } .retour { font-weight:700 }
+/* Trois étapes, un seul fil */
+.couture { list-style:none; padding:0; margin:52px 0 0; display:grid; grid-template-columns:repeat(3, 1fr); gap:34px; position:relative } .couture::before { content:""; position:absolute; left:-50vw; right:-50vw; top:50%; border-top:6px dashed #e8503a }
+.couture a { position:relative; display:block; height:100%; background:#1b1e55; color:#fff; padding:20px 24px 22px; border-radius:18px; text-decoration:none } .couture li:nth-child(1) a { transform:rotate(-1.4deg) } .couture li:nth-child(2) a { transform:rotate(1deg); background:#1d7a63 } .couture li:nth-child(3) a { transform:rotate(-.8deg); background:#c4412f }
+.couture b { display:block; font:400 1.9rem/1.2 "Young Serif", Georgia, serif } .couture a:hover b { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:5px }
+header { overflow:hidden }
+
+section { padding:clamp(46px, 6vw, 84px) 0 } section p { max-width:62ch } .deux { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px, 5vw, 70px) } .deux p + p, h2 + p { margin-top:16px }
+.fonce { background:#1d7a63; color:#fff } .clair { background:#e4f0fb } pre { margin-top:26px; background:#12143c; color:#fff; padding:20px 24px; border-radius:14px; overflow-x:auto; font:500 1rem/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace } pre:focus-visible { outline-color:#ffd95a }
+.faits { display:grid; grid-template-columns:repeat(4, 1fr); gap:28px; margin-top:32px } .faits p { font-size:1.04rem } .faits b { display:block; font-size:1.18rem; margin-bottom:6px; color:#ffd95a } .note { margin-top:28px }
+.chemins { display:grid; grid-template-columns:1fr 1fr; gap:30px clamp(28px, 5vw, 70px); margin-top:30px } .chemins > div { border-left:6px dashed #e8503a; padding-left:22px } .chemins p { margin-top:8px }
+
+.fiche { background:#fff; border-radius:16px; margin-top:12px; scroll-margin-top:20px } h2 + .fiche { margin-top:28px } .fiche summary { cursor:pointer; padding:18px 60px 18px 24px; list-style:none; position:relative; display:flex; flex-wrap:wrap; gap:2px 16px; align-items:baseline } .fiche summary::-webkit-details-marker { display:none }
+.fiche summary b { font-size:1.28rem } .fiche summary span { opacity:.86 } .fiche summary::after { content:"+"; position:absolute; right:22px; top:50%; transform:translateY(-52%); font:700 1.9rem/1 Figtree, sans-serif; color:#c4412f } .fiche[open] summary::after { content:"–" } .fiche:target { box-shadow:0 0 0 4px #e8503a }
+.corps { padding:4px 24px 26px } .trois { display:grid; grid-template-columns:repeat(3, 1fr); gap:24px } .trois p { margin:6px 0 8px } .trois a { font-weight:700 } .trois h3 { color:#c4412f } .corps pre { margin-top:20px; font-size:.94rem }
+dl { display:grid; grid-template-columns:1fr 1fr; gap:16px 34px; margin-top:22px } dt { font-weight:700 } dd { margin:0 }
+.liste { list-style:none; padding:0; margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:18px clamp(28px, 5vw, 70px) } .liste b { display:block } .fin { margin-top:36px } .bouton { display:inline-block; background:#1b1e55; color:#fff; font-weight:700; padding:15px 26px; border-radius:12px; text-decoration:none } .bouton:hover { text-decoration:underline }
+footer { background:#12143c; color:#dfe2f5; padding:26px 0 34px }
+@media (max-width:900px) { .faits { grid-template-columns:1fr 1fr } .trois, .chemins, .liste, dl, .deux { grid-template-columns:1fr } .couture { grid-template-columns:1fr; gap:22px } .couture::before { left:50%; right:auto; top:-40px; bottom:-60px; border-top:0; border-left:6px dashed #e8503a } }
+@media (max-width:560px) { .faits { grid-template-columns:1fr } .dedans { width:calc(100% - 36px) } pre { padding:16px } .fiche summary { padding-left:18px } .corps { padding-inline:18px } }
