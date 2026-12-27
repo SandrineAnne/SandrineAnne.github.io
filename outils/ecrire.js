@@ -2,13 +2,13 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const E = v => String(v).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';'), attendre = ms => new Promise(r => setTimeout(r, calme ? 0 : ms));
 const f = $('#f'), carte = $('#carte'), texte = $('#message'), dessous = $('.dessous'), vue = $('#vue'), MAX = 2000;
 const ENCRES = { 'Ça coince': ['#a92d1c', 'Encre rouge. On respire, et on raconte ce qui se passe.'], 'Une idée': ['#2338a8', 'Encre bleue. Les meilleures idées arrivent souvent à la machine à café.'], 'Un bravo': ['#17694f', 'Encre verte. Ça arrive aussi, et ça fait la journée.'] };
-let choisi = null, punaise = null, laisses = new Set(), parti = false;
+let choisi = null, punaise = null, laisses = new Set(), parti = false, attend = false;
 
 // Le timbre : il quitte le carnet et se colle sur la carte.
 function coller(id, vol) {
   const t = T.find(x => x.id === id), r = f.querySelector('[name=outil][value="' + id + '"]'); if (!t || !r) return;
   const pose = r.closest('.pose'), avant = pose.querySelector('.timbre').getBoundingClientRect(), place = $('#place'); r.checked = true; choisi = t; punaise = null;
-  const c = pose.querySelector('.timbre').cloneNode(true); place.replaceChildren(c); place.classList.add('plein'); place.setAttribute('aria-label', 'Timbre collé' + N + ': ' + t.nom); $('#err').textContent = '';
+  const c = pose.querySelector('.timbre').cloneNode(true); place.replaceChildren(c); place.classList.add('plein'); place.setAttribute('aria-label', 'Timbre collé' + N + ': ' + t.nom);
   if (vol && !calme && c.animate && avant.width) { const a = c.getBoundingClientRect(); c.animate([{ transform: `translate(${avant.left - a.left}px,${avant.top - a.top}px) scale(${avant.width / a.width})`, transformOrigin: '0 0' }, { transform: 'translate(0,-16px) rotate(-7deg) scale(1.12)', offset: .8 }, { transform: 'rotate(2.5deg)' }], { duration: 620, easing: 'cubic-bezier(.4,0,.2,1)' }); }
   const image = !!t.image; vue.hidden = !image; $('#sans-vue').hidden = image; vue.style.setProperty('--ciel', t.ciel); $('#sans-vue').style.setProperty('--ciel', t.ciel);
   if (image) { $('#photo').src = '../images/' + t.image; $('#photo').alt = 'Un écran de l’outil' + N + ': ' + t.nom; $('#photo').onload = e => { vue.style.aspectRatio = e.target.naturalWidth / e.target.naturalHeight; if ($('.scene').style.height) $('.scene').style.height = $('#recto').offsetHeight + 'px'; }; } else $('#sans-vue').innerHTML = pose.querySelector('.art svg').outerHTML + '<p>' + E(t.vide) + '</p>';
@@ -38,33 +38,42 @@ function relire() {
 }
 const nature = () => f.querySelector('[name=nature]:checked').value;
 function encre() { const [c] = ENCRES[nature()]; carte.style.setProperty('--stylo', c); relire(); }
-$('#gommer').addEventListener('click', async () => { const g = $('#gomme'), l = noms(texte.value + ' ' + $('#ou').value); g.classList.add('frotte'); await attendre(620); g.classList.remove('frotte'); for (const c of [texte, $('#ou')]) l.forEach(x => { while (c.value.includes(x)) { const i = c.value.indexOf(x), debut = !i || /[.!?]\s*$/.test(c.value.slice(0, i)); c.value = c.value.slice(0, i) + (debut ? 'Quelqu’un' : 'quelqu’un') + c.value.slice(i + x.length); } }); $('#err').textContent = ''; relire(); texte.focus(); });
-$('#laisser').addEventListener('click', () => { noms(texte.value + ' ' + $('#ou').value).forEach(x => laisses.add(x)); $('#err').textContent = ''; relire(); texte.focus(); });
+$('#gommer').addEventListener('click', async () => { const g = $('#gomme'), l = noms(texte.value + ' ' + $('#ou').value); g.classList.add('frotte'); await attendre(620); g.classList.remove('frotte'); for (const c of [texte, $('#ou')]) l.forEach(x => { while (c.value.includes(x)) { const i = c.value.indexOf(x), debut = !i || /[.!?]\s*$/.test(c.value.slice(0, i)); c.value = c.value.slice(0, i) + (debut ? 'Quelqu’un' : 'quelqu’un') + c.value.slice(i + x.length); } }); relire(); if (attend) dire('C’est gommé. À relire, et la carte peut partir.', [['Poster la carte', () => poster(), true]]); else texte.focus(); });
+$('#laisser').addEventListener('click', () => { noms(texte.value + ' ' + $('#ou').value).forEach(x => laisses.add(x)); dire(''); relire(); });
 texte.addEventListener('input', relire); $('#ou').addEventListener('input', relire); texte.addEventListener('scroll', () => dessous.scrollTop = texte.scrollTop);
-f.addEventListener('change', e => { if (e.target.name === 'outil') coller(e.target.value, true); if (e.target.name === 'nature') encre(); });
-$('#tourner').addEventListener('click', () => { if (!choisi && !carte.classList.contains('tournee')) { dire('Un timbre d’abord' + N + ': la photo dépend de l’outil.'); return f.querySelector('[name=outil]').focus(); } tourner(!carte.classList.contains('tournee')); });
+f.addEventListener('change', e => { if (e.target.name === 'outil') { coller(e.target.value, true); if (attend) attendre(700).then(() => dire('Timbre collé' + N + ': la carte peut partir.')); else dire(''); } if (e.target.name === 'nature') encre(); });
+$('#tourner').addEventListener('click', () => { if (!choisi && !carte.classList.contains('tournee')) { return dire('Un timbre d’abord' + N + ': la photo dépend de l’outil.', [['Choisir un timbre', auxTimbres]]); } tourner(!carte.classList.contains('tournee')); });
 $('#montrer').addEventListener('click', () => { tourner(true); attendre(500).then(() => vue.focus({ preventScroll: true })); });
 $('#place').addEventListener('click', () => { if (!choisi) f.querySelector('[name=outil]').focus(); });
 // Un timbre se glisse aussi, pour le plaisir.
 $$('.pose').forEach(p => { p.draggable = true; p.addEventListener('dragstart', e => e.dataTransfer.setData('text/plain', p.querySelector('input').value)); });
 ['dragover', 'dragleave', 'drop'].forEach(n => carte.addEventListener(n, e => { e.preventDefault(); carte.classList.toggle('survol', n === 'dragover'); if (n === 'drop') coller(e.dataTransfer.getData('text/plain')); }));
 
-function dire(t) { const e = $('#err'); e.textContent = ''; requestAnimationFrame(() => e.textContent = t); }
-f.addEventListener('submit', async e => {
-  e.preventDefault(); if (parti) return; tourner(false);
-  if (!choisi) { dire('Il manque le timbre. Même gratuite, une carte sans timbre ne part pas.'); return f.querySelector('[name=outil]').focus(); }
-  if (!texte.value.trim()) { dire('La carte est vide. Un mot, même petit' + N + '?'); return texte.focus(); }
-  if (noms(texte.value + ' ' + $('#ou').value).length) { dire('Un coup de gomme avant de partir' + N + '? Ou dire que ce n’est pas un nom.'); return $('#gommer').focus(); }
-  parti = true; const b = $('#poster'); b.disabled = true; b.textContent = 'En route…'; $('#err').textContent = ''; carte.classList.add('oblitere');
-  const ou = [$('#ou').value.trim(), punaise ? 'Punaise ' + coin(punaise) + ' de l’image (' + punaise.x + ' %, ' + punaise.y + ' %)' : ''].filter(Boolean).join('. ');
+// Une explication se voit toujours : elle vient à l'écran, avec les gestes qui débloquent. Personne ne reste devant un bouton muet.
+function dire(t, gestes) {
+  const e = $('#err'), c = $('#choix'); e.textContent = ''; c.replaceChildren(...(gestes || []).map(([mot, faire, plein]) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'bt petit' + (plein ? ' plein' : ''); b.textContent = mot; b.addEventListener('click', () => faire(b)); return b; })); $('#avis').hidden = !t; if (!t) return;
+  requestAnimationFrame(() => { e.textContent = t; $('#avis').scrollIntoView({ block: 'center', behavior: calme ? 'auto' : 'smooth' }); });
+}
+const auxTimbres = () => { $('.carnet').scrollIntoView({ block: 'start', behavior: calme ? 'auto' : 'smooth' }); f.querySelector('[name=outil]').focus({ preventScroll: true }); };
+async function copier(b) { const v = texte.value.trim(); try { await navigator.clipboard.writeText(v); } catch (x) { texte.focus(); texte.select(); document.execCommand('copy'); } b.textContent = 'Copié'; }
+async function poster(sansTimbre) {
+  if (parti) return; tourner(false); attend = true;
+  if (!texte.value.trim()) { texte.placeholder = 'La carte est vide. Un mot, même petit' + N + '?'; return dire('La carte est vide. Un mot, même petit' + N + '?', [['Écrire', () => texte.focus(), true]]); }
+  if (noms(texte.value + ' ' + $('#ou').value).length) return dire('Il y a peut-être un nom ou une adresse dans le texte, souligné sur la carte. On le gomme' + N + '?', [['Gommer', () => $('#gommer').click(), true], ['Ce n’en est pas un, poster', () => { $('#laisser').click(); poster(sansTimbre); }]]);
+  // Un bravo part toujours. Pour le reste, on demande l'outil une fois, sans l'exiger.
+  const libre = !choisi; if (libre) { if (nature() !== 'Un bravo' && !sansTimbre) return dire('Pour quel outil' + N + '? Un timbre le dirait. La carte peut aussi partir sans.', [['Choisir un timbre', auxTimbres], ['Poster sans timbre', () => poster(true), true]]); coller('page', false); }
+  parti = true; const b = $('#poster'); b.disabled = true; b.textContent = 'En route…'; dire(''); carte.classList.add('oblitere');
+  const ou = [libre ? 'Sans timbre' : '', $('#ou').value.trim(), punaise ? 'Punaise ' + coin(punaise) + ' de l’image (' + punaise.x + ' %, ' + punaise.y + ' %)' : ''].filter(Boolean).join('. '), stop = new AbortController(), delai = setTimeout(() => stop.abort(), 15000);
   try {
-    const [r] = await Promise.all([fetch(ENVOI, { method: 'POST', credentials: 'omit', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ records: [{ fields: { Outil: choisi.ref, Message: texte.value.trim().slice(0, MAX), Ou: ou, Version: $('#version').value.trim(), Nature: nature() } }] }) }), attendre(900)]);
+    const [r] = await Promise.all([fetch(ENVOI, { method: 'POST', credentials: 'omit', signal: stop.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ records: [{ fields: { Outil: choisi.ref, Message: texte.value.trim().slice(0, MAX), Ou: ou, Version: $('#version').value.trim(), Nature: nature() } }] }) }), attendre(900)]);
     if (!r.ok) throw new Error(r.status);
   } catch (x) {
-    parti = false; b.disabled = false; b.textContent = 'Poster la carte'; carte.classList.remove('oblitere'); $('#err').innerHTML = 'Le triporteur a crevé' + N + ': la carte n’est pas partie. Le texte est toujours là. Réessayer, ou passer par <a href="' + SIMPLE + '">le formulaire tout simple</a>.'; return;
-  }
+    parti = false; b.disabled = false; b.textContent = 'Poster la carte'; carte.classList.remove('oblitere');
+    return dire('Le triporteur a crevé' + N + ': la carte n’est pas partie. Au bureau, certains réseaux bloquent Grist, où arrivent les cartes. Le texte est toujours là' + N + ': réessayer, ou le copier et le poster depuis un téléphone.', [['Réessayer', () => poster(true), true], ['Copier le texte', copier], ['Formulaire tout simple', () => location.assign(SIMPLE)]]);
+  } finally { clearTimeout(delai); }
   await emporter(); arriver();
-});
+}
+f.addEventListener('submit', e => { e.preventDefault(); poster(); });
 async function emporter() {
   const rue = $('#rue'), trip = $('.trip'); if (calme || !carte.animate) return;
   rue.scrollIntoView({ block: 'end', behavior: 'smooth' }); await attendre(520);
