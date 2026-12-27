@@ -3,12 +3,13 @@
   "id": "assistant-mairie",
   "depot": "Assistant-des-secretaires-de-mairies",
   "nom": "L’assistant de mairie",
-  "quoi": "Un mode d’emploi et une fiche par commune, à donner à une IA. Et la page qui les distribue.",
+  "quoi": "Un mode d’emploi et une fiche par commune, à donner à une IA. Guest star : Mistral Vibe, l’IA française.",
+  "drapeau": true,
   "utiliser": [
-   "Chercher sa commune sur la page, copier, coller dans Mistral Vibe.",
+   "Chercher sa commune sur la page, copier, coller dans Mistral Vibe, l’IA française.",
    "/Assistant-des-secretaires-de-mairies/"
   ],
-  "installer": "La page est un simple dossier de fichiers. L’IA, elle, reste chez son éditeur : un compte gratuit pour essayer, une licence pour tous les jours.",
+  "installer": "La page est un simple dossier de fichiers. L’IA, elle, reste chez son éditeur, ici Mistral : un compte gratuit pour essayer, une licence pour tous les jours. Le texte peut aussi servir avec une autre IA.",
   "reproduire": "À son nom, avec son logo, ses communes et ses services : une page complète, ou un fichier prêt à coller par commune.",
   "commande": "python3 outils/personnaliser.py --departement 29 --sortie finistere\npython3 outils/creer_page.py --modele          # un fichier de réglages à remplir\npython3 outils/creer_page.py reglages.json --sortie ma-page",
   "donnees": "Fiches publiques, sans aucun nom. Les questions posées partent chez l’éditeur de l’IA : jamais de donnée personnelle.",

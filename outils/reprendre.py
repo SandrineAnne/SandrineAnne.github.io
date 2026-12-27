@@ -10,10 +10,13 @@ if(navigator.clipboard)for(const p of document.querySelectorAll('pre')){const d=
 b.onclick=async()=>{try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){b.textContent='Copie refusée'}setTimeout(()=>b.textContent='Copier',2200)}}'''
 
 
+DRAPEAU = ' <i class="fr" aria-hidden="true"></i>'
+
+
 def fiche(f):
     ligne = lambda titre, texte: f'<div><dt>{titre}</dt><dd>{texte}</dd></div>'
     u, lien = f['utiliser']; g, guide = f['guide']
-    return (f'<details class="fiche" id="{f["id"]}"><summary><b>{E(f["nom"])}</b><span>{E(f["quoi"])}</span></summary><div class="corps"><div class="trois">'
+    return (f'<details class="fiche" id="{f["id"]}"><summary><b>{E(f["nom"])}</b><span>{E(f["quoi"])}{DRAPEAU if f.get("drapeau") else ""}</span></summary><div class="corps"><div class="trois">'
             f'<div><h3>Utiliser</h3><p>{E(u)}</p><a href="{lien}">Ouvrir</a></div><div><h3>Installer</h3><p>{E(f["installer"])}</p></div><div><h3>Reproduire</h3><p>{E(f["reproduire"])}</p><a href="{guide}">{E(g)}</a></div></div>'
             f'<pre tabindex="0"><code>{html.escape("git clone " + DEPOT + f["depot"] + ".git && cd " + f["depot"])}\n{html.escape(f["commande"])}</code></pre>'
             f'<dl>{ligne("Où vont les données", E(f["donnees"]))}{ligne("Mise à jour", E(f["jour"]))}{ligne("Licence", E(f["licence"]))}{ligne("À savoir avant", E(f["savoir"]))}</dl></div></details>')

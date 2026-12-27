@@ -11,7 +11,7 @@
  {"id": "assistant-mairie", "court": "L’assistant de mairie", "toutLeJour": true,
   "moment": "Secrétaire générale de mairie, DGS : les questions arrivent sans rendez-vous.",
   "ressenti": "On n’est plus seul à chercher la réponse.",
-  "nom": "L’assistant des secrétaires de mairie", "sert": "Généraliste, parce qu’à la mairie on touche à tout. C’est une IA à qui l’on donne la fiche de la commune, un mode d’emploi et les textes de loi. Elle répond, cite l’article et prépare le document.", "ia": [["💬", "Avec une IA, Mistral Vibe"]],
+  "nom": "L’assistant des secrétaires de mairie", "sert": "Généraliste, parce qu’à la mairie on touche à tout. C’est une IA à qui l’on donne la fiche de la commune, un mode d’emploi et les textes de loi. Elle répond, cite l’article et prépare le document.", "ia": [["💬", "Avec une IA"]], "vedette": ["Mistral Vibe", "l’IA française"],
   "etat": ["vert", "Utilisable dès maintenant.", "Il fait un premier jet et se trompe parfois, mais moins que nous… enfin, personne n’a compté : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent."],
   "image": "assistant-mairie.webp", "alt": "La page « Préparez l’assistant de votre mairie » : une case pour taper le nom de la commune, et une rue de vraies mairies.",
   "ouvrir": "/Assistant-des-secretaires-de-mairies/", "film": "/Assistant-des-secretaires-de-mairies/video/installer-l-assistant.mp4", "duree": "3 min", "sansFichier": "Rien à télécharger : tout se prépare en ligne.",

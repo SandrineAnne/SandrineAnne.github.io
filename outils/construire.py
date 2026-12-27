@@ -42,6 +42,15 @@ def avec(o):
     return '<ul class="avec">' + ''.join(f'<li><span aria-hidden="true">{s}</span> {E(t)}</li>' for s, t in o['ia']) + '</ul>'
 
 
+DRAPEAU = '<i class="fr" aria-hidden="true"></i>'  # dessiné en CSS : Windows n'affiche pas l'emoji
+
+
+def vedette(o):
+    """L'affiche de l'IA choisie, avec son drapeau."""
+    nom, dit = o['vedette']
+    return f'<p class="vedette">{DRAPEAU}<span><span class="role">Guest star</span> <b>{E(nom)}</b> <span>{E(dit)}</span></span></p>'
+
+
 def etat(o):
     """Où en est l'outil, et ce qui reste à savoir : les mêmes mots que dans son dépôt et sur le profil GitHub."""
     n, titre, reste = o['etat']
@@ -72,7 +81,7 @@ def assistant():
         vue = f'<img src="images/assistant-exemple-{d["image"]}.webp" alt="" loading="lazy">' if d.get('image') else ''
         nom, u = d.get('document') or d['texte']
         reps += f'<div class="rep r{i}{"" if vue else " seule"}">{vue}<div><p class="dit">{E(d["reponse"])}</p><p><b>Le piège évité</b> {E(d["piege"])}</p><a href="{u}">{E(nom)}</a></div></div>'
-    return (f'<section class="assistant" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div><p class="quand"><b>Toute la journée</b> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>'
+    return (f'<section class="assistant" id="{o["id"]}" aria-labelledby="t-{o["id"]}"><div class="dedans"><div><p class="quand"><b>Toute la journée</b> <span>{E(o["moment"])}</span></p><h2 id="t-{o["id"]}">{E(o["ressenti"])}</h2>{vedette(o)}'
             f'<div class="outil"><b>{E(o["nom"])}</b>{avec(o)}<p>{E(o["sert"])}</p>{etat(o)}</div><div class="gestes"><a class="bouton plein" href="{o["ouvrir"]}">Trouver sa commune</a><a class="bouton" href="{o["film"]}">Voir le film<span class="cache"> {E(o["nom"])}</span> <small>({E(o["duree"])})</small></a></div>{reprendre(o)}</div>'
             f'<fieldset class="demo"><legend>Une question, pour voir ?</legend>{choix}{reps}<p class="mention">De vrais exemples, dans une commune inventée. Tout se relit avant d’envoyer.</p></fieldset></div></section>')
 
@@ -82,7 +91,7 @@ def reprendre(o):
 
 
 def direct():
-    return f'<li class="tous"><a href="#{ASSISTANT["id"]}">{E(ASSISTANT["court"])}</a></li>' + ''.join(f'<li><a href="{o.get("ouvrir") or o["liens"][0][1]}">{E(o["court"])}</a></li>' for o in O)
+    return f'<li class="tous"><a href="#{ASSISTANT["id"]}">{E(ASSISTANT["court"])}, avec {E(ASSISTANT["vedette"][0])} {DRAPEAU}</a></li>' + ''.join(f'<li><a href="{o.get("ouvrir") or o["liens"][0][1]}">{E(o["court"])}</a></li>' for o in O)
 
 
 def jour():
