@@ -24,6 +24,8 @@ h1, h2, h3 { font-family:"Young Serif", Georgia, serif; font-weight:400; margin:
 
 /* La carte */
 .scene { perspective:2200px } .carte { display:grid; transform-style:preserve-3d; transition:transform .75s cubic-bezier(.5, .1, .25, 1) } .carte.tournee { transform:rotateY(180deg) }
+/* Safari montre parfois le dos à l'envers : la face cachée disparaît à mi-course. Et la carte, plus haute que la photo sur téléphone, ne doit jamais couvrir les boutons. */
+.carte { pointer-events:none } .face { pointer-events:auto; transition:visibility 0s linear .3s } .carte:not(.tournee) .recto, .carte.tournee .verso { visibility:hidden }
 .face { grid-area:1 / 1; backface-visibility:hidden; -webkit-backface-visibility:hidden; background:var(--papier); border-radius:7px; box-shadow:0 26px 44px -26px rgb(16 20 70 / .75), 0 2px 5px rgb(16 20 70 / .16); min-height:480px; min-width:0 }
 .recto { transform:rotateY(180deg); padding:16px; display:flex; flex-direction:column; justify-content:center; gap:12px }
 .verso { padding:13px; background:repeating-linear-gradient(115deg, #d8523f 0 20px, var(--papier) 20px 36px, var(--casier) 36px 56px, var(--papier) 56px 72px) } .fond { background:var(--papier); height:100%; border-radius:3px; display:grid; grid-template-columns:minmax(0, 1.36fr) minmax(0, 1fr) }
