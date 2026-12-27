@@ -77,7 +77,7 @@ def assistant():
 
 
 def reprendre(o):
-    return f'<p class="reprendre"><a href="/reprendre/#{o["id"]}">L’installer ou le reproduire<span class="cache"> : {E(o["nom"])}</span></a></p>'
+    return f'<p class="reprendre"><a href="/reprendre/#{o["id"]}">L’installer ou le reproduire<span class="cache"> : {E(o["nom"])}</span></a><a href="#t-direct">Revenir à la liste</a></p>'
 
 
 def direct():

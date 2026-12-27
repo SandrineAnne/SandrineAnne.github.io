@@ -1,9 +1,13 @@
 """Fabrique reprendre/index.html : utiliser, installer ou reproduire chaque outil. Les fiches viennent de reprendre.json. Appelé par construire.py."""
-import html, json, pathlib, re
+import base64, hashlib, html, json, pathlib, re
 ICI = pathlib.Path(__file__).resolve().parent; RACINE = ICI.parent; DEPOT = 'https://github.com/SandrineAnne/'
 E = lambda t: html.escape(t, quote=True).replace(' :', '\u00a0:').replace(' ;', '\u00a0;').replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' %', '\u00a0%')
 E = (lambda f: lambda t: re.sub(r'(?<=\d) (?=\d{3})', '\u202f', f(t)))(E)
 F = json.loads((ICI / 'reprendre.json').read_text('utf-8'))
+# Un lien vers une fiche (depuis un dépôt, par exemple) l'ouvre. Un bouton « Copier » sur chaque commande. Sans programme, ou si le navigateur le refuse, la page reste entière.
+SCRIPT = '''const ouvrir=()=>{const f=location.hash&&document.getElementById(location.hash.slice(1));if(f&&f.matches('details')){f.open=true;f.scrollIntoView()}};addEventListener('hashchange',ouvrir);ouvrir();
+if(navigator.clipboard)for(const p of document.querySelectorAll('pre')){const d=document.createElement('div'),b=document.createElement('button');d.className='commande';p.before(d);b.type='button';b.textContent='Copier';b.setAttribute('aria-live','polite');d.append(p,b);
+b.onclick=async()=>{try{await navigator.clipboard.writeText(p.innerText);b.textContent='Copié'}catch(e){b.textContent='Copie refusée'}setTimeout(()=>b.textContent='Copier',2200)}}'''
 
 
 def fiche(f):
@@ -16,12 +20,12 @@ def fiche(f):
 
 
 def page():
-    css = (ICI / 'reprendre.css').read_text('utf-8')
+    css = (ICI / 'reprendre.css').read_text('utf-8'); empreinte = base64.b64encode(hashlib.sha256(SCRIPT.encode()).digest()).decode()
     return f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-{empreinte}'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Utiliser, installer, reproduire les outils</title>
 <meta name="description" content="Pour une DSI, une OPSN, une intercommunalité ou un département : prendre les outils, les installer chez soi avec une commande, les refaire à son nom.">
@@ -50,12 +54,12 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <section id="reproduire"><div class="dedans"><h2>Reproduire : à son nom, pour ses communes</h2>
 <div class="chemins"><div><h3>Une OPSN, un centre de gestion</h3><p>Commencer par <a href="#assistant-mairie">l’assistant de mairie</a> : <a href="{DEPOT}Assistant-des-secretaires-de-mairies/blob/main/ESSAYER.md">trois communes, deux semaines, dix questions</a>. Puis une page à son nom, avec ses services et ses contacts. Pour les questions de personnel, <a href="#rh-en-commune">RH en commune</a> a une page faite pour le centre.</p></div>
 <div><h3>Une intercommunalité, un département</h3><p>Les <a href="#besoins-sociaux">besoins sociaux</a> et <a href="#boussole">la Boussole</a> sont prêts à se refaire pour un territoire. <a href="#vivre">Le site d’accueil</a> aussi, en quelques jours.</p></div>
-<div><h3>Une DSI</h3><p>Copier le dépôt (« Fork », ou un miroir sur sa propre forge), changer ce qui doit l’être, relancer les essais. Les robots de mise à jour se rallument dans la copie, onglet « Actions ».</p></div>
+<div><h3>Une DSI</h3><p>Copier le dépôt (« Fork », ou un miroir sur sa propre forge), changer ce qui doit l’être, relancer les essais. Les robots de mise à jour se rallument dans la copie, onglet « Actions ».</p></div>
 <div><h3>Il manque un outil ?</h3><p>Le coudre soi-même : <a href="#fabriquer">la méthode</a> va du besoin au paquet pour la DSI, entretien compris.</p></div></div></div></section>
 <section id="fiches" class="clair"><div class="dedans"><h2>La fiche de chaque outil</h2>{"".join(fiche(f) for f in F)}</div></section>
 <section id="avant"><div class="dedans"><h2>Avant d’ouvrir à tout le monde</h2><ul class="liste">
 <li><b>Des noms dedans ?</b> Prévenir le délégué à la protection des données.</li>
-<li><b>Accessibilité.</b> Aucun outil n’a eu d’audit complet : les déclarer « non conformes » et dire à qui signaler un blocage.</li>
+<li><b>Accessibilité.</b> Aucun outil n’a eu d’audit complet : les déclarer « non conformes » et dire à qui signaler un blocage.</li>
 <li><b>Droit et chiffres.</b> Une personne du métier relit avant le premier vrai usage.</li>
 <li><b>Le nom, le logo.</b> La licence couvre le code, pas les logos ni les marques. Ne pas laisser croire à un site officiel.</li>
 <li><b>Qui répond ?</b> Nommer une personne. Ici, les réponses viennent vite, sans délai garanti ni contrat.</li>
@@ -63,6 +67,7 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <p class="fin"><a class="bouton" href="{DEPOT}SandrineAnne.github.io/issues">Poser une question, raconter sa reprise</a></p></div></section>
 </main>
 <footer><div class="dedans"><p><a href="../">Tous les outils</a>, <a href="{DEPOT[:-1]}">leur code</a>, <a href="/fraicheur-des-outils/">leur fraîcheur</a>. Cette page ne dépose aucun cookie.</p></div></footer>
+<script>{SCRIPT}</script>
 </body>
 </html>
 '''
