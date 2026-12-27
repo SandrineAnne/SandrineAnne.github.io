@@ -16,4 +16,4 @@ Elles ont été redessinées en couleurs simples, d'après des photos de Wikimed
 
 **Les dessins** (`outils/mairies.py`, la rue dans `index.html`, `images/partage.png`) : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Pour les réutiliser : citer les auteurs ci-dessus et garder la même licence. Les couleurs et les détails sont simplifiés.
 
-Vous êtes maire ou photographe et un dessin vous gêne ? [Dites-le-nous](https://github.com/SandrineAnne/SandrineAnne.github.io/issues) : il sera retiré.
+Vous êtes maire ou photographe et un dessin vous gêne ? [Dites-le-nous](https://github.com/SandrineAnne/SandrineAnne.github.io/issues) (compte GitHub gratuit nécessaire) : il sera retiré.

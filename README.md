@@ -54,7 +54,7 @@ Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de
 
 « Utilisable dès maintenant » veut dire que l'outil fonctionne et que ses limites sont écrites, **pas qu'un juriste, un comptable public ou l'État l'a validé**. Ces outils sont construits avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste.
 
-**Un retour, et l'outil s'ajuste.** Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre : [signaler quelque chose](https://github.com/SandrineAnne/sandrineanne.github.io/issues).
+**Un retour, et l'outil s'ajuste.** Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre : [signaler quelque chose](https://github.com/SandrineAnne/sandrineanne.github.io/issues) (compte GitHub gratuit nécessaire).
 
 ## Ajouter un outil à la page
 

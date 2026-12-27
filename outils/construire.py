@@ -143,7 +143,7 @@ page = f'''<!DOCTYPE html>
 {assistant()}
 {chr(10).join(moment(i, o) for i, o in enumerate(O))}
 <section class="fin-journee" aria-labelledby="t-vrai"><div class="dedans vrai"><div><h2 id="t-vrai">Un retour du terrain, et l’outil s’ajuste.</h2>
-<p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a>. Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
+<p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a> (compte GitHub gratuit nécessaire). Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
 <p id="ou-en-sont-les-outils">Chaque outil dit où il en est. « Utilisable dès maintenant » veut dire qu’il fonctionne et que ses limites sont écrites, pas qu’un juriste, un comptable public ou l’État l’a validé.</p>
 <p>Ces outils sont construits avec l’IA et l’expérience de Sandrine, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>

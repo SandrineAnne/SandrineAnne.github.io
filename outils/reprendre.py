@@ -67,7 +67,7 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <li><b>Le nom, le logo.</b> La licence couvre le code, pas les logos ni les marques. Ne pas laisser croire à un site officiel.</li>
 <li><b>Qui répond ?</b> Nommer une personne. Ici, les réponses viennent vite, sans délai garanti ni contrat.</li>
 <li><b>Une amélioration ?</b> La licence EUPL demande de la partager quand on redistribue l’outil ou qu’on le met en ligne. Tout le monde en profite.</li></ul>
-<p class="fin"><a class="bouton" href="{DEPOT}SandrineAnne.github.io/issues">Poser une question, raconter sa reprise</a></p></div></section>
+<p class="fin"><a class="bouton" href="{DEPOT}SandrineAnne.github.io/issues">Poser une question, raconter sa reprise</a><br><small>Compte GitHub gratuit nécessaire.</small></p></div></section>
 </main>
 <footer><div class="dedans"><p><a href="../">Tous les outils</a>, <a href="{DEPOT[:-1]}">leur code</a>, <a href="/fraicheur-des-outils/">leur fraîcheur</a>. Cette page ne dépose aucun cookie.</p></div></footer>
 <script>{SCRIPT}</script>
