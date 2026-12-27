@@ -3,6 +3,7 @@
 import base64, hashlib, html, json, pathlib, re, sys
 ICI = pathlib.Path(__file__).resolve().parent; RACINE = ICI.parent; sys.path.insert(0, str(ICI))
 from dessins import objet, village
+from triporteur import dans_la_rue
 E = lambda t: html.escape(t, quote=True).replace(' :', '\u00a0:').replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' €', '\u00a0€')
 CIEL = {'matin': '#ffd95a', 'clair': '#d3ecdf', 'midi': '#c3e1fa', 'bassin': '#7dd6d0', 'plein': '#2d3aa6', 'orage': '#4b5478', 'doree': '#ffe3b3', 'soir': '#f8b69f', 'crepuscule': '#4d377f', 'nuit': '#12143c'}
 CLASSE = {'plein': 'plein-jour'}
@@ -103,6 +104,7 @@ page = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-{empreinte}'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Sandrine">
 <title>Des outils gratuits pour les communes</title>
 <meta name="description" content="Une journée à la mairie, en plus tranquille. Des outils gratuits pour les communes et les intercommunalités : un clic les ouvre.">
 <meta property="og:title" content="Une journée à la mairie, en plus tranquille"><meta property="og:description" content="Des outils gratuits pour les communes et les intercommunalités. Un clic les ouvre."><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
@@ -119,11 +121,11 @@ page = f'''<!DOCTYPE html>
 <div class="soleil" aria-hidden="true"><i class="crateres"></i></div>
 <svg class="nuages" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMin slice" aria-hidden="true">{NUAGES}</svg>
 <svg class="gros-nuage" viewBox="-20 -60 240 130" aria-hidden="true"><path d="M30 60a28 28 0 0 1 4-55 40 40 0 0 1 74-14 32 32 0 0 1 52 18 26 26 0 0 1 4 51z"/></svg>
-<div class="rue">{village('jour')}{village('nuitee')}</div>
+<div class="rue">{village('jour')}{village('nuitee')}{dans_la_rue()}</div>
 <canvas class="ciel-vivant" aria-hidden="true"></canvas><div class="teinte"></div>
 <input class="cache heure-jour" type="range" min="0" max="{len(O) - 1}" step="1" value="0" aria-label="L’heure de la journée" hidden>
 <div class="heure" aria-hidden="true"><b>{O[0]["heure"].replace(" ", NBSP)}</b><span class="astuce" hidden>Faites glisser le soleil</span></div>
-<div class="titre-jour dedans"><h1>Une journée à la mairie, en plus tranquille.</h1><p class="chapo">Des outils gratuits pour les communes et les intercommunalités.</p><p class="vitrine"><a href="{DEPOT[:-1]}">Tous les outils en images</a></p></div>
+<div class="titre-jour dedans"><h1>Une journée à la mairie, en plus tranquille.</h1><p class="chapo">Des outils gratuits pour les communes et les intercommunalités.<span class="signe">Par <a href="{DEPOT[:-1]}">Sandrine</a>, fonctionnaire depuis 30 ans.</span></p><p class="vitrine"><a href="{DEPOT[:-1]}">Tous les outils en images</a></p></div>
 <div class="recit"><div class="dedans"><p class="phrase">{E(O[0]["moment"])}</p><p class="gestes-jour"><a class="suivre" href="#{O[0]["id"]}">Suivre la journée{BAS}</a> <a class="ouvrir" href="{O[0]["ouvrir"]}">Ouvrir {E("« " + O[0]["court"] + " »")}</a></p></div></div>
 <button class="lecture" type="button" hidden>Pause</button>
 </header>
@@ -134,7 +136,7 @@ page = f'''<!DOCTYPE html>
 <section class="fin-journee" aria-labelledby="t-vrai"><div class="dedans vrai"><div><h2 id="t-vrai">Un retour du terrain, et l’outil s’ajuste.</h2>
 <p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a href="{DEPOT}sandrineanne.github.io/issues">Le signaler ici</a>. Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
 <p id="ou-en-sont-les-outils">Chaque outil dit où il en est. « Utilisable dès maintenant » veut dire qu’il fonctionne et que ses limites sont écrites, pas qu’un juriste, un comptable public ou l’État l’a validé.</p>
-<p>Ces outils sont construits avec l’IA et l’expérience d’une fonctionnaire, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
+<p>Ces outils sont construits avec l’IA et l’expérience de Sandrine, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
 <li><a href="/reprendre/">Installer ou reproduire les outils</a><span>Pour une DSI, une OPSN, une intercommunalité : tout sur son propre serveur, avec une commande.</span></li>
 <li><a href="{DEPOT}fabriquer-et-maintenir-ses-outils">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>

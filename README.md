@@ -66,7 +66,7 @@ Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de
 
 L'assistant de mairie a sa place à part (`toutLeJour`) : il est généraliste. Ses exemples sont dans [`outils/assistant.json`](outils/assistant.json).
 
-L'ouverture se joue toute seule : la journée passe au-dessus des mairies. On peut aussi **faire glisser le soleil**, au doigt, à la souris ou avec les flèches du clavier. Le ciel, la pluie, les fenêtres et l'horloge de l'hôtel de ville suivent l'heure ([`outils/journee.js`](outils/journee.js)). Les heures et les phrases viennent de `outils.json` : rien à changer ailleurs. Si les animations sont réduites sur l'ordinateur, rien ne bouge seul.
+L'ouverture se joue toute seule : la journée passe au-dessus des mairies. On peut aussi **faire glisser le soleil**, au doigt, à la souris ou avec les flèches du clavier. Le triporteur avance avec lui, ouvre son parapluie sous l'orage et allume sa lampe la nuit. Le ciel, la pluie, les fenêtres et l'horloge de l'hôtel de ville suivent l'heure ([`outils/journee.js`](outils/journee.js)). Les heures et les phrases viennent de `outils.json` : rien à changer ailleurs. Si les animations sont réduites sur l'ordinateur, rien ne bouge seul.
 
 La page ne contient ni cookie, ni mesure d'audience, ni appel vers un autre site.
 
