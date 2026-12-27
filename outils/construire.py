@@ -4,9 +4,9 @@ import base64, hashlib, html, json, pathlib, re, sys
 ICI = pathlib.Path(__file__).resolve().parent; RACINE = ICI.parent; sys.path.insert(0, str(ICI))
 from dessins import objet, village
 E = lambda t: html.escape(t, quote=True).replace(' :', '\u00a0:').replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' €', '\u00a0€')
-CIEL = {'matin': '#ffd95a', 'clair': '#d3ecdf', 'midi': '#c3e1fa', 'bassin': '#7dd6d0', 'plein': '#2d3aa6', 'orage': '#4b5478', 'soir': '#f8b69f', 'crepuscule': '#4d377f', 'nuit': '#12143c'}
+CIEL = {'matin': '#ffd95a', 'clair': '#d3ecdf', 'midi': '#c3e1fa', 'bassin': '#7dd6d0', 'plein': '#2d3aa6', 'orage': '#4b5478', 'doree': '#ffe3b3', 'soir': '#f8b69f', 'crepuscule': '#4d377f', 'nuit': '#12143c'}
 CLASSE = {'plein': 'plein-jour'}
-PLACE = {'matin': 0, 'clair': 1, 'midi': 2, 'bassin': 2.5, 'plein': 3, 'orage': 4, 'soir': 5, 'crepuscule': 5.5, 'nuit': 6}  # où chaque ciel tombe dans la journée dessinée par journee.js
+PLACE = {'matin': 0, 'clair': 1, 'midi': 2, 'bassin': 2.5, 'plein': 3, 'orage': 4, 'doree': 4.6, 'soir': 5, 'crepuscule': 5.5, 'nuit': 6}  # où chaque ciel tombe dans la journée dessinée par journee.js
 VAGUES = ['M0 60C220 10 420 74 700 44S1180 6 1440 48V90H0z', 'M0 40c260 44 480-30 760 4s420 40 680-8V90H0z', 'M0 56C300 84 520 6 820 26s420 56 620 14V90H0z']
 DEPOT = 'https://github.com/SandrineAnne/'
 O = json.loads((ICI / 'outils.json').read_text('utf-8'))
@@ -17,9 +17,9 @@ DEPS = json.loads((ICI / 'departements.json').read_text('utf-8'))
 
 def gestes(o):
     s = ''
-    for nom, u in o.get('liens') or [('Ouvrir l’outil', o['ouvrir'])]:
+    for i, (nom, u) in enumerate(o.get('liens') or [('Ouvrir l’outil', o['ouvrir'])]):
         cache = '' if o.get('liens') else f'<span class="cache"> {E(o["nom"])}</span>'
-        s += f'<a class="bouton plein" href="{u}">{E(nom)}{cache}</a>'
+        s += f'<a class="bouton{"" if i else " plein"}" href="{u}">{E(nom)}{cache}</a>'
     if o.get('fichier'):
         d = f' download="{o["enregistrer"]}"' if o.get('enregistrer') else ''
         s += f'<a class="bouton" id="telecharger-{o["id"]}" href="{o["fichier"]}"{d}>{E(o.get("libelleFichier", "Télécharger"))}<span class="cache"> {E(o["nom"])}</span> <small>({E(o["poids"])})</small></a>'

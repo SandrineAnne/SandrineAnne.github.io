@@ -66,6 +66,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 .bassin { --fond:#7dd6d0; --texte:#0d3440; --marque:#b8371f; --plein:#0d3440; --surplein:#fff }
 .plein-jour { --fond:#2d3aa6; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#1b1e55 }
 .orage { --fond:#4b5478; --texte:#fff; --marque:#a9d3f7; --plein:#fff; --surplein:#2c3350 }
+.doree { --fond:#ffe3b3; --texte:#4a0f24; --marque:#9c1f3f; --plein:#7a1233; --surplein:#fff }
 .soir { --fond:#f8b69f; --texte:#4a1230; --marque:#c4412f; --plein:#4a1230; --surplein:#fff }
 .crepuscule { --fond:#4d377f; --texte:#fff; --marque:#ffb98a; --plein:#ffb98a; --surplein:#2b1a50 }
 .nuit { --fond:#12143c; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#12143c }
@@ -95,6 +96,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 .nuage { fill:#2c3350 } .goutte { stroke:#a9d3f7; stroke-width:6; stroke-linecap:round } .hampe2 { fill:none; stroke:#f3e3c7; stroke-width:9; stroke-linecap:round } .a { fill:#ffd95a } .b { fill:#ff9d3c } .pointe { stroke:#f3e3c7; stroke-width:8; stroke-linecap:round }
 .peau { fill:#f0c39c } .peau2 { fill:#a9693f } .gris { fill:#dfe2f5 } .brun { fill:#3a2320 } .roux { fill:#8a3b1e } .h1 { fill:#6c4a9c } .h2 { fill:#1d7a63 } .h3 { fill:#ffd95a } .h4 { fill:#2d3aa6 } .canne { fill:none; stroke:#5a3524; stroke-width:6; stroke-linecap:round } .bras1 { stroke:#5b3d87; stroke-width:12; stroke-linecap:round } .bras2 { stroke:#17654f; stroke-width:12; stroke-linecap:round } .roue { fill:none; stroke:#1b1e55; stroke-width:6 } .r2 { stroke-width:5 } .moyeu { fill:#1b1e55 } .dossier-f { fill:none; stroke:#1b1e55; stroke-width:6; stroke-linecap:round; stroke-linejoin:round }
 .bou-eau { fill:#1d7f95 } .bou-vague { fill:#e6fbf8; opacity:.92 } .bou-anneau { fill:none; stroke:#fffaf0; stroke-width:46 } .bou-rouge { fill:none; stroke:#e8604c; stroke-width:46 } .bou-corde { fill:none; stroke:#8a4a34; stroke-width:5; stroke-linecap:round } .bou-sifflet { fill:#ffd95a } .bou-trou { fill:#1b1e55 }
+.rid-fond { fill:#4a0f24 } .rid { fill:#8f1d3c } .rid-pli { fill:none; stroke:#6d1230; stroke-width:7; stroke-linecap:round } .rid-haut { fill:#a8284b } .rid-fil { fill:none; stroke:#4a0f24; stroke-width:3 } .rid-lampe { fill:#ffd95a } .rid-or { fill:none; stroke:#ffd95a; stroke-width:6; stroke-linecap:round } .cle-corps { fill:none; stroke:#ffc93c; stroke-width:15; stroke-linecap:round; stroke-linejoin:round } .cle-lueur { fill:none; stroke:#fff1bf; stroke-width:4; stroke-linecap:round } .cle-fil { fill:none; stroke:#fff; stroke-width:4 } .cle-mot { font:800 17px Figtree, sans-serif; fill:#4a0f24 }
 .etoiles { fill:#ffd95a } .poignee { fill:none; stroke:#7a3b22; stroke-width:12 } .valise { fill:#d9793f } .sangle { fill:#a34f24 } .boucle { fill:#ffd95a } .etiquette { fill:#fff } .coeur { fill:#c4412f }
 
 @media (max-width:900px) { .moment .dedans, .vrai { grid-template-columns:minmax(0, 1fr) } .scene { order:-1; margin-left:5% } .moment { padding-top:34px } .scene { margin-bottom:30px } .objet { width:min(36%, 190px); left:-7%; bottom:-26px } }

@@ -16,6 +16,7 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 | **13 h.** Un maître-nageur est absent | Planning 1607, pour le temps annualisé | [Ouvrir](https://sandrineanne.github.io/gerer-des-plannings-annualises/) |
 | **14 h.** On en est où du budget ? | Cycle budgétaire | [Ouvrir](https://sandrineanne.github.io/cycle-budgetaire/) · [Voir le film](https://sandrineanne.github.io/films/budget.html) |
 | **16 h.** Le budget de l'État arrive | Du PLF 2027 au BP 2027 | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/) |
+| **17 h.** La salle est-elle libre le 12 juin ? | Les clés de la salle | [Ouvrir](https://sandrineanne.github.io/les-cles-de-la-salle/) · [L'installer dans Grist](https://github.com/SandrineAnne/les-cles-de-la-salle#installer-la-version-grist) |
 | **18 h.** Réunion du centre d'action sociale | L'analyse des besoins sociaux | [Ouvrir](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/) · [Voir le film](https://sandrineanne.github.io/films/besoins.html) |
 | **20 h.** Réunion des maires | La Boussole de territoire | [Ouvrir](https://sandrineanne.github.io/boussole-de-territoire/) (deux territoires inventés à parcourir) |
 | **22 h.** Une famille hésite à venir | Vivre dans un territoire | [Ouvrir](https://sandrineanne.github.io/vivre-dans-les-loges/) (la communauté de communes des Loges, démonstration non officielle) |
@@ -30,6 +31,7 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 | Planning 1607, pour le temps annualisé | 💻 100 % local, sans IA | 🔵 Prototype à essayer | Il connaît les repos obligatoires, mais il n’a encore jamais vu une vraie piscine : comparer d’abord un mois passé avec le tableur actuel. Aucun juriste n’a relu ses règles. |
 | Cycle budgétaire | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble. |
 | Du PLF 2027 au BP 2027 | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant, en estimation | Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
+| Les clés de la salle | 💻 100 % local, sans IA<br>👥 Ou à plusieurs, dans Grist | 🔵 Prototype à essayer | Il n’a encore jamais rendu une vraie caution : commencer par la commune inventée. Aucun juriste n’a relu ses conventions. |
 | L’analyse des besoins sociaux | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : on cherche le premier volontaire, café non fourni. |
 | La Boussole de territoire | 👥 En ligne ou dans Grist, sans IA | 🔵 Démonstration | Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l’a éprouvée sur un vrai projet. |
 | Vivre dans un territoire | 🌐 Un site public, sans IA pour le visiteur | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Raconter le pays, le robot ne sait pas faire : les textes et l’identité reviennent au territoire. |
