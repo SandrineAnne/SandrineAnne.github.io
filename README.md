@@ -21,25 +21,25 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 
 ## Où en sont les outils ?
 
-| Outil | État | À savoir |
-|---|---|---|
-| Achat juste | 🟢 Utilisable dès maintenant | Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». Aucun juriste n’a encore relu l’outil : faire relire les documents avant une vraie consultation. |
-| L’assistant des secrétaires de mairie | 🟢 Utilisable dès maintenant | Il fait un premier jet et se trompe parfois, mais moins que nous… enfin, personne n’a compté : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent. |
-| Une base Grist, avec l’IA | 🟢 Utilisable dès maintenant | Les dix bases ont été essayées sur un vrai Grist. Les serrures d’abord, les invités ensuite : poser les droits d’accès avant d’ouvrir à une équipe. |
-| Cycle budgétaire | 🟢 Utilisable dès maintenant | Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble. |
-| Du PLF 2027 au BP 2027 | 🟢 Utilisable dès maintenant, en estimation | Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
-| L’analyse des besoins sociaux | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : on cherche le premier volontaire, café non fourni. |
-| La Boussole de territoire | 🔵 Démonstration | Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l’a éprouvée sur un vrai projet. |
-| Vivre dans un territoire | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Raconter le pays, le robot ne sait pas faire : les textes et l’identité reviennent au territoire. |
-| Fabriquer et maintenir ses outils | 🟢 Utilisable dès maintenant | La méthode sert chaque jour dans un département, qui va bien, merci. La version publique y ajoute les repères de l’ANSSI, sans label ni certification. Ce qui n’a pas encore été essayé est écrit. |
+| Outil | Avec ou sans IA | État | À savoir |
+|---|---|---|---|
+| Achat juste | 💻 100 % local, sans IA<br>💬 IA en renfort | 🟢 Utilisable dès maintenant | Chaque règle montre le texte officiel qui la fonde : ici, pas de « on a toujours fait comme ça ». Aucun juriste n’a encore relu l’outil : faire relire les documents avant une vraie consultation. |
+| L’assistant des secrétaires de mairie | 💬 Avec une IA, Mistral Vibe | 🟢 Utilisable dès maintenant | Il fait un premier jet et se trompe parfois, mais moins que nous… enfin, personne n’a compté : tout se relit avant d’envoyer. La version 3 est récente, les retours de terrain comptent. |
+| Une base Grist, avec l’IA | 👥 IA pour construire, sans IA ensuite | 🟢 Utilisable dès maintenant | Les dix bases ont été essayées sur un vrai Grist. Les serrures d’abord, les invités ensuite : poser les droits d’accès avant d’ouvrir à une équipe. |
+| Cycle budgétaire | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble. |
+| Du PLF 2027 au BP 2027 | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant, en estimation | Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
+| L’analyse des besoins sociaux | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : on cherche le premier volontaire, café non fourni. |
+| La Boussole de territoire | 👥 En ligne ou dans Grist, sans IA | 🔵 Démonstration | Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l’a éprouvée sur un vrai projet. |
+| Vivre dans un territoire | 🌐 Un site public, sans IA pour le visiteur | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Raconter le pays, le robot ne sait pas faire : les textes et l’identité reviennent au territoire. |
+| Fabriquer et maintenir ses outils | 🛠️ Avec une IA, pour construire et entretenir | 🟢 Utilisable dès maintenant | La méthode sert chaque jour dans un département, qui va bien, merci. La version publique y ajoute les repères de l’ANSSI, sans label ni certification. Ce qui n’a pas encore été essayé est écrit. |
 
-« Utilisable dès maintenant » veut dire que l'outil fonctionne et que ses limites sont écrites, **pas qu'un juriste, un comptable public ou l'État l'a validé**. Ces outils sont construits avec l'IA et l'expérience d'une fonctionnaire, plus de 24 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste.
+« Utilisable dès maintenant » veut dire que l'outil fonctionne et que ses limites sont écrites, **pas qu'un juriste, un comptable public ou l'État l'a validé**. Ces outils sont construits avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste.
 
 **Un retour, et l'outil s'ajuste.** Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre : [signaler quelque chose](https://github.com/SandrineAnne/sandrineanne.github.io/issues).
 
 ## Ajouter un outil à la page
 
-1. Ajouter ses quelques lignes dans [`outils/outils.json`](outils/outils.json) : l'heure, le moment vécu, ce que l'on ressent, l'adresse, et son état (`etat`), avec ce qui reste à savoir.
+1. Ajouter ses quelques lignes dans [`outils/outils.json`](outils/outils.json) : l'heure, le moment vécu, ce que l'on ressent, l'adresse, avec ou sans IA (`ia`), et son état (`etat`), avec ce qui reste à savoir.
 2. Déposer une image de son écran, 1200 × 750, dans [`images/`](images).
 3. S'il y a un film : le déposer dans [`films/`](films) avec une image d'affiche, et écrire son texte dans [`outils/films.json`](outils/films.json).
 4. Lancer `python3 outils/construire.py` : la page `index.html` est refaite.
