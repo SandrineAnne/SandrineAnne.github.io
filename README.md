@@ -54,7 +54,11 @@ Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de
 
 « Utilisable dès maintenant » veut dire que l'outil fonctionne et que ses limites sont écrites, **pas qu'un juriste, un comptable public ou l'État l'a validé**. Ces outils sont construits avec l'IA et l'expérience d'une fonctionnaire, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste.
 
-**Un retour, et l'outil s'ajuste.** Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre : [signaler quelque chose](https://github.com/SandrineAnne/sandrineanne.github.io/issues) (compte GitHub gratuit nécessaire).
+**Un retour, et l'outil s'ajuste.** Le 17 novembre 2026, des défauts signalés le matin [étaient corrigés avant midi](https://github.com/SandrineAnne/fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1). Sans délai garanti, mais sans devis ni contrat à attendre.
+
+[![Une carte postale à remplir : un carnet de timbres à gauche, la carte et son message à droite.](images/carte-postale.png)](https://sandrineanne.github.io/ecrire/)
+
+**[Écrire une carte postale](https://sandrineanne.github.io/ecrire/)** : un timbre pour choisir l'outil, une encre, une punaise sur la photo, et le triporteur l'emporte. Sans compte. Avec un compte GitHub gratuit, [un ticket](https://github.com/SandrineAnne/sandrineanne.github.io/issues) marche aussi.
 
 ## Ajouter un outil à la page
 
@@ -62,13 +66,20 @@ Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de
 2. Déposer une image de son écran, 1200 × 750, dans [`images/`](images).
 3. S'il y a un film : le déposer dans [`films/`](films) avec une image d'affiche, et écrire son texte dans [`outils/films.json`](outils/films.json).
 4. Écrire sa fiche pour les DSI et les OPSN dans [`outils/reprendre.json`](outils/reprendre.json), et l'ajouter à [`reprendre/installer.sh`](reprendre/installer.sh).
-5. Lancer `python3 outils/construire.py` : les pages sont refaites.
+5. Lui donner un timbre dans [`outils/ecrire.json`](outils/ecrire.json) : `ref` est le numéro de sa ligne dans la table « Outils » de la base Grist.
+6. Lancer `python3 outils/construire.py` : les pages sont refaites.
 
 L'assistant de mairie a sa place à part (`toutLeJour`) : il est généraliste. Ses exemples sont dans [`outils/assistant.json`](outils/assistant.json).
 
 L'ouverture se joue toute seule : la journée passe au-dessus des mairies. On peut aussi **faire glisser le soleil**, au doigt, à la souris ou avec les flèches du clavier. Le triporteur avance avec lui, ouvre son parapluie sous l'orage et allume sa lampe la nuit. Le ciel, la pluie, les fenêtres et l'horloge de l'hôtel de ville suivent l'heure ([`outils/journee.js`](outils/journee.js)). Les heures et les phrases viennent de `outils.json` : rien à changer ailleurs. Si les animations sont réduites sur l'ordinateur, rien ne bouge seul.
 
-La page ne contient ni cookie, ni mesure d'audience, ni appel vers un autre site.
+### La carte postale
+
+La page [`ecrire`](https://sandrineanne.github.io/ecrire/) envoie la carte dans une base Grist, par le formulaire public de cette base. Ce lien permet d'écrire une réponse, jamais de lire la base. Les noms, courriels et téléphones repérés sont signalés avant l'envoi, dans le navigateur. Une collectivité qui reprend la page met sa propre base : `cle`, `formulaire` et `ref` dans [`outils/ecrire.json`](outils/ecrire.json).
+
+## Ce que fait la page, et ce qu'elle ne fait pas
+
+Aucun cookie, aucune mesure d'audience. Un seul appel vers un autre site : l'envoi d'une carte à Grist (docs.getgrist.com), quand on clique sur « Poster la carte ».
 
 ## Licences
 

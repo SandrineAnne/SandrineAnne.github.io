@@ -94,7 +94,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 
 /* La fin de la journée */
 .fin-journee { background:#12143c; color:#fff; padding-top:20px } .vrai { display:grid; grid-template-columns:minmax(0, 6fr) minmax(0, 5fr); gap:clamp(28px, 5vw, 80px); align-items:start } .vrai h2 { font-size:clamp(1.9rem, 3.2vw, 2.9rem); line-height:1.12 } .vrai p { margin-top:16px; max-width:54ch }
-.vrai a { text-underline-offset:4px } .plus h2 { font-size:1.45rem } .plus ul { margin:14px 0 0; padding:0; list-style:none } .plus li { padding:9px 0 14px; border-top:1px solid rgb(255 255 255 / .28) } .plus li a { font-weight:700; display:inline-block; padding:5px 0 } .plus li span { display:block; font-size:1rem }
+.vrai a { text-underline-offset:4px } .vrai .carte-postale { display:flex; width:max-content; max-width:100%; margin:18px 0 10px; background:#ffd95a; border-color:#ffd95a; color:#1b1e55 } .vrai small { display:block; font-size:1rem } .plus h2 { font-size:1.45rem } .plus ul { margin:14px 0 0; padding:0; list-style:none } .plus li { padding:9px 0 14px; border-top:1px solid rgb(255 255 255 / .28) } .plus li a { font-weight:700; display:inline-block; padding:5px 0 } .plus li span { display:block; font-size:1rem }
 .fin-journee .village { margin-top:60px; height:clamp(210px, 21vw, 480px); margin-bottom:-1px } .bas { background:#0b0c28; color:#dfe2f5; padding:26px 0 34px; font-size:.98rem } .bas p + p { margin-top:8px }
 
 /* Le village */

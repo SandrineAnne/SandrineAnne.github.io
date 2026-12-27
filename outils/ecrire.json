@@ -1,0 +1,19 @@
+{
+ "cle": "epu2ej2vvdsMmcyrLhgToe", "formulaire": 14,
+ "timbres": [
+  {"id": "achat-juste", "ref": 1, "nom": "Achat juste", "court": "Achat juste", "de": "d’", "ciel": "#ffd95a", "objet": "ecole", "image": "achat-juste.webp", "depot": "achat-juste-et-dans-les-regles"},
+  {"id": "assistant-mairie", "ref": 2, "nom": "L’assistant des secrétaires de mairie", "court": "L’assistant de mairie", "carte": "la mairie", "ciel": "#b7dcf8", "objet": "mairie", "image": "assistant-mairie.webp", "depot": "Assistant-des-secretaires-de-mairies"},
+  {"id": "rh-en-commune", "ref": 3, "nom": "RH en commune", "court": "RH en commune", "ciel": "#bfe3d0", "objet": "agenda", "image": "rh-en-commune.webp", "depot": "rh-en-commune"},
+  {"id": "grist-ia", "ref": 4, "nom": "Une base Grist, avec l’IA", "court": "Une base Grist", "carte": "Grist", "ciel": "#c3e1fa", "objet": "fichiers", "image": "grist-ia.webp", "depot": "Construire-base-Grist-avec-un-LLM"},
+  {"id": "planning-1607", "ref": 5, "nom": "Planning 1607", "court": "Planning 1607", "ciel": "#7dd6d0", "objet": "bouee", "image": "planning-1607.webp", "depot": "gerer-des-plannings-annualises"},
+  {"id": "cycle-budgetaire", "ref": 6, "nom": "Cycle budgétaire", "court": "Cycle budgétaire", "ciel": "#8fa0ef", "objet": "cafe", "image": "cycle-budgetaire.webp", "depot": "cycle-budgetaire"},
+  {"id": "plf-2027", "ref": 7, "nom": "Du PLF 2027 au BP 2027", "court": "Du PLF au BP", "ciel": "#6d779b", "objet": "parapluie", "image": "plf-2027.webp", "depot": "Du-PLF-2027-au-BP-2027"},
+  {"id": "cles-de-la-salle", "ref": 8, "nom": "Les clés de la salle", "court": "Les clés de la salle", "carte": "la salle des fêtes", "ciel": "#ffe3b3", "objet": "rideau", "image": "cles-de-la-salle.webp", "depot": "les-cles-de-la-salle"},
+  {"id": "besoins-sociaux", "ref": 9, "nom": "L’analyse des besoins sociaux", "court": "Besoins sociaux", "carte": "toute la commune", "ciel": "#f8b69f", "objet": "gens", "image": "besoins-sociaux.webp", "depot": "Analyse-besoins-sociaux-autonome"},
+  {"id": "boussole", "ref": 10, "nom": "La Boussole de territoire", "court": "La Boussole", "carte": "la Boussole", "ciel": "#8a6fb8", "objet": "boussole", "image": "boussole.webp", "depot": "boussole-de-territoire"},
+  {"id": "vivre", "ref": 11, "nom": "Vivre dans un territoire", "court": "Vivre dans…", "carte": "là où il fait bon vivre", "ciel": "#3a4090", "objet": "valise", "image": "vivre-loges.webp", "depot": "vivre-dans-un-territoire"},
+  {"id": "methode", "ref": 12, "nom": "Fabriquer et maintenir ses outils", "court": "La méthode", "ciel": "#f7c9bd", "objet": "bobine", "vide": "Pas de photo : l’atelier est en plein essayage.", "depot": "fabriquer-et-maintenir-ses-outils"},
+  {"id": "page", "ref": 13, "nom": "La page des outils", "court": "La page des outils", "carte": "la page des outils", "ciel": "#cfe6fa", "objet": "triporteur", "image": "partage.png", "depot": "SandrineAnne.github.io"},
+  {"id": "manque", "ref": 14, "nom": "Un outil qui manque", "court": "Il manque un outil", "ciel": "#e9edf6", "objet": "manque", "vide": "Vue imprenable sur un outil qui n’existe pas encore.", "depot": "SandrineAnne.github.io"}
+ ]
+}
