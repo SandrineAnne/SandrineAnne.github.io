@@ -50,6 +50,7 @@ header {{ padding-bottom:44px }} h1 {{ font-size:clamp(2.3rem, 5vw, 4rem) }} sec
 {ligne("Qui publie", "L’atelier de Sandrine. Un site personnel, non professionnel. Il n’engage aucune collectivité, aucun centre de gestion, aucune administration.")}
 {ligne("Qui héberge les pages et les outils", f"GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href='https://support.github.com/'>support.github.com</a>")}
 {ligne("Qui héberge les cartes postales", f"Grist Labs, Inc., 93 4th Avenue, n° 1127, New York, NY 10003, États-Unis. <a href='https://www.getgrist.com/privacy/'>getgrist.com/privacy</a>")}
+{ligne("Une copie installée ailleurs", "Une collectivité peut installer un outil chez elle. Elle devient alors l’éditrice de sa copie : elle y met ses propres mentions légales, et sa propre notice sur les données.")}
 {ligne("Une erreur, un droit de réponse", f"Une <a href='/ecrire/'>carte postale</a>, ou <a href='{DEPOT}SandrineAnne.github.io/issues'>un ticket public</a>. Un droit de réponse peut aussi passer par l’hébergeur, qui transmet.")}
 {ligne("Droits sur les outils", "Le code est libre : licence EUPL 1.2, sauf mention contraire dans le dépôt. Les logos et les marques ne sont pas couverts.")}
 {ligne("Le texte de loi", f"<a href='{LCEN}'>Loi du 21 juin 2004 pour la confiance dans l’économie numérique, article 1-1</a>. Un site non professionnel peut n’indiquer que son hébergeur.")}</dl></div></section>

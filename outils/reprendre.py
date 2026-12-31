@@ -63,6 +63,7 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <section id="avant"><div class="dedans"><h2>Avant d’ouvrir à tout le monde</h2><ul class="liste">
 <li><b>Aucun nom, rien sur la santé dans une IA.</b> Ni nom, ni adresse, ni situation qui permette de reconnaître quelqu’un.</li>
 <li><b>Le DPO et le RSSI d’abord.</b> Leur avis vient avant l’installation, pas après. <a href="/mentions/#travail">Pourquoi, et les précautions outil par outil</a>.</li>
+<li><b>De nouvelles mentions légales.</b> Une copie installée ailleurs porte celles de la collectivité qui la publie, et sa propre notice sur les données. <a href="/mentions/#mentions">L’exemple du site</a>.</li>
 <li><b>Une personne décide.</b> L’outil prépare et propose. Une personne vérifie, puis signe.</li>
 <li><b>Accessibilité.</b> Aucun outil n’a eu d’audit complet : les déclarer « non conformes » et dire à qui signaler un blocage.</li>
 <li><b>Droit et chiffres.</b> Une personne du métier relit avant le premier vrai usage.</li>
