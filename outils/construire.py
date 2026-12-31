@@ -151,7 +151,8 @@ page = f'''<!DOCTYPE html>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
 <li><a href="/reprendre/">Installer ou reproduire les outils</a><span>Pour une DSI, une OPSN, une intercommunalité : tout sur son propre serveur, avec une commande.</span></li>
 <li><a href="{DEPOT}fabriquer-et-maintenir-ses-outils">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>
-<li><a href="/fraicheur-des-outils/">Vérifier que les outils sont à jour</a><span>Un robot relit les dates chaque jour.</span></li></ul></div></div>{village('nuitee')}</section>
+<li><a href="/mettre-a-jour/">Mettre à jour un outil déjà téléchargé</a><span>Pas à pas, sans rien casser et sans perdre son travail.</span></li>
+<li><a href="/fraicheur-des-outils/">Voir si les données des outils sont fraîches</a><span>Un robot relit les dates chaque jour.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
 <footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}">Les outils en images et leur code</a>. Cette page ne dépose aucun cookie et ne compte pas les visites. <a href="/mentions/">Mentions légales et données personnelles</a>.</p>
 <p>Les mairies dessinées existent vraiment, dans le Loiret : elles sont redessinées d’après des photos (<a href="{DEPOT}SandrineAnne.github.io/blob/main/images/MAIRIES.md">lesquelles, auteurs et licences</a>) et n’ont pas de lien avec les outils.</p>
@@ -209,3 +210,5 @@ ecrire.fabriquer()
 # Qui publie, qui héberge, ce que deviennent les données, et les trois règles avant de s'en servir au travail.
 import mentions
 mentions.fabriquer()
+import mettre_a_jour
+mettre_a_jour.fabriquer()

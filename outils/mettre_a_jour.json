@@ -1,0 +1,221 @@
+[
+ {
+  "id": "cycle-budgetaire",
+  "nom": "Cycle budgétaire",
+  "depot": "cycle-budgetaire",
+  "suivi": "cycle-budgetaire/main/VERSION",
+  "version": "2.2.6",
+  "jour": "31 décembre 2026",
+  "lire": "Tout en bas de l’outil : « Cycle budgétaire v2.2… ».",
+  "avant": "Cliquer sur « Enregistrer ». Le budget part dans un fichier.",
+  "apres": "Cliquer sur « Reprendre un travail », et choisir le fichier enregistré.",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/cycle-budgetaire/index.html",
+    "Cycle-budgetaire.html",
+    "2,8 Mo"
+   ]
+  ],
+  "refaire": "Avant la 2.2.5 : les réserves comptaient comme une recette dans le fleuve du budget. Un dessin déjà imprimé ou présenté est à refaire. L’alerte « dette couverte » se trompait parfois aussi.",
+  "journal": "https://github.com/SandrineAnne/cycle-budgetaire/blob/main/CHANGELOG.md",
+  "seuil": "2.2.5"
+ },
+ {
+  "id": "plf-2027",
+  "nom": "Du PLF 2027 au BP 2027",
+  "depot": "Du-PLF-2027-au-BP-2027",
+  "suivi": "Du-PLF-2027-au-BP-2027/main/VERSION",
+  "version": "2026.12.31",
+  "jour": "31 décembre 2026",
+  "lire": "L’outil porte une date : « chiffres au… ». Avant le 31 décembre 2026, il est à remplacer.",
+  "avant": "Cliquer sur « Enregistrer » dans la perspective BP 2027, si elle est remplie.",
+  "apres": "Cliquer sur « Ouvrir », et choisir le fichier enregistré.",
+  "fichiers": [
+   [
+    "Communes et intercommunalités",
+    "/Du-PLF-2027-au-BP-2027/communes-intercommunalites.html",
+    "PLF-2027-communes-et-intercommunalites.html",
+    "10 Mo"
+   ],
+   [
+    "Départements",
+    "/Du-PLF-2027-au-BP-2027/departements.html",
+    "PLF-2027-departements.html",
+    ""
+   ]
+  ],
+  "refaire": "Chiffres relevés avant le 31 décembre 2026 : à refaire pour les intercommunalités, les budgets annexes, Paris, Lyon et les départements qui contribuent à la CPEB.",
+  "journal": "https://github.com/SandrineAnne/Du-PLF-2027-au-BP-2027#readme",
+  "seuil": "2026.12.31"
+ },
+ {
+  "id": "achat-juste",
+  "nom": "Achat juste",
+  "depot": "achat-juste-et-dans-les-regles",
+  "suivi": "achat-juste-et-dans-les-regles/main/VERSION",
+  "version": "0.8.5",
+  "jour": "31 décembre 2026",
+  "lire": "Tout en bas de l’outil. Avec l’icône installée depuis le site, la mise à jour se fait seule.",
+  "avant": "Cliquer sur « Enregistrer le travail ». Pour les achats de l’année : « Enregistrer ».",
+  "apres": "Cliquer sur « Rouvrir un travail enregistré ».",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/achat-juste-et-dans-les-regles/Achat-juste.html",
+    "Achat-juste.html",
+    "14 Mo"
+   ]
+  ],
+  "refaire": "Avant la 0.8.4 : des travaux étalés sur deux ans n’étaient pas additionnés face au seuil.",
+  "journal": "/achat-juste-et-dans-les-regles/versions.html",
+  "seuil": "0.8.4"
+ },
+ {
+  "id": "rh-en-commune",
+  "nom": "RH en commune",
+  "depot": "rh-en-commune",
+  "suivi": "",
+  "version": "",
+  "jour": "31 décembre 2026",
+  "lire": "En haut de l’outil : « À jour au… ». Tout en bas : la date et un code de quatre signes.",
+  "avant": "Rien à faire : la liste des agents reste dans son propre fichier.",
+  "apres": "Choisir de nouveau sa commune.",
+  "fichiers": [
+   [
+    "Celui du Loiret, refait chaque nuit",
+    "/rh-en-commune/a-jour/index.html",
+    "RH-en-commune.html",
+    ""
+   ]
+  ],
+  "refaire": "Avant le 31 décembre 2026 : huit règles étaient fausses ou incomplètes, dont la rupture conventionnelle et l’embauche.",
+  "journal": "/rh-en-commune/a-jour/journal.html"
+ },
+ {
+  "id": "planning-1607",
+  "nom": "Planning 1607",
+  "depot": "gerer-des-plannings-annualises",
+  "suivi": "gerer-des-plannings-annualises/main/VERSION",
+  "version": "0.3.7",
+  "jour": "31 décembre 2026",
+  "lire": "Tout en bas de l’outil : « version 0.3… ».",
+  "avant": "Cliquer sur « Enregistrer ». Le planning part dans un fichier.",
+  "apres": "Cliquer sur « Ouvrir », et choisir le fichier enregistré.",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/gerer-des-plannings-annualises/Planning-1607.zip",
+    "Planning-1607.zip",
+    "120 Ko"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/gerer-des-plannings-annualises/blob/main/CHANGELOG.md"
+ },
+ {
+  "id": "cles-de-la-salle",
+  "nom": "Les clés de la salle",
+  "depot": "les-cles-de-la-salle",
+  "suivi": "les-cles-de-la-salle/main/VERSION",
+  "version": "0.6.5",
+  "jour": "31 décembre 2026",
+  "lire": "Tout en bas de l’outil, dans « Sources et limites ».",
+  "avant": "Cette étape compte : les réservations sont gardées par le navigateur. Faire une copie, dans « Copie et réglages ».",
+  "apres": "Si les réservations n’y sont pas, rouvrir la copie dans « Copie et réglages ».",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/les-cles-de-la-salle/Les-cles-de-la-salle.zip",
+    "Les-cles-de-la-salle.zip",
+    "7 Mo"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/les-cles-de-la-salle/blob/main/CHANGELOG.md"
+ },
+ {
+  "id": "bazar-compris",
+  "nom": "Bazar compris",
+  "depot": "moins-chercher-mieux-servir",
+  "suivi": "moins-chercher-mieux-servir/main/bazar-compris/VERSION",
+  "version": "0.6.2",
+  "jour": "31 décembre 2026",
+  "lire": "Dans « Aide », tout en bas.",
+  "avant": "Rien à faire : les documents ne bougent pas.",
+  "apres": "La personne qui prépare le fichier de l’équipe relit le dossier, puis remplace le fichier « INTERNE ».",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/moins-chercher-mieux-servir/bazar-compris/Bazar-compris.html",
+    "Bazar-compris.html",
+    "5 Mo"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/moins-chercher-mieux-servir/blob/main/bazar-compris/CHANGELOG.md"
+ },
+ {
+  "id": "dossiers-au-clair",
+  "nom": "Dossiers au clair",
+  "depot": "moins-chercher-mieux-servir",
+  "suivi": "moins-chercher-mieux-servir/main/dossiers-au-clair/VERSION",
+  "version": "0.2.2",
+  "jour": "31 décembre 2026",
+  "lire": "Tout en bas de l’outil.",
+  "avant": "Télécharger le constat, s’il sert encore.",
+  "apres": "Relire le dossier : l’outil refait le constat.",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/moins-chercher-mieux-servir/dossiers-au-clair/Dossiers-au-clair.zip",
+    "Dossiers-au-clair.zip",
+    "0,5 Mo"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/moins-chercher-mieux-servir/blob/main/dossiers-au-clair/CHANGELOG.md"
+ },
+ {
+  "id": "au-beau-fixe",
+  "nom": "Au beau fixe",
+  "depot": "au-beau-fixe",
+  "suivi": "au-beau-fixe/main/VERSION",
+  "version": "1.1.2",
+  "jour": "31 décembre 2026",
+  "lire": "Dans les explications, derrière le bouton « ? ».",
+  "avant": "Rien à faire.",
+  "apres": "C’est tout.",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/au-beau-fixe/au-beau-fixe.html",
+    "au-beau-fixe.html",
+    "6,5 Mo"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/au-beau-fixe/blob/main/CHANGELOG.md"
+ },
+ {
+  "id": "besoins-sociaux",
+  "nom": "L’analyse des besoins sociaux",
+  "depot": "Analyse-besoins-sociaux-autonome",
+  "suivi": "Analyse-besoins-sociaux-autonome/main/VERSION",
+  "version": "2026.12.31",
+  "jour": "31 décembre 2026",
+  "lire": "L’outil n’a pas de numéro. Un fichier d’avant le 31 décembre 2026 est à remplacer.",
+  "avant": "Cliquer sur « Enregistrer mon travail ».",
+  "apres": "Cliquer sur « Reprendre un travail », et choisir le fichier enregistré.",
+  "fichiers": [
+   [
+    "Choisir son département",
+    "/Analyse-besoins-sociaux-autonome/",
+    "",
+    ""
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/Analyse-besoins-sociaux-autonome/commits/main"
+ }
+]
