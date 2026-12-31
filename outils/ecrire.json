@@ -4,6 +4,7 @@
   {"id": "achat-juste", "ref": 1, "nom": "Achat juste", "court": "Achat juste", "de": "d’", "ciel": "#ffd95a", "objet": "ecole", "image": "achat-juste.webp", "depot": "achat-juste-et-dans-les-regles"},
   {"id": "assistant-mairie", "ref": 2, "nom": "L’assistant des secrétaires de mairie", "court": "L’assistant de mairie", "carte": "la mairie", "ciel": "#b7dcf8", "objet": "mairie", "image": "assistant-mairie.webp", "depot": "Assistant-des-secretaires-de-mairies"},
   {"id": "rh-en-commune", "ref": 3, "nom": "RH en commune", "court": "RH en commune", "ciel": "#bfe3d0", "objet": "agenda", "image": "rh-en-commune.webp", "depot": "rh-en-commune"},
+  {"id": "au-beau-fixe", "ref": 15, "nom": "Au beau fixe", "court": "Au beau fixe", "carte": "là-haut", "ciel": "#9fd3f5", "objet": "montgolfiere", "image": "au-beau-fixe.webp", "depot": "au-beau-fixe"},
   {"id": "grist-ia", "ref": 4, "nom": "Une base Grist, avec l’IA", "court": "Une base Grist", "carte": "Grist", "ciel": "#c3e1fa", "objet": "fichiers", "image": "grist-ia.webp", "depot": "Construire-base-Grist-avec-un-LLM"},
   {"id": "planning-1607", "ref": 5, "nom": "Planning 1607", "court": "Planning 1607", "ciel": "#7dd6d0", "objet": "bouee", "image": "planning-1607.webp", "depot": "gerer-des-plannings-annualises"},
   {"id": "cycle-budgetaire", "ref": 6, "nom": "Cycle budgétaire", "court": "Cycle budgétaire", "ciel": "#8fa0ef", "objet": "cafe", "image": "cycle-budgetaire.webp", "depot": "cycle-budgetaire"},
