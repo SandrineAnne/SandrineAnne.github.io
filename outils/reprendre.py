@@ -61,7 +61,9 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <div><h3>Il manque un outil ?</h3><p>Le coudre soi-même : <a href="#fabriquer">la méthode</a> va du besoin au paquet pour la DSI, entretien compris.</p></div></div></div></section>
 <section id="fiches" class="clair"><div class="dedans"><h2>La fiche de chaque outil</h2>{"".join(fiche(f) for f in F)}</div></section>
 <section id="avant"><div class="dedans"><h2>Avant d’ouvrir à tout le monde</h2><ul class="liste">
-<li><b>Des noms dedans ?</b> Prévenir le délégué à la protection des données.</li>
+<li><b>Aucun nom, rien sur la santé dans une IA.</b> Ni nom, ni adresse, ni situation qui permette de reconnaître quelqu’un.</li>
+<li><b>Le DPO et le RSSI d’abord.</b> Leur avis vient avant l’installation, pas après. <a href="/mentions/#travail">Pourquoi, et les précautions outil par outil</a>.</li>
+<li><b>Une personne décide.</b> L’outil prépare et propose. Une personne vérifie, puis signe.</li>
 <li><b>Accessibilité.</b> Aucun outil n’a eu d’audit complet : les déclarer « non conformes » et dire à qui signaler un blocage.</li>
 <li><b>Droit et chiffres.</b> Une personne du métier relit avant le premier vrai usage.</li>
 <li><b>Le nom, le logo.</b> La licence couvre le code, pas les logos ni les marques. Ne pas laisser croire à un site officiel.</li>
@@ -69,7 +71,7 @@ python3 -m http.server 8080 --directory /srv/outils/www   # pour essayer</code><
 <li><b>Une amélioration ?</b> La licence EUPL demande de la partager quand on redistribue l’outil ou qu’on le met en ligne. Tout le monde en profite.</li></ul>
 <p class="fin"><a class="bouton" href="/ecrire/">Poser une question, raconter sa reprise</a><br><small>Une carte postale, sans compte. Avec un compte GitHub, <a href="{DEPOT}SandrineAnne.github.io/issues">un ticket</a> marche aussi.</small></p></div></section>
 </main>
-<footer><div class="dedans"><p><a href="../">Tous les outils</a>, <a href="{DEPOT[:-1]}">leur code</a>, <a href="/fraicheur-des-outils/">leur fraîcheur</a>. Cette page ne dépose aucun cookie.</p></div></footer>
+<footer><div class="dedans"><p><a href="../">Tous les outils</a>, <a href="{DEPOT[:-1]}">leur code</a>, <a href="/fraicheur-des-outils/">leur fraîcheur</a>. Cette page ne dépose aucun cookie. <a href="/mentions/">Mentions légales et données personnelles</a>.</p></div></footer>
 <script>{SCRIPT}</script>
 </body>
 </html>

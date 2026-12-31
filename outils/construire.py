@@ -146,13 +146,14 @@ page = f'''<!DOCTYPE html>
 <p>Un chiffre paraît faux, un mot n’est pas clair, il manque quelque chose ? <a class="bouton carte-postale" href="/ecrire/">Écrire une carte postale</a> <small>Sans compte. Avec un compte GitHub, <a href="{DEPOT}sandrineanne.github.io/issues">un ticket</a> marche aussi.</small></p>
 <p>Le 17 novembre 2026, des défauts signalés le matin <a href="{DEPOT}fabriquer-et-maintenir-ses-outils/releases/tag/V0.1.1">étaient corrigés avant midi</a>. Sans délai garanti, mais sans devis ni contrat à attendre.</p>
 <p id="ou-en-sont-les-outils">Chaque outil dit où il en est. « Utilisable dès maintenant » veut dire qu’il fonctionne et que ses limites sont écrites, pas qu’un juriste, un comptable public ou l’État l’a validé.</p>
-<p>Ces outils sont construits avec l’IA et l’expérience de Sandrine, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p></div>
+<p>Ces outils sont construits avec l’IA et l’expérience de Sandrine, 30 ans en collectivité. Ils ne remplacent ni un expert, ni un juriste : tout se relit avant de s’en servir.</p>
+<p><b>Avant de s’en servir au travail :</b> aucun nom ni information de santé dans une IA, l’avis du DPO et du RSSI avant d’installer un outil pour un service, et une personne qui décide, toujours. <a href="/mentions/#travail">Les trois règles, outil par outil</a>.</p></div>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
 <li><a href="/reprendre/">Installer ou reproduire les outils</a><span>Pour une DSI, une OPSN, une intercommunalité : tout sur son propre serveur, avec une commande.</span></li>
 <li><a href="{DEPOT}fabriquer-et-maintenir-ses-outils">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>
 <li><a href="/fraicheur-des-outils/">Vérifier que les outils sont à jour</a><span>Un robot relit les dates chaque jour.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
-<footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}">Les outils en images et leur code</a>. Cette page ne dépose aucun cookie et ne compte pas les visites.</p>
+<footer class="bas"><div class="dedans"><p>Logiciels libres et gratuits. <a href="{DEPOT[:-1]}">Les outils en images et leur code</a>. Cette page ne dépose aucun cookie et ne compte pas les visites. <a href="/mentions/">Mentions légales et données personnelles</a>.</p>
 <p>Les mairies dessinées existent vraiment, dans le Loiret : elles sont redessinées d’après des photos (<a href="{DEPOT}SandrineAnne.github.io/blob/main/images/MAIRIES.md">lesquelles, auteurs et licences</a>) et n’ont pas de lien avec les outils.</p>
 <p>Photos visibles dans les écrans : mairies, <a href="{DEPOT}Assistant-des-secretaires-de-mairies/blob/main/images/mairies/CREDITS.md">auteurs et licences</a> ; bateaux de Loire à Jargeau, Roulex_45, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>.</p></div></footer>
 <script>{SCRIPT}</script>
@@ -192,6 +193,7 @@ for f in json.loads((ICI / 'films.json').read_text('utf-8')):
 <details><summary>Lire le film en texte</summary><ol>
 {"".join(f"<li><b>{E(a)}{'' if a[-1] in '?!…' else '.'}</b> {milliers(E(b))}</li>" for a, b in f["texte"])}
 </ol></details>
+<p class="duree"><a href="/mentions/">Mentions légales et données personnelles</a></p>
 </main>
 </body>
 </html>
@@ -203,3 +205,7 @@ reprendre.fabriquer()
 
 import ecrire
 ecrire.fabriquer()
+
+# Qui publie, qui héberge, ce que deviennent les données, et les trois règles avant de s'en servir au travail.
+import mentions
+mentions.fabriquer()

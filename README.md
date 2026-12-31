@@ -38,6 +38,14 @@ bash installer.sh /srv/outils
 
 Le programme : [`reprendre/installer.sh`](reprendre/installer.sh). Un exemple de réglage : [`reprendre/nginx.conf`](reprendre/nginx.conf).
 
+## Avant de s'en servir au travail
+
+- **Aucun nom, rien sur la santé dans une IA.**
+- **Le DPO et le RSSI d'abord** : leur avis vient avant l'installation d'un outil pour un service.
+- **Une personne décide.** L'outil prépare, quelqu'un vérifie et signe.
+
+Les précautions outil par outil, les mentions légales et ce que deviennent les cartes postales : **[sandrineanne.github.io/mentions](https://sandrineanne.github.io/mentions/)**.
+
 ## Où en sont les outils ?
 
 | Outil | Avec ou sans IA | État | À savoir |

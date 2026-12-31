@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales et données personnelles</title>
+<meta name="description" content="Qui publie ces outils, qui les héberge, ce que deviennent les données, et trois règles avant de s’en servir au travail.">
+<link rel="icon" href="../images/icone.png">
+<!-- Page fabriquée par outils/construire.py : ne pas modifier à la main. -->
+<style>
+@font-face { font-family:"Young Serif"; src:url("../polices/young-serif.woff2") format("woff2"); font-display:swap }
+@font-face { font-family:Figtree; src:url("../polices/figtree.woff2") format("woff2"); font-weight:300 900; font-display:swap }
+* { box-sizing:border-box; margin:0 } html { scroll-behavior:smooth; scroll-padding-top:20px } @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+body { font:400 1.125rem/1.55 Figtree, system-ui, sans-serif; color:#1b1e55; background:#fff } a { color:inherit; text-underline-offset:4px } :focus-visible { outline:4px solid #e8503a; outline-offset:4px; border-radius:6px }
+.dedans { width:min(1120px, 100% - 48px); margin-inline:auto } .saut { position:absolute; left:16px; top:-80px; background:#1b1e55; color:#fff; padding:12px 20px; z-index:9 } .saut:focus { top:0 }
+h1, h2 { font-family:"Young Serif", Georgia, serif; font-weight:400; line-height:1.1; letter-spacing:-.012em; text-wrap:balance } h1 { font-size:clamp(2.7rem, 6.4vw, 5.2rem); margin-top:26px } h2 { font-size:clamp(1.9rem, 3.4vw, 2.9rem); max-width:24ch } h3 { font-size:1.25rem; line-height:1.3 }
+
+header { background:#ffd95a; padding:26px 0 54px } header p { font-size:1.3rem; line-height:1.45; max-width:46ch; margin-top:18px } .retour { font-weight:700 }
+/* Trois étapes, un seul fil */
+.couture { list-style:none; padding:0; margin:52px 0 0; display:grid; grid-template-columns:repeat(3, 1fr); gap:34px; position:relative } .couture::before { content:""; position:absolute; left:-50vw; right:-50vw; top:50%; border-top:6px dashed #e8503a }
+.couture a { position:relative; display:block; height:100%; background:#1b1e55; color:#fff; padding:20px 24px 22px; border-radius:18px; text-decoration:none } .couture li:nth-child(1) a { transform:rotate(-1.4deg) } .couture li:nth-child(2) a { transform:rotate(1deg); background:#1d7a63 } .couture li:nth-child(3) a { transform:rotate(-.8deg); background:#c4412f }
+.couture b { display:block; font:400 1.9rem/1.2 "Young Serif", Georgia, serif } .couture a:hover b { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:5px }
+header { overflow:hidden }
+
+section { padding:clamp(46px, 6vw, 84px) 0 } section p { max-width:62ch } .deux { display:grid; grid-template-columns:1fr 1fr; gap:clamp(24px, 5vw, 70px) } .deux p + p, h2 + p { margin-top:16px }
+.fonce { background:#1d7a63; color:#fff } .clair { background:#e4f0fb } pre { margin-top:26px; background:#12143c; color:#fff; padding:20px 24px; border-radius:14px; overflow-x:auto; font:500 1rem/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace } pre:focus-visible { outline-color:#ffd95a }
+.faits { display:grid; grid-template-columns:repeat(4, 1fr); gap:28px; margin-top:32px } .faits p { font-size:1.04rem } .faits b { display:block; font-size:1.18rem; margin-bottom:6px; color:#ffd95a } .note { margin-top:28px }
+.chemins { display:grid; grid-template-columns:1fr 1fr; gap:30px clamp(28px, 5vw, 70px); margin-top:30px } .chemins > div { border-left:6px dashed #e8503a; padding-left:22px } .chemins p { margin-top:8px }
+
+.fiche { background:#fff; border-radius:16px; margin-top:12px; scroll-margin-top:20px } h2 + .fiche { margin-top:28px } .fiche summary { cursor:pointer; padding:18px 60px 18px 24px; list-style:none; position:relative; display:flex; flex-wrap:wrap; gap:2px 16px; align-items:baseline } .fiche summary::-webkit-details-marker { display:none }
+.fiche summary b { font-size:1.28rem } .fiche summary span { opacity:.86 } .fiche summary::after { content:"+"; position:absolute; right:22px; top:50%; transform:translateY(-52%); font:700 1.9rem/1 Figtree, sans-serif; color:#c4412f } .fiche[open] summary::after { content:"–" } .fiche:target { box-shadow:0 0 0 4px #e8503a }
+.corps { padding:4px 24px 26px } .trois { display:grid; grid-template-columns:repeat(3, 1fr); gap:24px } .trois p { margin:6px 0 8px } .trois a { font-weight:700 } .trois h3 { color:#c4412f } .corps pre { margin-top:20px; font-size:.94rem }
+dl { display:grid; grid-template-columns:1fr 1fr; gap:16px 34px; margin-top:22px } dt { font-weight:700 } dd { margin:0 }
+.liste { list-style:none; padding:0; margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:18px clamp(28px, 5vw, 70px) } .liste b { display:block } .fin { margin-top:36px } .bouton { display:inline-block; background:#1b1e55; color:#fff; font-weight:700; padding:15px 26px; border-radius:12px; text-decoration:none } .bouton:hover { text-decoration:underline }
+footer { background:#12143c; color:#dfe2f5; padding:26px 0 34px }
+.commande { position:relative; margin-top:26px } .corps .commande { margin-top:20px } .commande pre, .corps .commande pre { margin:0 } .commande button { position:absolute; right:12px; top:12px; font:700 1rem/1 Figtree, sans-serif; color:#12143c; background:#ffd95a; border:0; border-radius:10px; padding:12px 16px; min-width:88px; cursor:pointer } .commande button:hover { background:#fff } .commande button:focus-visible { outline-color:#fff; outline-offset:-7px }
+@media (max-width:900px) { .faits { grid-template-columns:1fr 1fr } .trois, .chemins, .liste, dl, .deux { grid-template-columns:1fr } .couture { grid-template-columns:1fr; gap:22px } .couture::before { left:50%; right:auto; top:-40px; bottom:-60px; border-top:0; border-left:6px dashed #e8503a } }
+@media (max-width:560px) { .faits { grid-template-columns:1fr } .dedans { width:calc(100% - 36px) } pre { padding:16px } .commande pre, .corps .commande pre { padding-top:66px } .fiche summary { padding-left:18px } .corps { padding-inline:18px } }
+/* Le drapeau, dessiné : Windows n’affiche pas l’emoji */
+.fr { display:inline-block; width:1.35em; height:.9em; vertical-align:-.06em; border-radius:2px; background:linear-gradient(90deg, #000091 calc(33.33% - .4px), #fff calc(33.33% + .4px) calc(66.66% - .4px), #e1000f calc(66.66% + .4px)); box-shadow:0 0 0 1px rgb(27 30 85 / .3); forced-color-adjust:none }
+
+header { padding-bottom:44px } h1 { font-size:clamp(2.3rem, 5vw, 4rem) } section a:not(.bouton) { font-weight:600 } .regles { list-style:none; padding:0; margin-top:30px; display:grid; grid-template-columns:repeat(3, 1fr); gap:28px } .regles b { display:block; font:400 1.6rem/1.2 "Young Serif", Georgia, serif; color:#ffd95a; margin-bottom:10px } .un { grid-template-columns:1fr 1fr } section h3 { margin-top:44px }
+@media (max-width:900px) { .regles { grid-template-columns:1fr } }</style>
+</head>
+<body>
+<a class="saut" href="#travail">Aller aux trois règles</a>
+<header><div class="dedans"><a class="retour" href="../">Tous les outils</a><h1>Mentions légales et données personnelles</h1><p>Qui publie, qui héberge, ce que deviennent les données. Et trois règles avant de s’en servir au travail.</p></div></header>
+<main>
+<section id="travail" class="fonce"><div class="dedans"><h2>Avant de s’en servir au travail</h2>
+<ol class="regles"><li><b>Aucun nom, rien sur la santé dans une IA.</b>Ni nom, ni adresse, ni situation qui permette de reconnaître quelqu’un. Même avec un compte payant.</li>
+<li><b>Le DPO et le RSSI d’abord.</b>Le délégué à la protection des données et le responsable de la sécurité informatique donnent leur avis avant d’installer un outil pour un service. Une petite commune les trouve souvent au centre de gestion, à l’intercommunalité ou à l’OPSN.</li>
+<li><b>Une personne décide.</b>L’outil prépare, calcule, propose. Une personne vérifie, puis signe. Toujours.</li></ol>
+<p class="note">D’où viennent ces règles : les <a href="https://cnil.fr/fr/comment-deployer-une-ia-generative-la-cnil-apporte-de-premieres-precisions">recommandations de la CNIL</a> sur l’IA générative ; le <a href="https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02016R0679-20160504">RGPD</a>, articles 9 (santé), 35 (analyse d’impact) et 39 (délégué) ; la <a href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037823131">loi du 6 janvier 1978, article 47</a> (décision automatisée). La collectivité qui installe un outil est responsable des données qu’elle y met.</p></div></section>
+<section class="clair"><div class="dedans"><h2>Là où une personne peut apparaître</h2><dl><div><dt>L’assistant de mairie</dt><dd>Les questions partent chez l’éditeur de l’IA. Décrire la situation, jamais la personne : ni nom, ni adresse, ni date de naissance, ni dossier d’aide sociale. Relire chaque courrier et chaque arrêté avant de signer.</dd></div><div><dt>RH en commune</dt><dd>Aucun nom d’agent, aucun motif d’arrêt de travail, aucun diagnostic. La dictée peut passer par le navigateur : l’outil le demande avant. Une règle affichée ne remplace pas l’avis du centre de gestion.</dd></div><div><dt>Planning 1607</dt><dd>Un prénom ou un numéro suffit. Noter « absent », jamais pourquoi. Le planning se présente au comité social ; l’employeur le décide.</dd></div><div><dt>Les clés de la salle</dt><dd>Une réservation contient un nom et un téléphone : l’inscrire au registre des traitements et effacer les anciennes.</dd></div><div><dt>Bazar compris et Dossiers au clair</dt><dd>Les documents d’un service citent des gens. Le fichier « INTERNE » se protège comme le dossier lui-même.</dd></div><div><dt>L’analyse des besoins sociaux</dt><dd>Des chiffres par commune, jamais une liste de personnes. Sous une dizaine de cas, ne pas publier.</dd></div><div><dt>Les bases Grist</dt><dd>Poser les droits d’accès avant d’inviter l’équipe. Choisir où la base est hébergée : c’est une question pour le délégué à la protection des données.</dd></div></dl>
+<p class="note">Les autres outils n’ont pas besoin de données sur des personnes. <a href="/reprendre/#fiches">La fiche de chaque outil</a> dit où vont les données.</p></div></section>
+<section id="mentions"><div class="dedans"><h2>Mentions légales</h2><dl class="un">
+<div><dt>Qui publie</dt><dd>L’atelier de Sandrine. Un site personnel, non professionnel. Il n’engage aucune collectivité, aucun centre de gestion, aucune administration.</dd></div>
+<div><dt>Qui héberge les pages et les outils</dt><dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. <a href='https://support.github.com/'>support.github.com</a></dd></div>
+<div><dt>Qui héberge les cartes postales</dt><dd>Grist Labs, Inc., 93 4th Avenue, n° 1127, New York, NY 10003, États-Unis. <a href='https://www.getgrist.com/privacy/'>getgrist.com/privacy</a></dd></div>
+<div><dt>Une erreur, un droit de réponse</dt><dd>Une <a href='/ecrire/'>carte postale</a>, ou <a href='https://github.com/SandrineAnne/SandrineAnne.github.io/issues'>un ticket public</a>. Un droit de réponse peut aussi passer par l’hébergeur, qui transmet.</dd></div>
+<div><dt>Droits sur les outils</dt><dd>Le code est libre : licence EUPL 1.2, sauf mention contraire dans le dépôt. Les logos et les marques ne sont pas couverts.</dd></div>
+<div><dt>Le texte de loi</dt><dd><a href='https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614'>Loi du 21 juin 2004 pour la confiance dans l’économie numérique, article 1-1</a>. Un site non professionnel peut n’indiquer que son hébergeur.</dd></div></dl></div></section>
+<section id="donnees" class="clair"><div class="dedans"><h2>Données personnelles</h2>
+<h3>En se servant d’un outil</h3><p>Ce qui est écrit dans un outil reste dans le navigateur, ou dans le fichier enregistré. L’atelier n’y a pas accès. Trois exceptions, signalées sur place : l’assistant de mairie, qui passe par une IA ; les bases Grist ; la dictée de RH en commune, si elle est acceptée.</p>
+<h3>En visitant le site</h3><p>Aucun cookie, aucune mesure d’audience. GitHub enregistre l’adresse IP des visiteurs, pour la sécurité (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">sa page le dit</a>). L’atelier ne la voit pas.</p>
+<h3 id="carte">En envoyant une carte postale</h3><dl class="un">
+<div><dt>Ce qui part</dt><dd>Le message, l’outil, l’endroit, la version, le type de message et la date. Aucun nom ni adresse n’est demandé. Tout est facultatif, sauf le message.</dd></div>
+<div><dt>Pourquoi</dt><dd>Corriger et améliorer les outils. C’est l’intérêt légitime de l’atelier (RGPD, article 6, 1, f). Aucune décision automatique, aucune publicité.</dd></div>
+<div><dt>Qui le lit</dt><dd>Sandrine. Elle peut confier un message à une IA (Claude, d’Anthropic, aux États-Unis) pour préparer la correction, après avoir vérifié qu’il ne désigne personne.</dd></div>
+<div><dt>Où il est gardé</dt><dd>Dans une base privée, chez Grist, aux États-Unis. Grist dit encadrer ce transfert par les clauses types de la Commission européenne ou par l’accord Europe-États-Unis (Data Privacy Framework).</dd></div>
+<div><dt>Combien de temps</dt><dd>Un an après la réception. Ensuite, la carte est effacée. Ce qui a servi à corriger reste dans un ticket public, sans aucun nom.</dd></div>
+<div><dt>Voir, corriger, effacer sa carte</dt><dd>Accès, rectification, effacement, limitation, opposition : poster une nouvelle carte, avec la date de la première et ses premiers mots. Sans cela, rien ne permet de la retrouver : la carte est anonyme (RGPD, article 11).</dd></div>
+<div><dt>Un désaccord</dt><dd><a href='https://www.cnil.fr/fr/plaintes'>Une plainte à la CNIL</a>, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07.</dd></div></dl>
+<p class="note">Page relue le 31 décembre 2026.</p>
+<p class="fin"><a class="bouton" href="../">Revenir aux outils</a></p></div></section>
+</main>
+<footer><div class="dedans"><p><a href="../">Tous les outils</a>, <a href="/reprendre/">les installer chez soi</a>, <a href="/ecrire/">écrire à l’atelier</a>.</p></div></footer>
+</body>
+</html>
