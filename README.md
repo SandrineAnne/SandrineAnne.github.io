@@ -1,5 +1,13 @@
 # Des outils gratuits pour les communes
 
+<p align="center">
+<a href="https://sandrineanne.github.io/"><img src="https://sandrineanne.github.io/images/boutons/ouvrir.png" width="205" alt="Ouvrir la page des outils, sans compte"></a>
+<a href="https://sandrineanne.github.io/mettre-a-jour/"><img src="https://sandrineanne.github.io/images/boutons/mettre-a-jour.png" width="205" alt="Mettre à jour, pas à pas, sans rien casser"></a>
+<a href="https://sandrineanne.github.io/ecrire/?outil=page"><img src="https://sandrineanne.github.io/images/boutons/aide.png" width="205" alt="Poser une question sur une carte postale"></a>
+</p>
+
+<p align="center"><b>Première visite ici ?</b> Rien à comprendre, rien à casser, pas de compte à créer. <a href="https://sandrineanne.github.io/premiere-visite/">GitHub, en deux minutes</a></p>
+
 [![Une journée à la mairie, en plus tranquille. Une rue dessinée : sept vraies mairies du Loiret, un grand soleil.](images/partage.png)](https://sandrineanne.github.io/)
 
 ### [➜ Ouvrir la page des outils](https://sandrineanne.github.io/)
@@ -22,6 +30,7 @@ Les mêmes outils, en images et avec leur code : **[le profil GitHub](https://gi
 | **16 h.** Le budget de l'État arrive | Du PLF 2027 au BP 2027 | [Ouvrir](https://sandrineanne.github.io/Du-PLF-2027-au-BP-2027/) |
 | **17 h.** La salle est-elle libre le 12 juin ? | Les clés de la salle | [Ouvrir](https://sandrineanne.github.io/les-cles-de-la-salle/) · [L'installer dans Grist](https://github.com/SandrineAnne/les-cles-de-la-salle#installer-la-version-grist) |
 | **18 h.** Réunion du centre d'action sociale | L'analyse des besoins sociaux | [Ouvrir](https://sandrineanne.github.io/Analyse-besoins-sociaux-autonome/) · [Voir le film](https://sandrineanne.github.io/films/besoins.html) |
+| **19 h.** Un tableau public de 3 000 lignes, qui va le lire ? | Donner un visage aux données publiques | [Ouvrir](https://sandrineanne.github.io/donner-un-visage-aux-donnees-publiques/) · [Trouver son idée](https://sandrineanne.github.io/donner-un-visage-aux-donnees-publiques/#phrase) |
 | **20 h.** Réunion des maires | La Boussole de territoire | [Ouvrir](https://sandrineanne.github.io/boussole-de-territoire/) (deux territoires inventés à parcourir) |
 | **22 h.** Une famille hésite à venir | Vivre dans un territoire | [Ouvrir](https://sandrineanne.github.io/vivre-dans-les-loges/) (la communauté de communes des Loges, démonstration non officielle) |
 
@@ -62,6 +71,7 @@ Les précautions outil par outil, les mentions légales et ce que deviennent les
 | Du PLF 2027 au BP 2027 | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant, en estimation | Des estimations, pas une boule de cristal : les montants ne valent pas notification, et le Conseil constitutionnel peut encore censurer des mesures. |
 | Les clés de la salle | 💻 100 % local, sans IA<br>👥 Ou à plusieurs, dans Grist | 🔵 Prototype à essayer | Il n’a encore jamais rendu une vraie caution : commencer par la commune inventée. Aucun juriste n’a relu ses conventions. |
 | L’analyse des besoins sociaux | 💻 100 % local, sans IA | 🟢 Utilisable dès maintenant | Le diagnostic de 34 857 communes est prêt. Aucun centre d’action sociale ne l’a encore éprouvé : on cherche le premier volontaire, café non fourni. |
+| Donner un visage aux données publiques | 💬 Avec une IA pour fabriquer la page, sans IA pour la regarder | 🔵 Toute jeune, à essayer | Première version le 31 décembre 2026. Six sujets essayés, par la même IA qui l’a écrite : les premiers retours valent de l’or. |
 | La Boussole de territoire | 👥 En ligne ou dans Grist, sans IA | 🔵 Démonstration | Elle montre le champ des possibles, pas encore le nord : aucune équipe ne l’a éprouvée sur un vrai projet. |
 | Vivre dans un territoire | 🌐 Un site public, sans IA pour le visiteur | 🔵 Kit à adapter | Le site, les données et le robot sont prêts. Raconter le pays, le robot ne sait pas faire : les textes et l’identité reviennent au territoire. |
 | Fabriquer et maintenir ses outils | 🛠️ Avec une IA, pour construire et entretenir | 🟢 Utilisable dès maintenant | La méthode sert chaque jour dans un département, qui va bien, merci. La version publique y ajoute les repères de l’ANSSI, sans label ni certification. Ce qui n’a pas encore été essayé est écrit. |

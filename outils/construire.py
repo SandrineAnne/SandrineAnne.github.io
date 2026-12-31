@@ -157,6 +157,7 @@ page = f'''<!DOCTYPE html>
 <div class="plus"><h2>Pour aller plus loin</h2><ul>
 <li><a href="/reprendre/">Installer ou reproduire les outils</a><span>Pour une DSI, une OPSN, une intercommunalité : tout sur son propre serveur, avec une commande.</span></li>
 <li><a href="{DEPOT}fabriquer-et-maintenir-ses-outils">Fabriquer ses propres outils</a><span>Deux guides pour créer un outil avec l’IA, puis l’entretenir. La méthode sert chaque jour dans un département.</span></li>
+<li><a href="/premiere-visite/">Première visite sur GitHub ?</a><span>Quoi regarder, quoi ignorer, où cliquer. Deux minutes, sans compte.</span></li>
 <li><a href="/mettre-a-jour/">Mettre à jour un outil déjà téléchargé</a><span>Pas à pas, sans rien casser et sans perdre son travail.</span></li>
 <li><a href="/fraicheur-des-outils/">Voir si les données des outils sont fraîches</a><span>Un robot relit les dates chaque jour.</span></li></ul></div></div>{village('nuitee')}</section>
 </main>
@@ -218,3 +219,5 @@ import mentions
 mentions.fabriquer()
 import mettre_a_jour
 mettre_a_jour.fabriquer()
+import premiere_visite
+premiere_visite.fabriquer()
