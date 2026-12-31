@@ -6,7 +6,7 @@ REPERES = [('Le nom de l’outil', 'On est sur la page d’un outil. Une page, u
            ('La liste des fichiers', 'Ce sont les pièces de l’outil. Pour l’utiliser, on peut l’ignorer.'),
            ('Le bouton vert « Code »', 'Il sert aux informaticiens. Nos boutons sont plus bas, en grand.'),
            ('Le texte, plus bas', 'C’est là que tout s’explique, avec des images. Il suffit de descendre.'),
-           ('L’adresse de l’outil', 'À droite sur un ordinateur : un clic, et l’outil s’ouvre.'),
+           ('L’adresse de l’outil', 'Souvent là, à droite, sur un ordinateur. Un clic, et l’outil s’ouvre.'),
            ('« Issues »', 'Les remarques de tout le monde, et les réponses. On peut lire sans compte.')]
 MOTS = [('Un dépôt', 'Le dossier d’un outil, ouvert à tous.'), ('Un README', 'Le mode d’emploi : le texte qui s’affiche sous les fichiers.'), ('Du code', 'La recette de l’outil. Personne n’est obligé de la lire.'),
         ('Un commit', 'Une modification, avec sa date et sa raison.'), ('Une version', 'L’outil tel qu’il était un jour donné. Le plus grand numéro est le plus récent.'), ('Une licence libre', 'Le droit de s’en servir, de le copier et de l’adapter, gratuitement.'),
