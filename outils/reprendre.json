@@ -64,6 +64,27 @@
   ]
  },
  {
+  "id": "au-beau-fixe",
+  "depot": "au-beau-fixe",
+  "nom": "Au beau fixe",
+  "quoi": "Une carte de France des fiertés communales. Une page et ses données, ou un seul fichier de 6,5 Mo.",
+  "utiliser": [
+   "Chercher sa commune, ou se laisser porter d’une montgolfière à l’autre.",
+   "/au-beau-fixe/"
+  ],
+  "installer": "Déposer le fichier unique sur un partage ou un serveur web : il s’ouvre sans internet. Une commune peut aussi afficher sa fiche sur son propre site, avec une ligne à copier.",
+  "reproduire": "Les sujets, leurs mots, leurs poids et leurs règles de fiabilité sont dans un seul fichier, une ligne par sujet.",
+  "commande": "python3 assembler.py     # le site complet, dans site/",
+  "donnees": "Des données publiques, déjà dans l’outil. Rien ne sort du navigateur.",
+  "jour": "Rien ne se met à jour tout seul : refaire les calculs avec les programmes du dossier « methode ».",
+  "licence": "EUPL 1.2 ; données, le plus souvent, Licence Ouverte 2.0",
+  "savoir": "Ce n’est pas un palmarès. Films, tableaux, jumelages et lieux de naissance viennent de Wikidata : à confirmer avant de les citer.",
+  "guide": [
+   "La méthode, pas à pas",
+   "https://github.com/SandrineAnne/au-beau-fixe/blob/main/methode/LISEZ-MOI.md"
+  ]
+ },
+ {
   "id": "grist-ia",
   "depot": "Construire-base-Grist-avec-un-LLM",
   "nom": "Onze bases Grist",

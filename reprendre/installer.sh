@@ -44,7 +44,7 @@ for d in Assistant-des-secretaires-de-mairies Analyse-besoins-sociaux-autonome c
   echo "$d"; prendre "$d"; poser "$d" "" "$d"
 done
 
-# Ces deux-là se fabriquent, en quelques secondes.
+# Ces trois-là se fabriquent, en quelques secondes.
 echo "achat-juste-et-dans-les-regles"
 prendre achat-juste-et-dans-les-regles
 (cd sources/achat-juste-et-dans-les-regles && "$PYTHON" build/assembler.py && "$PYTHON" build/publier.py) >/dev/null
@@ -54,6 +54,11 @@ echo "les-cles-de-la-salle"
 prendre les-cles-de-la-salle
 (cd sources/les-cles-de-la-salle && "$PYTHON" robot/loiret.py && "$PYTHON" assembler.py && "$PYTHON" robot/modele.py "$(date +%F)" && "$PYTHON" robot/site.py) >/dev/null
 poser les-cles-de-la-salle site les-cles-de-la-salle
+
+echo "au-beau-fixe"
+prendre au-beau-fixe
+(cd sources/au-beau-fixe && "$PYTHON" assembler.py) >/dev/null
+poser au-beau-fixe site au-beau-fixe
 
 # Ces trois sites ont leur propre page dans « site ».
 for d in vivre-dans-les-loges vivre-pays-giennois fraicheur-des-outils; do
