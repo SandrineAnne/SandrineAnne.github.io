@@ -83,11 +83,13 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 
 /* Les heures */
 .matin { --fond:#ffd95a; --texte:#1b1e55; --marque:#1b1e55; --plein:#1b1e55; --surplein:#fff }
+.eveil { --fond:#d9cff7; --texte:#1f0f4d; --marque:#8a1c4a; --plein:#1f0f4d; --surplein:#fff }
 .clair { --fond:#d3ecdf; --texte:#123c35; --marque:#1d7a63; --plein:#123c35; --surplein:#fff }
 .envol { --fond:#9fd3f5; --texte:#0f2b52; --marque:#9c1f2b; --plein:#0f2b52; --surplein:#fff }
 .midi { --fond:#c3e1fa; --texte:#14305c; --marque:#1f7a4d; --plein:#14305c; --surplein:#fff }
 .bassin { --fond:#7dd6d0; --texte:#0d3440; --marque:#b8371f; --plein:#0d3440; --surplein:#fff }
 .plein-jour { --fond:#2d3aa6; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#1b1e55 }
+.eclaircie { --fond:#a8dc9c; --texte:#12331d; --marque:#23307f; --plein:#23307f; --surplein:#fff }
 .orage { --fond:#4b5478; --texte:#fff; --marque:#a9d3f7; --plein:#fff; --surplein:#2c3350 }
 .doree { --fond:#ffe3b3; --texte:#4a0f24; --marque:#9c1f3f; --plein:#7a1233; --surplein:#fff }
 .soir { --fond:#f8b69f; --texte:#4a1230; --marque:#c4412f; --plein:#4a1230; --surplein:#fff }

@@ -40,7 +40,8 @@ prendre SandrineAnne.github.io; poser SandrineAnne.github.io "" .
 
 # Ces outils sont prêts tels quels dans leur dépôt.
 for d in Assistant-des-secretaires-de-mairies Analyse-besoins-sociaux-autonome cycle-budgetaire Du-PLF-2027-au-BP-2027 \
-         gerer-des-plannings-annualises boussole-de-territoire Construire-base-Grist-avec-un-LLM rh-en-commune; do
+         gerer-des-plannings-annualises boussole-de-territoire Construire-base-Grist-avec-un-LLM rh-en-commune \
+         moins-chercher-mieux-servir; do
   echo "$d"; prendre "$d"; poser "$d" "" "$d"
 done
 

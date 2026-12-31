@@ -5,9 +5,9 @@ ICI = pathlib.Path(__file__).resolve().parent; RACINE = ICI.parent; sys.path.ins
 from dessins import objet, village
 from triporteur import dans_la_rue
 E = lambda t: html.escape(t, quote=True).replace(' :', '\u00a0:').replace(' ?', '\u00a0?').replace(' !', '\u00a0!').replace('« ', '«\u00a0').replace(' »', '\u00a0»').replace(' €', '\u00a0€')
-CIEL = {'matin': '#ffd95a', 'clair': '#d3ecdf', 'envol': '#9fd3f5', 'midi': '#c3e1fa', 'bassin': '#7dd6d0', 'plein': '#2d3aa6', 'orage': '#4b5478', 'doree': '#ffe3b3', 'soir': '#f8b69f', 'crepuscule': '#4d377f', 'nuit': '#12143c'}
+CIEL = {'matin': '#ffd95a', 'eveil': '#d9cff7', 'clair': '#d3ecdf', 'envol': '#9fd3f5', 'midi': '#c3e1fa', 'bassin': '#7dd6d0', 'plein': '#2d3aa6', 'eclaircie': '#a8dc9c', 'orage': '#4b5478', 'doree': '#ffe3b3', 'soir': '#f8b69f', 'crepuscule': '#4d377f', 'nuit': '#12143c'}
 CLASSE = {'plein': 'plein-jour'}
-PLACE = {'matin': 0, 'clair': 1, 'envol': 1.5, 'midi': 2, 'bassin': 2.5, 'plein': 3, 'orage': 4, 'doree': 4.6, 'soir': 5, 'crepuscule': 5.5, 'nuit': 6}  # où chaque ciel tombe dans la journée dessinée par journee.js
+PLACE = {'matin': 0, 'eveil': .5, 'clair': 1, 'envol': 1.5, 'midi': 2, 'bassin': 2.5, 'plein': 3, 'eclaircie': 3.4, 'orage': 4, 'doree': 4.6, 'soir': 5, 'crepuscule': 5.5, 'nuit': 6}  # où chaque ciel tombe dans la journée dessinée par journee.js
 VAGUES = ['M0 60C220 10 420 74 700 44S1180 6 1440 48V90H0z', 'M0 40c260 44 480-30 760 4s420 40 680-8V90H0z', 'M0 56C300 84 520 6 820 26s420 56 620 14V90H0z']
 DEPOT = 'https://github.com/SandrineAnne/'
 TOUS = json.loads((ICI / 'outils.json').read_text('utf-8'))

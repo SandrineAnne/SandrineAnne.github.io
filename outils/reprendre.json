@@ -43,6 +43,27 @@
   ]
  },
  {
+  "id": "bazar-compris",
+  "depot": "moins-chercher-mieux-servir",
+  "nom": "Bazar compris",
+  "quoi": "Trouver le bon fichier dans un dossier en désordre. Une seule page de 5 Mo.",
+  "utiliser": [
+   "Chercher dans une mairie inventée, puis dans un petit dossier d’équipe.",
+   "/moins-chercher-mieux-servir/bazar-compris/Bazar-compris.html"
+  ],
+  "installer": "Un fichier à enregistrer sur le poste, un double-clic. Une personne peut préparer le fichier de l’équipe, les autres l’ouvrent.",
+  "reproduire": "Les mots du métier sont dans un fichier texte, à compléter sans programmer.",
+  "commande": "python3 assembler.py     # refait les deux outils, les pages et le zip",
+  "donnees": "Tout est lu dans le navigateur, qui bloque toute connexion. Le fichier « INTERNE - … » contient le texte des documents : le protéger comme le dossier lui-même.",
+  "jour": "Rien ne se met à jour tout seul : reprendre la dernière version du dépôt.",
+  "licence": "EUPL 1.2",
+  "savoir": "Chrome ou Edge. Pas encore essayé avec Firefox, Safari, ni à travers un VPN. Avant un vrai dossier, demander l’avis du délégué à la protection des données.",
+  "guide": [
+   "Une page pour décider, côté DSI",
+   "https://github.com/SandrineAnne/moins-chercher-mieux-servir/blob/main/bazar-compris/docs/pour-une-dsi.md"
+  ]
+ },
+ {
   "id": "rh-en-commune",
   "depot": "rh-en-commune",
   "nom": "RH en commune",
@@ -145,6 +166,27 @@
   "guide": [
    "La mise à jour annuelle",
    "https://github.com/SandrineAnne/cycle-budgetaire/blob/main/docs/mise-a-jour.md"
+  ]
+ },
+ {
+  "id": "dossiers-au-clair",
+  "depot": "moins-chercher-mieux-servir",
+  "nom": "Dossiers au clair",
+  "quoi": "Ranger un dossier partagé, arrêt par arrêt, sur une carte. Une seule page d’environ 1 Mo.",
+  "utiliser": [
+   "Suivre le trajet dans un service inventé.",
+   "/moins-chercher-mieux-servir/dossiers-au-clair/"
+  ],
+  "installer": "Un zip à décompresser, un double-clic. Pour un partage entier, un relevé PowerShell est fourni : il n’a pas encore tourné sous Windows.",
+  "reproduire": "Deux plans de rangement sont prêts, pour une commune ou un département. Ils se modifient dans Excel.",
+  "commande": "python3 assembler.py     # refait les deux outils, les pages et le zip",
+  "donnees": "Tout est lu dans le navigateur, qui bloque toute connexion. Aucun fichier n’est modifié.",
+  "jour": "Rien ne se met à jour tout seul : reprendre la dernière version du dépôt.",
+  "licence": "EUPL 1.2",
+  "savoir": "Prototype. Pas encore essayé par une équipe, sur un poste Windows, ni sur un partage réseau. Un nom de fichier peut citer une personne : demander l’avis du délégué à la protection des données.",
+  "guide": [
+   "Les règles, et les textes qui les fondent",
+   "https://github.com/SandrineAnne/moins-chercher-mieux-servir/blob/main/dossiers-au-clair/REGLES.md"
   ]
  },
  {
