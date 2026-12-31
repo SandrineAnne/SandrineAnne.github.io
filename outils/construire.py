@@ -86,8 +86,14 @@ def assistant():
             f'<fieldset class="demo"><legend>Une question, pour voir ?</legend>{choix}{reps}<p class="mention">De vrais exemples, dans une commune inventée. Tout se relit avant d’envoyer.</p></fieldset></div></section>')
 
 
+FICHES = {f['id'] for f in json.loads((ICI / 'mettre_a_jour.json').read_text('utf-8'))}
+AILLEURS = {'assistant-mairie': '/Assistant-des-secretaires-de-mairies/#mettre-a-jour', 'grist-ia': '/mettre-a-jour/#autres', 'boussole': '/mettre-a-jour/#autres', 'donner-un-visage': '/mettre-a-jour/#autres'}
+
+
 def reprendre(o):
-    return f'<p class="reprendre"><a href="/reprendre/#{o["id"]}">L’installer ou le reproduire<span class="cache"> : {E(o["nom"])}</span></a><a href="#t-direct">Revenir à la liste</a></p>'
+    maj = f'/mettre-a-jour/#{o["id"]}' if o['id'] in FICHES else AILLEURS.get(o['id'])  # un site public, comme « Vivre dans », n'a rien à mettre à jour
+    lien = f'<a href="{maj}">Déjà {"téléchargé" if o["id"] in FICHES else "installé"} ? Le mettre à jour<span class="cache"> : {E(o["nom"])}</span></a>' if maj else ''
+    return f'<p class="reprendre">{lien}<a href="/reprendre/#{o["id"]}">L’installer ou le reproduire<span class="cache"> : {E(o["nom"])}</span></a><a href="#t-direct">Revenir à la liste</a></p>'
 
 
 def direct():

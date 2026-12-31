@@ -69,7 +69,7 @@
   "nom": "Cycle budgétaire", "sert": "Voir s’il reste de quoi dépenser, préparer le budget suivant et le dossier du conseil. En ligne, les comptes officiels de chaque commune sont déjà là.", "ia": [["💻", "100 % local, sans IA"]],
   "etat": ["vert", "Utilisable dès maintenant.", "Il additionne sans soupirer, mais le logiciel financier garde le dernier mot : comparer les totaux affichés aux siens. Aucun comptable public n’a encore relu l’ensemble."],
   "image": "cycle-budgetaire.webp", "alt": "Une commune inventée : « Oui, le budget tient », et quatre vases plus ou moins remplis d’eau, un par chapitre.",
-  "ouvrir": "/cycle-budgetaire/", "fichier": "/cycle-budgetaire/index.html", "enregistrer": "Cycle-budgetaire.html", "poids": "2,4 Mo",
+  "ouvrir": "/cycle-budgetaire/", "fichier": "/cycle-budgetaire/index.html", "enregistrer": "Cycle-budgetaire.html", "poids": "2,8 Mo",
   "note": "100 % local : rien de ce qui est saisi ne quitte l’ordinateur. Le fichier téléchargé marche sans internet. Pour y mettre aussi les comptes officiels : choisir la commune en ligne, puis « Plus » et « Garder une copie hors ligne ».",
   "film": "/films/budget.html", "duree": "4 min 23", "code": "cycle-budgetaire"},
  {"id": "dossiers-au-clair", "court": "Dossiers au clair", "heure": "15 h", "ciel": "eclaircie", "objet": "trajet",
