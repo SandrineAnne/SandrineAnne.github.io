@@ -93,6 +93,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 .orage { --fond:#4b5478; --texte:#fff; --marque:#a9d3f7; --plein:#fff; --surplein:#2c3350 }
 .doree { --fond:#ffe3b3; --texte:#4a0f24; --marque:#9c1f3f; --plein:#7a1233; --surplein:#fff }
 .soir { --fond:#f8b69f; --texte:#4a1230; --marque:#c4412f; --plein:#4a1230; --surplein:#fff }
+.lagon { --fond:#5fd0de; --texte:#0b2f3a; --marque:#8f1d2c; --plein:#0b2f3a; --surplein:#fff }
 .crepuscule { --fond:#4d377f; --texte:#fff; --marque:#ffb98a; --plein:#ffb98a; --surplein:#2b1a50 }
 .nuit { --fond:#12143c; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#12143c }
 

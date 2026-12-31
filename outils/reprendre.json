@@ -253,6 +253,27 @@
   ]
  },
  {
+  "id": "donner-un-visage",
+  "depot": "donner-un-visage-aux-donnees-publiques",
+  "nom": "Donner un visage aux données publiques",
+  "quoi": "Une skill : une méthode à confier à une IA, avec ses programmes. Et cinq pages d’exemple.",
+  "utiliser": [
+   "Regarder les exemples, puis trouver sa phrase.",
+   "/donner-un-visage-aux-donnees-publiques/"
+  ],
+  "installer": "Ajouter le fichier « .skill » à son IA. La page fabriquée tient dans un seul fichier : elle se dépose sur un partage ou un serveur web, et s’ouvre sans internet.",
+  "reproduire": "Chaque page vient d’une recette lisible, de 30 à 55 lignes : les sources, les calculs, les phrases, l’allure. En copier une, changer le sujet.",
+  "commande": "ls exemples/*/recette.yaml     # cinq recettes à relire et à adapter",
+  "donnees": "Des données publiques, téléchargées chez leurs producteurs. La phrase dite à l’IA part chez son éditeur : aucun nom dedans.",
+  "jour": "Un programme peut refaire une page chaque mois, sans IA.",
+  "licence": "EUPL 1.2 ; données : Licence Ouverte 2.0 ou équivalente",
+  "savoir": "Toute jeune : essayée seulement par ceux qui l’ont faite. Aucun audit d’accessibilité.",
+  "guide": [
+   "Le mode d’emploi",
+   "https://github.com/SandrineAnne/donner-un-visage-aux-donnees-publiques/blob/main/skill/donner-un-visage-aux-donnees-publiques/MODE-D-EMPLOI.md"
+  ]
+ },
+ {
   "id": "boussole",
   "depot": "boussole-de-territoire",
   "nom": "La Boussole de territoire",
