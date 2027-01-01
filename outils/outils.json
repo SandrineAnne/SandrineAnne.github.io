@@ -60,7 +60,7 @@
   "nom": "Planning 1607, pour le temps annualisé", "sert": "Répartir les 1 607 heures d’une équipe sur l’année, voir qui manque et qui peut remplacer, et remettre à chacun une fiche qu’il comprend.", "ia": [["💻", "100 % local, sans IA"]],
   "etat": ["bleu", "Prototype à essayer.", "Il connaît les repos obligatoires, mais il n’a encore jamais vu une vraie piscine : comparer d’abord un mois passé avec le tableur actuel. Aucun juriste n’a relu ses règles."],
   "image": "planning-1607.webp", "alt": "La semaine d’un centre aquatique inventé : une ligne par agent, une couleur par poste, et à droite « 5 points à régler », avec un bouton « Remplacer » pour chacun.",
-  "ouvrir": "/gerer-des-plannings-annualises/", "fichier": "/gerer-des-plannings-annualises/Planning-1607.zip", "enregistrer": "Planning-1607.zip", "poids": "120 Ko",
+  "ouvrir": "/gerer-des-plannings-annualises/", "fichier": "/gerer-des-plannings-annualises/Planning-1607.zip", "enregistrer": "Planning-1607.zip", "poids": "130 Ko",
   "note": "100 % local : rien de ce qui est saisi ne quitte l’ordinateur. Pour tenir le planning à plusieurs, le même existe parmi les bases Grist.",
   "code": "gerer-des-plannings-annualises"},
  {"id": "cycle-budgetaire", "court": "Cycle budgétaire", "heure": "14 h", "ciel": "plein", "objet": "cafe",

@@ -97,21 +97,22 @@
   "nom": "Planning 1607",
   "depot": "gerer-des-plannings-annualises",
   "suivi": "gerer-des-plannings-annualises/main/VERSION",
-  "version": "0.3.7",
-  "jour": "31 décembre 2026",
-  "lire": "Tout en bas de l’outil : « version 0.3… ».",
+  "version": "0.4.0",
+  "jour": "1er janvier 2027",
+  "lire": "Tout en bas de l’outil : « version 0.… ».",
   "avant": "Cliquer sur « Enregistrer ». Le planning part dans un fichier.",
-  "apres": "Cliquer sur « Ouvrir », et choisir le fichier enregistré.",
+  "apres": "Cliquer sur « Ouvrir », et choisir le fichier enregistré. Le planning revient entier, et l’outil dit, personne par personne, ce qui change dans les calculs. Puis « Enregistrer », et ne plus se servir de l’ancien.",
   "fichiers": [
    [
     "Télécharger l’outil",
     "/gerer-des-plannings-annualises/Planning-1607.zip",
     "Planning-1607.zip",
-    "120 Ko"
+    "130 Ko"
    ]
   ],
-  "refaire": "",
-  "journal": "https://github.com/SandrineAnne/gerer-des-plannings-annualises/blob/main/CHANGELOG.md"
+  "refaire": "Avant la 0.4.0, deux calculs étaient à corriger : la valeur d’un jour de fractionnement, et un arrêt qui tombe pendant un congé. Les heures dites « faites » étaient seulement prévues. Rouvrir le planning dans la nouvelle version, puis remettre à chacun sa nouvelle fiche.",
+  "journal": "https://github.com/SandrineAnne/gerer-des-plannings-annualises/blob/main/CHANGELOG.md",
+  "seuil": "0.4.0"
  },
  {
   "id": "cles-de-la-salle",
