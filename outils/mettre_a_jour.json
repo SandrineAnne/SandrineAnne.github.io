@@ -97,7 +97,7 @@
   "nom": "Planning 1607",
   "depot": "gerer-des-plannings-annualises",
   "suivi": "gerer-des-plannings-annualises/main/VERSION",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "jour": "1er janvier 2027",
   "lire": "Tout en bas de l’outil : « version 0.… ».",
   "avant": "Cliquer sur « Enregistrer ». Le planning part dans un fichier.",
@@ -110,7 +110,7 @@
     "130 Ko"
    ]
   ],
-  "refaire": "Avant la 0.4.0, deux calculs étaient à corriger : la valeur d’un jour de fractionnement, et un arrêt qui tombe pendant un congé. Les heures dites « faites » étaient seulement prévues. Rouvrir le planning dans la nouvelle version, puis remettre à chacun sa nouvelle fiche.",
+  "refaire": "Avant la 0.4.0, deux calculs étaient à corriger : la valeur d’un jour de fractionnement, et un arrêt qui tombe pendant un congé. Les heures dites « faites » étaient seulement prévues. Rouvrir le planning dans la nouvelle version, puis remettre à chacun sa nouvelle fiche. Depuis la 0.4.0, aucun calcul ne change : la 0.5.0 donne une place à la délibération, dans « Réglages ».",
   "journal": "https://github.com/SandrineAnne/gerer-des-plannings-annualises/blob/main/CHANGELOG.md",
   "seuil": "0.4.0"
  },
