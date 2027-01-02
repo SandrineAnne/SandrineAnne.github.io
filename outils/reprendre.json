@@ -127,6 +127,27 @@
   ]
  },
  {
+  "id": "la-releve",
+  "depot": "la-releve",
+  "nom": "La relève",
+  "quoi": "Une carte de France de la relève, commune par commune, et une feuille de route à plier. Une page et ses données, ou un seul fichier de 13 Mo.",
+  "utiliser": [
+   "Chercher une commune, et toucher la vitrine éteinte.",
+   "/la-releve/"
+  ],
+  "installer": "Déposer le fichier unique sur un partage ou un serveur web : il s’ouvre sans internet. Une commune peut aussi afficher sa place sur son propre site, avec une ligne à copier.",
+  "reproduire": "Les programmes sont rangés par étape, avec leurs sources, leurs règles et ce que valent les résultats.",
+  "commande": "python3 assembler.py     # le site complet, dans site/",
+  "donnees": "Des données publiques, déjà dans l’outil. Aucun nom. Rien ne sort du navigateur.",
+  "jour": "Rien ne se met à jour tout seul : refaire les calculs avec les programmes du dossier « methode ».",
+  "licence": "EUPL 1.2 ; données, le plus souvent, Licence Ouverte 2.0 ; une partie vient d’OpenStreetMap, sous ODbL",
+  "savoir": "Prototype d’essai. Un registre peut garder ouvert un commerce qui a fermé hier : la mairie sait mieux. Les chiffres de 2040 parlent de communes semblables, jamais d’une commune précise.",
+  "guide": [
+   "La méthode, étape par étape",
+   "https://github.com/SandrineAnne/la-releve/blob/main/methode/LISEZ-MOI.md"
+  ]
+ },
+ {
   "id": "planning-1607",
   "depot": "gerer-des-plannings-annualises",
   "nom": "Planning 1607",

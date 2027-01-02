@@ -87,6 +87,7 @@ details.choix[open] { width:100%; max-width:440px } details.choix summary { list
 .clair { --fond:#d3ecdf; --texte:#123c35; --marque:#1d7a63; --plein:#123c35; --surplein:#fff }
 .envol { --fond:#9fd3f5; --texte:#0f2b52; --marque:#9c1f2b; --plein:#0f2b52; --surplein:#fff }
 .midi { --fond:#c3e1fa; --texte:#14305c; --marque:#1f7a4d; --plein:#14305c; --surplein:#fff }
+.zenith { --fond:#ffc79b; --texte:#3d1a12; --marque:#1b2a5e; --plein:#17203f; --surplein:#fff }
 .bassin { --fond:#7dd6d0; --texte:#0d3440; --marque:#b8371f; --plein:#0d3440; --surplein:#fff }
 .plein-jour { --fond:#2d3aa6; --texte:#fff; --marque:#ffd95a; --plein:#ffd95a; --surplein:#1b1e55 }
 .eclaircie { --fond:#a8dc9c; --texte:#12331d; --marque:#23307f; --plein:#23307f; --surplein:#fff }

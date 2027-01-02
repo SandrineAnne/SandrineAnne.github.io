@@ -199,6 +199,27 @@
   "journal": "https://github.com/SandrineAnne/au-beau-fixe/blob/main/CHANGELOG.md"
  },
  {
+  "id": "la-releve",
+  "nom": "La relève",
+  "depot": "la-releve",
+  "suivi": "la-releve/main/VERSION",
+  "version": "1.0.0",
+  "jour": "2 janvier 2027",
+  "lire": "Tout en bas de l’accueil de l’outil.",
+  "avant": "Rien à faire.",
+  "apres": "C’est tout.",
+  "fichiers": [
+   [
+    "Télécharger l’outil",
+    "/la-releve/la-releve.html",
+    "la-releve.html",
+    "13 Mo"
+   ]
+  ],
+  "refaire": "",
+  "journal": "https://github.com/SandrineAnne/la-releve/blob/main/CHANGELOG.md"
+ },
+ {
   "id": "besoins-sociaux",
   "nom": "L’analyse des besoins sociaux",
   "depot": "Analyse-besoins-sociaux-autonome",
